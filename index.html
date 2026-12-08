@@ -3,28 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>BNS Mapper — IPC to BNS Law Navigator</title>
-  <meta name="description" content="Instant search and side-by-side transition mapper from IPC, CrPC, and Evidence Act to Bharatiya Nyaya Sanhita (BNS 2023), BNSS, and BSA for law students in India." />
-  
+  <title>BNS Mapper — IPC to BNS 2023 Converter &amp; Section Lookup</title>
+  <meta name="description" content="Instant IPC to BNS (358 sections), CrPC to BNSS &amp; IEA to BSA cross-reference with landmark cases, quizzes, multilingual glossary &amp; offline PWA." />
+  <link rel="canonical" href="https://DatagenieSK.github.io/BNS-Mapper/" />
+
   <!-- Theme Color for Light and Dark system UI (Brand Paper & Brand Navy) -->
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F0E2" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1B2A4A" />
 
   <!-- Open Graph & Social Cards -->
-  <!-- TODO: Replace BASE_URL (https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME) in og:url, og:image, and twitter:image -->
+  <!-- TODO: Replace BASE_URL (https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME) in canonical, og:url, og:image, and twitter:image -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BNS Mapper" />
-  <meta property="og:title" content="BNS Mapper — IPC to BNS Criminal Laws Navigator" />
-  <meta property="og:description" content="Instant search, side-by-side punishment comparisons, quiz practice, and gazette verification for all 358 sections of Bharatiya Nyaya Sanhita, 2023." />
+  <meta property="og:title" content="BNS Mapper — IPC to BNS 2023 Converter &amp; Section Lookup" />
+  <meta property="og:description" content="Instant IPC to BNS (358 sections), CrPC to BNSS &amp; IEA to BSA cross-reference with landmark cases, quizzes, multilingual glossary &amp; offline PWA." />
   <meta property="og:image" content="https://DatagenieSK.github.io/BNS-Mapper/assets/logo/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="BNS Mapper logo and IPC to BNS section transition preview" />
   <meta property="og:url" content="https://DatagenieSK.github.io/BNS-Mapper/" />
 
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="BNS Mapper — IPC to BNS Law Navigator" />
-  <meta name="twitter:description" content="Instant transition mapping from IPC to Bharatiya Nyaya Sanhita (BNS 2023) across all 358 sections." />
+  <meta name="twitter:title" content="BNS Mapper — IPC to BNS 2023 Converter &amp; Section Lookup" />
+  <meta name="twitter:description" content="Instant IPC to BNS (358 sections), CrPC to BNSS &amp; IEA to BSA cross-reference with landmark cases, quizzes, multilingual glossary &amp; offline PWA." />
   <meta name="twitter:image" content="https://DatagenieSK.github.io/BNS-Mapper/assets/logo/og-image.png" />
+
+  <!-- WebApplication Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "BNS Mapper",
+      "url": "https://DatagenieSK.github.io/BNS-Mapper/",
+      "applicationCategory": "ReferenceApplication",
+      "operatingSystem": "All",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "hi", "bn"],
+      "description": "Instant IPC to BNS (358 sections), CrPC to BNSS & IEA to BSA cross-reference with landmark cases, quizzes, multilingual glossary & offline PWA."
+    }
+  </script>
+
   <script>
     // TODO: Update BASE_URL with your GitHub username and repo name
     window.BNS_BASE_URL = 'https://DatagenieSK.github.io/BNS-Mapper';
@@ -32,9 +51,11 @@
       var ogImg = document.querySelector('meta[property="og:image"]');
       var twImg = document.querySelector('meta[name="twitter:image"]');
       var ogUrl = document.querySelector('meta[property="og:url"]');
+      var canonical = document.querySelector('link[rel="canonical"]');
       if (ogImg) ogImg.setAttribute('content', window.BNS_BASE_URL + '/assets/logo/og-image.png');
       if (twImg) twImg.setAttribute('content', window.BNS_BASE_URL + '/assets/logo/og-image.png');
       if (ogUrl) ogUrl.setAttribute('content', window.BNS_BASE_URL + '/');
+      if (canonical) canonical.setAttribute('href', window.BNS_BASE_URL + '/');
     })();
   </script>
 
@@ -301,12 +322,18 @@
     </div>
   </header>
 
-  <!-- Main Content App Mount Point -->
+  <!-- Main Content App Mount Point (Crawlable static summary replaced on JS boot) -->
   <main id="app" class="main-content" role="main" tabindex="-1">
+    <section class="search-hero" aria-label="BNS Mapper Overview">
+      <h2 class="hero-title">BNS Mapper — IPC to BNS 2023 Converter &amp; Section Lookup</h2>
+      <p class="hero-subtitle">
+        Instant cross-reference mapping all 358 sections of the Bharatiya Nyaya Sanhita (BNS, 2023) against the Indian Penal Code (IPC, 1860), alongside CrPC &harr; BNSS and Indian Evidence Act &harr; BSA starter references, landmark case law, punishment explorer, interactive quizzes, multilingual legal glossary (English, Hindi, Bengali), and full offline PWA support.
+      </p>
+    </section>
     <noscript>
       <div class="empty-state">
-        <h2>JavaScript Required</h2>
-        <p>BNS Mapper relies on client-side JavaScript for offline instant search and interactive legal mapping.</p>
+        <h2>JavaScript Required for Interactive Search</h2>
+        <p>Enable JavaScript to use instant search, side-by-side comparisons, quizzes, and offline caching.</p>
       </div>
     </noscript>
   </main>
