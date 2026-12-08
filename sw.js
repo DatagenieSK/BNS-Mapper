@@ -3,7 +3,7 @@
  * Caches static shell, design tokens, styles, scripts, chapters index, and chapter datasets for offline study.
  */
 
-const CACHE_NAME = 'bns-mapper-v15';
+const CACHE_NAME = 'bns-mapper-v16';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -35,6 +35,7 @@ const STATIC_ASSETS = [
   './js/cases.js',
   './js/glossary.js',
   './js/i18n.js',
+  './js/utils.js',
   './data/chapters.json',
   './data/relations.json',
   './data/suggested_relations.json',
@@ -63,7 +64,6 @@ const STATIC_ASSETS = [
   './data/chapters/chXVIII.json',
   './data/chapters/chXIX.json',
   './data/chapters/chXX.json',
-  './data/sections.json',
   './data/bnss_sections.json',
   './data/bsa_sections.json',
   './data/quiz_scenarios.json',
@@ -108,7 +108,10 @@ self.addEventListener('fetch', (event) => {
         return cachedResponse;
       }
       return fetch(event.request).then((networkResponse) => {
-        if (!networkResponse || networkResponse.status !== 200 || networkResponse.type !== 'basic') {
+        const isCacheable = networkResponse &&
+          (networkResponse.status === 200 || networkResponse.type === 'opaque') &&
+          (networkResponse.type === 'basic' || networkResponse.type === 'cors' || networkResponse.type === 'opaque');
+        if (!isCacheable) {
           return networkResponse;
         }
         const responseToCache = networkResponse.clone();

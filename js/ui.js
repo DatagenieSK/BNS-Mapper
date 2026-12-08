@@ -12,6 +12,7 @@ import { punishmentsExplorer } from './punishments.js';
 import { casesManager } from './cases.js';
 import { glossaryManager } from './glossary.js';
 import { i18n } from './i18n.js';
+import { escapeHtml } from './utils.js';
 import {
   getPageCount,
   clampPage,
@@ -63,13 +64,7 @@ export const ui = {
   // Helpers
   // -------------------------------------------------------------
   escapeHtml(str) {
-    if (!str) return '';
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#039;');
+    return escapeHtml(str);
   },
 
   getBadgeHtml(changeType) {
@@ -617,12 +612,11 @@ export const ui = {
 
         if (this.searchDebounce) clearTimeout(this.searchDebounce);
         this.searchDebounce = setTimeout(() => {
+          const direction = storage.getDirection();
+          const results = searchEngine.search(val, { filterChange: this.activeFilterChange });
+          this.updateSearchResultsGrid(results, direction, val);
           this.router?.updateQueryParams({ q: val || null, page: 1 }, { replace: true });
-        }, 220);
-
-        const direction = storage.getDirection();
-        const results = searchEngine.search(val, { filterChange: this.activeFilterChange });
-        this.updateSearchResultsGrid(results, direction, val);
+        }, 140);
       });
     }
 
@@ -730,8 +724,7 @@ export const ui = {
         resultsContainer.appendChild(targetGrid);
       } else {
         targetGrid.classList.remove('page-crossfade');
-        void targetGrid.offsetWidth; // Force reflow for smooth animation
-        targetGrid.classList.add('page-crossfade');
+        requestAnimationFrame(() => targetGrid.classList.add('page-crossfade'));
       }
 
       const displayedResults = sliceArray(results, this.currentPage, this.pageSize, this.paginationStyle === 'loadMore');
@@ -3038,6 +3031,10 @@ export const ui = {
   // Typewriter Placeholder
   // -------------------------------------------------------------
   initTypewriter() {
+    if (this.typewriterTimer) {
+      clearTimeout(this.typewriterTimer);
+      this.typewriterTimer = null;
+    }
     const searchInput = document.getElementById('search-input');
     if (!searchInput) return;
 
@@ -3047,8 +3044,12 @@ export const ui = {
     let isDeleting = false;
 
     const tick = () => {
+      if (!document.body.contains(searchInput)) {
+        this.typewriterTimer = null;
+        return;
+      }
       if (document.activeElement === searchInput || searchInput.value) {
-        setTimeout(tick, 1000);
+        this.typewriterTimer = setTimeout(tick, 1000);
         return;
       }
 
@@ -3071,29 +3072,42 @@ export const ui = {
         delta = 350;
       }
 
-      setTimeout(tick, delta);
+      this.typewriterTimer = setTimeout(tick, delta);
     };
 
     tick();
   },
 
   // -------------------------------------------------------------
-  // Desktop 3D Card Tilt
+  // Desktop 3D Card Tilt (Cached rect + rAF to avoid layout thrashing)
   // -------------------------------------------------------------
   initCardTilt() {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (window.matchMedia && !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
 
     document.querySelectorAll('.section-card').forEach(card => {
+      let cachedRect = null;
+      let rafId = null;
+
+      card.onmouseenter = () => {
+        cachedRect = card.getBoundingClientRect();
+      };
       card.onmousemove = (e) => {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-        const rotateX = -(y / (rect.height / 2)) * 4.5;
-        const rotateY = (x / (rect.width / 2)) * 4.5;
-        card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-2px)`;
+        if (!cachedRect) cachedRect = card.getBoundingClientRect();
+        const clientX = e.clientX;
+        const clientY = e.clientY;
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          const x = clientX - cachedRect.left - cachedRect.width / 2;
+          const y = clientY - cachedRect.top - cachedRect.height / 2;
+          const rotateX = -(y / (cachedRect.height / 2)) * 4.5;
+          const rotateY = (x / (cachedRect.width / 2)) * 4.5;
+          card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-2px)`;
+        });
       };
       card.onmouseleave = () => {
+        if (rafId) cancelAnimationFrame(rafId);
+        cachedRect = null;
         card.style.transform = '';
       };
     });
@@ -3103,11 +3117,15 @@ export const ui = {
   // Stats Count-Up Animation
   // -------------------------------------------------------------
   initCountUp() {
+    if (this.countUpObserver) {
+      this.countUpObserver.disconnect();
+      this.countUpObserver = null;
+    }
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     const elements = document.querySelectorAll('.count-up-target');
     if (!elements.length) return;
 
-    const observer = new IntersectionObserver((entries, obs) => {
+    this.countUpObserver = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           const el = entry.target;
@@ -3130,7 +3148,7 @@ export const ui = {
       });
     }, { threshold: 0.15 });
 
-    elements.forEach(el => observer.observe(el));
+    elements.forEach(el => this.countUpObserver.observe(el));
   },
 
   // -------------------------------------------------------------

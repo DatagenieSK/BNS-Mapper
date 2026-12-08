@@ -6,6 +6,7 @@
 
 import { searchEngine } from './search.js';
 import { i18n } from './i18n.js';
+import { escapeHtml } from './utils.js';
 import {
   getPageCount,
   clampPage,
@@ -76,13 +77,7 @@ class CasesManager {
   }
 
   escapeHtml(str) {
-    if (!str && str !== 0) return '';
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
+    return escapeHtml(str);
   }
 
   renderSectionCasesBlock(item) {

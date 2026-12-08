@@ -31,6 +31,9 @@ jobs:
       - name: Validate JSON Datasets & Quiz Scenarios
         run: node scripts/validate.js
 
+      - name: Run Pagination Unit Tests
+        run: node tests/test_pagination.js
+
   deploy:
     environment:
       name: github-pages

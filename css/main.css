@@ -840,6 +840,7 @@ mark.search-highlight {
   flex: 1;
   display: -webkit-box;
   -webkit-line-clamp: 3;
+  line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -4016,6 +4017,19 @@ html[lang="bn"] .quiz-option-btn {
     opacity: 1 !important;
     transform: none !important;
   }
+}
+
+/* Paint Efficiency: skip layout/paint for offscreen cards & chapters */
+.section-card,
+.case-card,
+.glossary-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 220px;
+}
+
+.chapter-group {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 340px;
 }
 
 

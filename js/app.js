@@ -53,24 +53,17 @@ async function bootstrap() {
     });
   }
 
-  // Fetch Chapters index and merge chapter files with live progress
+  // Fetch critical datasets first (chapters + omitted + BNSS/BSA); defer secondary datasets to idle/route
   let ipcSections = [];
   let chaptersIndex = [];
-  let bnssSections = [], bsaSections = [], quizScenarios = [], omittedIpc = [];
-  let confirmedRelations = [], suggestedRelations = [];
-  let casesData = [], glossaryData = [];
+  let bnssSections = [], bsaSections = [];
 
   try {
-    const [chaptersRes, bnssRes, bsaRes, scenRes, omittedRes, relRes, sugRelRes, casesRes, glossaryRes] = await Promise.all([
+    const [chaptersRes, bnssRes, bsaRes, omittedRes] = await Promise.all([
       fetch('./data/chapters.json'),
       fetch('./data/bnss_sections.json').catch(() => ({ ok: false })),
       fetch('./data/bsa_sections.json').catch(() => ({ ok: false })),
-      fetch('./data/quiz_scenarios.json').catch(() => ({ ok: false })),
-      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false })),
-      fetch('./data/relations.json').catch(() => ({ ok: false })),
-      fetch('./data/suggested_relations.json').catch(() => ({ ok: false })),
-      fetch('./data/cases.json').catch(() => ({ ok: false })),
-      fetch('./data/glossary.json').catch(() => ({ ok: false }))
+      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false }))
     ]);
 
     if (chaptersRes.ok) {
@@ -136,11 +129,6 @@ async function bootstrap() {
 
     if (bnssRes.ok) bnssSections = await bnssRes.json();
     if (bsaRes.ok) bsaSections = await bsaRes.json();
-    if (scenRes.ok) quizScenarios = await scenRes.json();
-    if (relRes.ok) confirmedRelations = await relRes.json();
-    if (sugRelRes.ok) suggestedRelations = await sugRelRes.json();
-    if (casesRes.ok) casesData = await casesRes.json();
-    if (glossaryRes.ok) glossaryData = await glossaryRes.json();
   } catch (err) {
     console.error('Failed to load law data:', err);
     container.innerHTML = `
@@ -157,15 +145,36 @@ async function bootstrap() {
     ui.updateSplashProgress(92, 'Building instant Fuse search index...');
   }
 
-  // Initialize Search & Quiz Engines
+  // Initialize Search & Core Engines immediately
   const currentDirection = storage.getDirection();
   const currentStatute = storage.getActiveStatute();
   searchEngine.init(ipcSections, bnssSections, bsaSections, currentDirection, currentStatute);
-  casesManager.init(casesData);
-  glossaryManager.init(glossaryData);
-  quizEngine.init(searchEngine.getAllSectionsCombined(), quizScenarios, casesData);
-  relationsManager.init(confirmedRelations, suggestedRelations, searchEngine.getAllSectionsCombined());
+  quizEngine.init(searchEngine.getAllSectionsCombined(), [], []);
   punishmentsExplorer.setChaptersIndex(chaptersIndex);
+
+  let secondaryLoadedPromise = null;
+  const ensureSecondaryLoaded = () => {
+    if (secondaryLoadedPromise) return secondaryLoadedPromise;
+    secondaryLoadedPromise = Promise.all([
+      fetch('./data/quiz_scenarios.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
+      fetch('./data/relations.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
+      fetch('./data/suggested_relations.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
+      fetch('./data/cases.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
+      fetch('./data/glossary.json').then(r => (r.ok ? r.json() : [])).catch(() => [])
+    ]).then(([quizScenarios, confirmedRelations, suggestedRelations, casesData, glossaryData]) => {
+      casesManager.init(casesData);
+      glossaryManager.init(glossaryData);
+      quizEngine.init(searchEngine.getAllSectionsCombined(), quizScenarios, casesData);
+      relationsManager.init(confirmedRelations, suggestedRelations, searchEngine.getAllSectionsCombined());
+    });
+    return secondaryLoadedPromise;
+  };
+
+  if ('requestIdleCallback' in window) {
+    window.requestIdleCallback(() => ensureSecondaryLoaded(), { timeout: 1200 });
+  } else {
+    setTimeout(() => ensureSecondaryLoaded(), 120);
+  }
 
   // Setup Router with deep-linking, query synchronization & View Transitions
   appRouter = new Router();
@@ -202,7 +211,8 @@ async function bootstrap() {
         style: query.style
       });
     })
-    .addRoute('#/section/:id', (params) => {
+    .addRoute('#/section/:id', async (params) => {
+      await ensureSecondaryLoaded();
       ui.renderSectionDetail(params.id);
     })
     .addRoute('#/chapters', (params, query) => {
@@ -214,16 +224,19 @@ async function bootstrap() {
     .addRoute('#/punishments', (params, query) => {
       ui.renderPunishmentsView(query);
     })
-    .addRoute('#/cases', (params, query) => {
+    .addRoute('#/cases', async (params, query) => {
+      await ensureSecondaryLoaded();
       ui.renderCasesView(query);
     })
-    .addRoute('#/glossary', (params, query) => {
+    .addRoute('#/glossary', async (params, query) => {
+      await ensureSecondaryLoaded();
       ui.renderGlossaryView(query);
     })
     .addRoute('#/bookmarks', (params, query) => {
       ui.renderBookmarksView(query);
     })
-    .addRoute('#/quiz', (params, query) => {
+    .addRoute('#/quiz', async (params, query) => {
+      await ensureSecondaryLoaded();
       ui.renderQuizView({
         mode: query.mode || 'mixed',
         chapter: query.chapter || 'all',
@@ -232,7 +245,8 @@ async function bootstrap() {
         size: query.size
       });
     })
-    .addRoute('#/flashcards', () => {
+    .addRoute('#/flashcards', async () => {
+      await ensureSecondaryLoaded();
       ui.renderFlashcardsView();
     })
     .addRoute('#/whats-new', (params, query) => {
@@ -241,7 +255,8 @@ async function bootstrap() {
     .addRoute('#/compare', () => {
       ui.renderCompareView();
     })
-    .addRoute('#/coverage', (params, query) => {
+    .addRoute('#/coverage', async (params, query) => {
+      await ensureSecondaryLoaded();
       ui.renderCoverageView(query);
     })
     .addRoute('#/offline', () => {

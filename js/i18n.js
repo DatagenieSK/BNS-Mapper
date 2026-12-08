@@ -4,6 +4,8 @@
  * Statutory BNS text remains authoritative in English/Gazette.
  */
 
+import { safeStorageGet, safeStorageSet } from './utils.js';
+
 const LANG_KEY = 'bns_mapper_lang';
 export const SUPPORTED_LANGS = ['en', 'hi', 'bn'];
 
@@ -34,11 +36,8 @@ class I18nManager {
   }
 
   getStoredLang() {
-    try {
-      const saved = localStorage.getItem(LANG_KEY);
-      if (SUPPORTED_LANGS.includes(saved)) return saved;
-    } catch (e) {}
-    return 'en';
+    const saved = safeStorageGet(LANG_KEY, 'en');
+    return SUPPORTED_LANGS.includes(saved) ? saved : 'en';
   }
 
   getLang() {
@@ -49,9 +48,7 @@ class I18nManager {
     if (!SUPPORTED_LANGS.includes(lang)) return;
     this.lang = lang;
     document.documentElement.lang = lang;
-    try {
-      localStorage.setItem(LANG_KEY, lang);
-    } catch (e) {}
+    safeStorageSet(LANG_KEY, lang);
     this.applyDomTranslations();
     window.dispatchEvent(new CustomEvent('language-changed', { detail: { lang } }));
   }

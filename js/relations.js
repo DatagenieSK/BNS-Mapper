@@ -5,6 +5,8 @@
  * both the grouped cards (with hover previews) and an interactive inline SVG relation map.
  */
 
+import { escapeHtml } from './utils.js';
+
 export const RELATION_LABELS = {
   see_also: 'See also',
   aggravated_form: 'Aggravated form',
@@ -159,13 +161,7 @@ class RelationsManager {
   }
 
   escapeHtml(str) {
-    if (!str) return '';
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
+    return escapeHtml(str);
   }
 
   renderDetailRelatedBlock(item) {
