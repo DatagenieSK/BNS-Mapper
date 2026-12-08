@@ -1,18 +1,26 @@
 {
-  "name": "BNS Mapper — IPC to BNS Law Navigator",
+  "name": "BNS Mapper",
   "short_name": "BNS Mapper",
-  "description": "Instant transition mapper from the Indian Penal Code to Bharatiya Nyaya Sanhita with quiz, Leitner flashcards, and side-by-side comparison.",
-  "start_url": "./index.html",
+  "description": "Instant search and transition mapper from IPC, CrPC, and Evidence Act to Bharatiya Nyaya Sanhita (BNS 2023), BNSS, and BSA.",
+  "start_url": ".",
+  "scope": ".",
   "display": "standalone",
-  "background_color": "#FDFBF7",
-  "theme_color": "#883B1B",
+  "background_color": "#F6F0E2",
+  "theme_color": "#1B2A4A",
   "orientation": "portrait-primary",
+  "_todo_icons": "TODO: Create full-bleed maskable icon versions later (current artwork has rounded corners baked in, so purpose is set to 'any').",
   "icons": [
     {
-      "src": "./assets/favicon.svg",
-      "sizes": "64x64 128x128 256x256 512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "assets/logo/logo-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo/logo-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

@@ -3,13 +3,23 @@
  * Caches static shell, design tokens, styles, scripts, chapters index, and chapter datasets for offline study.
  */
 
-const CACHE_NAME = 'bns-mapper-v14';
+const CACHE_NAME = 'bns-mapper-v15';
 const STATIC_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './assets/favicon.svg',
   './assets/og-preview.svg',
+  './assets/logo/logo-icon.svg',
+  './assets/logo/logo-horizontal.svg',
+  './assets/logo/logo-horizontal-dark.svg',
+  './assets/logo/favicon.svg',
+  './assets/logo/favicon-32.png',
+  './assets/logo/apple-touch-icon.png',
+  './assets/logo/logo-icon-192.png',
+  './assets/logo/logo-icon-512.png',
+  './assets/logo/og-image.png',
+  './assets/logo/og-image.svg',
   './css/tokens.css',
   './css/main.css',
   './css/print.css',

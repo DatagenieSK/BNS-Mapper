@@ -491,6 +491,45 @@ function validate() {
     console.log(`✔ Interface Translations (en/hi/bn): ${allKeys.size} keys verified across all 3 languages.`);
   }
 
+  // Validate PWA Manifest & Brand Logo Paths
+  const manifestPath = path.join(__dirname, '..', 'manifest.json');
+  if (fs.existsSync(manifestPath)) {
+    let manifest;
+    try {
+      manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    } catch (e) {
+      console.error(`Error parsing manifest.json: ${e.message}`);
+      totalErrors++;
+    }
+    if (manifest) {
+      if (manifest.start_url !== '.' || manifest.scope !== '.') {
+        console.error(`manifest.json: start_url and scope should be relative '.' for GitHub Pages subpath compatibility`);
+        totalErrors++;
+      }
+      if (!Array.isArray(manifest.icons) || manifest.icons.length === 0) {
+        console.error(`manifest.json: icons array is empty`);
+        totalErrors++;
+      } else {
+        manifest.icons.forEach(icon => {
+          if (icon.src.startsWith('/')) {
+            console.error(`manifest.json: icon '${icon.src}' must be relative (no leading '/') for /repo-name/ subpath`);
+            totalErrors++;
+          }
+          if (String(icon.purpose || '').includes('maskable')) {
+            console.error(`manifest.json: icon '${icon.src}' must use purpose 'any' (rounded corners baked in)`);
+            totalErrors++;
+          }
+          const resolved = path.join(__dirname, '..', icon.src);
+          if (!fs.existsSync(resolved)) {
+            console.error(`manifest.json: missing icon file at '${icon.src}'`);
+            totalErrors++;
+          }
+        });
+      }
+      console.log(`✔ PWA Manifest: start_url='.', scope='.', and ${manifest.icons.length} relative icon paths verified.`);
+    }
+  }
+
   if (totalErrors > 0) {
     console.error(`\nValidation failed with ${totalErrors} error(s).`);
     process.exit(1);

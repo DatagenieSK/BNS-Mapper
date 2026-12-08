@@ -275,6 +275,12 @@ export const ui = {
           <span id="hero-morph-new" class="morph-pill">BNS 1</span>
         </div>
 
+        <div class="hero-brand-logo-wrap" aria-hidden="true">
+          <svg class="hero-brand-logo" width="64" height="64">
+            <use href="#bns-logo-symbol" />
+          </svg>
+        </div>
+
         <h2 id="hero-title" class="hero-title">${this.escapeHtml(i18n.t('hero_title', 'Navigate Indian Criminal Law'))}</h2>
         <p class="hero-subtitle">
           ${this.escapeHtml(i18n.t('hero_subtitle', 'Instant multi-section cross-reference'))} (<strong>${statutePairName}</strong>)
@@ -896,6 +902,9 @@ export const ui = {
               </svg>
               Share
             </button>
+            <button id="detail-share-card-btn" class="btn btn-outline" title="Generate PNG share card">
+              Share Card
+            </button>
             <button id="detail-bookmark-btn" class="btn btn-outline ${isBookmarked ? 'active' : ''}">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="${isBookmarked ? '#D97706' : 'none'}" stroke="currentColor" stroke-width="2">
                 <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
@@ -1030,6 +1039,11 @@ export const ui = {
       };
     }
 
+    const shareCardBtn = document.getElementById('detail-share-card-btn');
+    if (shareCardBtn) {
+      shareCardBtn.onclick = () => this.generateSectionShareCard(item);
+    }
+
     const pinBtn = document.getElementById('detail-pin-btn');
     if (pinBtn) {
       pinBtn.onclick = () => {
@@ -1093,6 +1107,128 @@ export const ui = {
   async renderGlossaryView(query = {}) {
     await glossaryManager.renderGlossaryPage(this.appContainer, query);
     this.renderCompareTray();
+  },
+
+  renderNotFoundView(path = '') {
+    document.title = 'Page Not Found — BNS Mapper';
+    this.appContainer.innerHTML = `
+      <section class="empty-state status-brand-page" aria-labelledby="not-found-title">
+        <svg width="64" height="64" aria-hidden="true" style="margin-bottom: 16px;">
+          <use href="#bns-logo-symbol" />
+        </svg>
+        <h2 id="not-found-title">Page Not Found (404)</h2>
+        <p style="max-width: 480px; margin: 8px auto 20px;">
+          We could not find <code>${this.escapeHtml(path)}</code>. Use the button below to return to the BNS Mapper home screen.
+        </p>
+        <a href="#/" class="btn btn-primary">Back to Home &rarr;</a>
+      </section>
+    `;
+  },
+
+  renderOfflineView() {
+    document.title = 'Offline Mode — BNS Mapper';
+    this.appContainer.innerHTML = `
+      <section class="empty-state status-brand-page" aria-labelledby="offline-title">
+        <svg width="64" height="64" aria-hidden="true" style="margin-bottom: 16px;">
+          <use href="#bns-logo-symbol" />
+        </svg>
+        <h2 id="offline-title">You Are Currently Offline</h2>
+        <p style="max-width: 500px; margin: 8px auto 20px;">
+          Cached BNS chapters, search, glossary, and saved sections continue to work offline. Reconnect anytime to sync updates.
+        </p>
+        <a href="#/" class="btn btn-primary">Back to Home &rarr;</a>
+      </section>
+    `;
+  },
+
+  generateSectionShareCard(item) {
+    const canvas = document.createElement('canvas');
+    canvas.width = 1200;
+    canvas.height = 630;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+
+    // Brand Navy background
+    ctx.fillStyle = '#1B2A4A';
+    ctx.fillRect(0, 0, 1200, 630);
+
+    // Subtle Paper card frame
+    ctx.fillStyle = '#F6F0E2';
+    ctx.beginPath();
+    ctx.roundRect(48, 48, 1104, 534, 24);
+    ctx.fill();
+
+    // Amber top accent bar
+    ctx.fillStyle = '#E8A33D';
+    ctx.fillRect(48, 48, 1104, 14);
+
+    // Mini brand icon mark
+    ctx.fillStyle = '#1B2A4A';
+    ctx.beginPath();
+    ctx.roundRect(92, 92, 64, 64, 14);
+    ctx.fill();
+    ctx.strokeStyle = '#8C9BB8';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(104, 108, 22, 30);
+    ctx.fillStyle = '#F6F0E2';
+    ctx.fillRect(122, 114, 22, 30);
+    ctx.fillStyle = '#E8A33D';
+    ctx.beginPath();
+    ctx.arc(124, 140, 8, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Header brand text
+    ctx.fillStyle = '#1B2A4A';
+    ctx.font = 'bold 30px Georgia, serif';
+    ctx.fillText('BNS Mapper', 174, 134);
+
+    // Mapping headline
+    const ipcLabel = this.formatSections(item.ipc);
+    const bnsLabel = this.formatSections(item.bns);
+    ctx.fillStyle = '#E8A33D';
+    ctx.beginPath();
+    ctx.roundRect(92, 195, 520, 64, 12);
+    ctx.fill();
+
+    ctx.fillStyle = '#1B2A4A';
+    ctx.font = 'bold 34px monospace';
+    ctx.fillText(`IPC ${ipcLabel}  →  BNS ${bnsLabel}`, 116, 238);
+
+    // Title
+    ctx.fillStyle = '#1B2A4A';
+    ctx.font = 'bold 40px Georgia, serif';
+    const titleWords = String(item.title || '').split(' ');
+    let line = '';
+    let y = 325;
+    for (const w of titleWords) {
+      const test = line ? `${line} ${w}` : w;
+      if (ctx.measureText(test).width > 1000) {
+        ctx.fillText(line, 92, y);
+        line = w;
+        y += 50;
+      } else {
+        line = test;
+      }
+    }
+    if (line) ctx.fillText(line, 92, y);
+
+    // Chapter + Disclaimer footer
+    ctx.fillStyle = '#5B6B8A';
+    ctx.font = '24px sans-serif';
+    ctx.fillText(`Chapter ${item.chapter || '—'} • Study aid, not legal advice. Official BNS text is authoritative.`, 92, 540);
+
+    canvas.toBlob((blob) => {
+      if (!blob) return;
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${item.id}-share-card.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      this.showToast('Share card PNG downloaded!', 'success');
+    }, 'image/png');
   },
 
   // -------------------------------------------------------------
@@ -1344,8 +1480,13 @@ export const ui = {
     this.appContainer.innerHTML = `
       <section class="bookmarks-view" aria-labelledby="bookmarks-title">
         <div class="print-header">
-          <h1>BNS Mapper — My Sections Cheat Sheet</h1>
-          <p>Indian Penal Code &harr; Bharatiya Nyaya Sanhita Quick Reference Guide</p>
+          <svg class="print-header-logo" width="42" height="42" aria-hidden="true">
+            <use href="#bns-logo-symbol" />
+          </svg>
+          <div>
+            <h1>BNS Mapper — My Sections Cheat Sheet</h1>
+            <p>Indian Penal Code &harr; Bharatiya Nyaya Sanhita Quick Reference Guide</p>
+          </div>
         </div>
 
         <div class="bookmarks-view-header">
@@ -1989,6 +2130,12 @@ export const ui = {
 
     container.innerHTML = `
       <div class="question-card quiz-card-animated" style="text-align: center; padding: 40px 20px;">
+        <div style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+          <svg width="36" height="36" aria-hidden="true">
+            <use href="#bns-logo-symbol" />
+          </svg>
+          <span style="font-family: var(--font-serif); font-weight: 700; font-size: 1.1rem; color: var(--text-primary);">BNS Mapper</span>
+        </div>
         <h3 style="font-size: 2rem; margin-bottom: 8px;">Session Complete!</h3>
         <p style="margin-bottom: 24px;">Here is how you performed on this practice set:</p>
 

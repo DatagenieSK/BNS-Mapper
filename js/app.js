@@ -25,8 +25,9 @@ async function bootstrap() {
   ui.init(container);
 
   const isFirstVisit = storage.isSplashNeeded();
+  const isOffline = typeof navigator !== 'undefined' && navigator.onLine === false;
   const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const isFastExit = !isFirstVisit || prefersReducedMotion || storage.isLowTierDevice();
+  const isFastExit = !isFirstVisit || isOffline || prefersReducedMotion || storage.isLowTierDevice();
 
   if (isFastExit) {
     ui.updateSplashProgress(100, 'Ready');
@@ -242,6 +243,12 @@ async function bootstrap() {
     })
     .addRoute('#/coverage', (params, query) => {
       ui.renderCoverageView(query);
+    })
+    .addRoute('#/offline', () => {
+      ui.renderOfflineView();
+    })
+    .setNotFoundHandler((path) => {
+      ui.renderNotFoundView(path);
     });
 
   bindGlobalControls();

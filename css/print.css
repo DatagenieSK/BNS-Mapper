@@ -38,15 +38,23 @@
 
   /* Printable Header */
   .print-header {
-    display: block !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 14px !important;
     border-bottom: 2px solid #000;
     padding-bottom: 12px;
     margin-bottom: 20px;
   }
 
+  .print-header-logo {
+    width: 42px !important;
+    height: 42px !important;
+    filter: grayscale(100%) contrast(140%);
+  }
+
   .print-header h1 {
-    font-size: 22pt;
-    margin: 0 0 4px;
+    font-size: 20pt;
+    margin: 0 0 2px;
     color: #000;
   }
 

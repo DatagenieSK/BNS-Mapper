@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo/logo-horizontal.svg" alt="BNS Mapper — IPC to BNS Criminal Law Navigator" width="320" />
+</p>
+
 # BNS Mapper
 
 > **IPC &harr; BNS Criminal Law Navigator**  
@@ -170,6 +174,31 @@ Every entry in `data/chapters/chXX.json` satisfies `data/schema.json`:
   "source": ""
 }
 ```
+
+---
+
+## Brand
+
+### Color Tokens
+- `--brand-navy`: `#1B2A4A` (Primary ink in light mode, surface anchor in dark mode)
+- `--brand-paper`: `#F6F0E2` (Warm editorial paper background in light mode, primary text in dark mode)
+- `--brand-amber`: `#E8A33D` (Arrow badge, focus highlights, and active accents)
+- `--brand-muted`: `#8C9BB8` (Muted secondary page outlines & dark-mode secondary labels)
+- `--brand-ink-soft`: `#5B6B8A` (Muted secondary labels on paper)
+
+### Typography
+- **Brand Wordmark & Headings:** Charter / Cambria / Georgia serif (`--font-serif`)
+- **UI & Multilingual Scripts:** System Sans with `Noto Sans Devanagari` (Hindi) and `Noto Sans Bengali` (Bengali)
+- **Statutory Section Numbers:** Monospace (`--font-mono`)
+
+### Logo Usage Rules
+- **Do not** stretch, skew, recolour, or add drop-shadows/glows to the logo mark.
+- **Clear space:** Maintain padding around the logo equal to at least the height of the amber arrow badge.
+- **Minimum size:** Keep the icon mark at **24 px** or larger so the two-page outline and arrow badge remain crisp.
+- **PWA Icons:** Current PNGs (`assets/logo/logo-icon-192.png` and `logo-icon-512.png`) have rounded corners baked in and use `"purpose": "any"` in `manifest.json`. Full-bleed `"maskable"` versions can be added later.
+
+### Maintainer Notes (GitHub Social Preview)
+- To set the repository's social preview image on GitHub, open **Settings → General → Social preview → Edit → Upload an image** and upload `assets/logo/logo-icon-512.png` (or `assets/logo/og-image.png` for wide 1200×630 cards).
 
 ---
 

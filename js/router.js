@@ -10,9 +10,15 @@ export class Router {
     this.historyStack = [];
     this.scrollPositions = new Map();
     this.isBackNavigation = false;
+    this.notFoundHandler = null;
 
     window.addEventListener('hashchange', () => this.handleRouting());
     window.addEventListener('load', () => this.handleRouting());
+  }
+
+  setNotFoundHandler(handler) {
+    this.notFoundHandler = handler;
+    return this;
   }
 
   addRoute(pattern, handler) {
@@ -147,7 +153,11 @@ export class Router {
     }
 
     if (!matched) {
-      this.navigate('#/');
+      if (this.notFoundHandler) {
+        this.notFoundHandler(pathWithHash);
+      } else {
+        this.navigate('#/');
+      }
     }
   }
 
