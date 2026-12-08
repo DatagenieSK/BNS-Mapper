@@ -183,6 +183,12 @@ export class Router {
     window.dispatchEvent(new CustomEvent('route-changed', {
       detail: { path: activeHash, isBack }
     }));
+
+    // Announce route title change to screen readers
+    const srEl = document.getElementById('sr-announcements');
+    if (srEl && document.title) {
+      srEl.textContent = `Navigated to ${document.title}`;
+    }
   }
 
   updateActiveNavLinks(activeHash) {

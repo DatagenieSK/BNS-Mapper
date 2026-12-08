@@ -221,7 +221,7 @@ export const punishmentsExplorer = {
       <section class="punishments-explorer-view" aria-labelledby="punishments-title">
         <div class="pe-header">
           <div>
-            <h2 id="punishments-title" style="font-size: 2.1rem; margin-bottom: 6px;">Punishment &amp; BNSS Classification Explorer</h2>
+            <h1 id="punishments-title" style="font-size: 2.1rem; margin-bottom: 6px;">Punishment &amp; BNSS Classification Explorer</h1>
             <p style="color: var(--text-secondary); max-width: 780px; margin: 0;">
               Filter Bharatiya Nyaya Sanhita offences by imprisonment range, fine, rigorousness, and BNSS First Schedule procedural classification.
             </p>
@@ -401,7 +401,7 @@ export const punishmentsExplorer = {
 
           ${filtered.length === 0 ? `
             <div class="empty-state">
-              <h3>No sections match these punishment or classification filters</h3>
+              <h2>No sections match these punishment or classification filters</h2>
               <p>Try widening the imprisonment range or resetting the classification filters.</p>
               <button type="button" id="pe-empty-reset-btn" class="btn btn-primary" style="margin-top: 12px;">
                 Reset All Filters
@@ -518,7 +518,7 @@ export const punishmentsExplorer = {
           </div>
           ${this.renderIpcCue(sec)}
         </div>
-        <h3 class="card-title"><a href="#/section/${this.escapeHtml(sec.id)}">${this.escapeHtml(sec.title)}</a></h3>
+        <h2 class="card-title"><a href="#/section/${this.escapeHtml(sec.id)}">${this.escapeHtml(sec.title)}</a></h2>
         <div style="font-size: 0.85rem; margin-bottom: 8px;">
           <strong>Max:</strong> ${this.escapeHtml(this.formatMaxPunishment(sec))} &bull; <strong>Fine:</strong> ${this.escapeHtml(fineStr)}
         </div>

@@ -104,20 +104,22 @@ export const ui = {
     if (status && statusText) status.textContent = statusText;
   },
 
-  dismissSplash() {
+  dismissSplash(immediate = false) {
     const splash = document.getElementById('splash-screen');
     if (!splash) return;
     this.updateSplashProgress(100, 'Codification loaded');
     storage.markSplashShown();
+    if (immediate) {
+      splash.remove();
+      return;
+    }
+    splash.classList.add('fade-out');
     setTimeout(() => {
-      splash.classList.add('fade-out');
-      setTimeout(() => {
-        splash.remove();
-        if (!storage.getTourCompleted()) {
-          setTimeout(() => this.startTour(), 700);
-        }
-      }, 450);
-    }, 200);
+      splash.remove();
+      if (!storage.getTourCompleted()) {
+        setTimeout(() => this.startTour(), 400);
+      }
+    }, 240);
   },
 
   // -------------------------------------------------------------
@@ -215,7 +217,7 @@ export const ui = {
   // View 1: Search & Explorer View
   // -------------------------------------------------------------
   renderSearchView({ query = '', filterChange = 'all', page = 1, size = null, style = null } = {}) {
-    document.title = 'BNS Mapper — Criminal Law Transition Navigator';
+    document.title = 'BNS Mapper — IPC to BNS 2023 Converter & Section Lookup';
     this.activeFilterChange = filterChange;
     this.lastSearchQuery = query;
 
@@ -271,12 +273,12 @@ export const ui = {
         </div>
 
         <div class="hero-brand-logo-wrap" aria-hidden="true">
-          <svg class="hero-brand-logo" width="64" height="64">
+          <svg class="hero-brand-logo" width="64" height="64" aria-hidden="true" focusable="false">
             <use href="#bns-logo-symbol" />
           </svg>
         </div>
 
-        <h2 id="hero-title" class="hero-title">${this.escapeHtml(i18n.t('hero_title', 'Navigate Indian Criminal Law'))}</h2>
+        <h1 id="hero-title" class="hero-title">${this.escapeHtml(i18n.t('hero_title', 'Navigate Indian Criminal Law'))}</h1>
         <p class="hero-subtitle">
           ${this.escapeHtml(i18n.t('hero_subtitle', 'Instant multi-section cross-reference'))} (<strong>${statutePairName}</strong>)
         </p>
@@ -288,7 +290,7 @@ export const ui = {
 
         <div class="search-box-wrapper">
           <div class="search-input-container">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
@@ -359,7 +361,7 @@ export const ui = {
       ${(!query && filterChange === 'all') ? `
         <section class="explainer-section" aria-label="How IPC became BNS">
           <div class="explainer-header">
-            <h3>How the Indian Penal Code Became BNS</h3>
+            <h2>How the Indian Penal Code Became BNS</h2>
             <p>Three core architectural shifts defining India's substantive criminal law transition</p>
           </div>
           <div class="explainer-steps">
@@ -396,7 +398,7 @@ export const ui = {
 
         ${results.length === 0 ? `
           <div class="empty-state">
-            <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               <line x1="8" y1="11" x2="14" y2="11"></line>
@@ -508,9 +510,9 @@ export const ui = {
             <span class="badge badge-omitted">No direct BNS equivalent</span>
           </div>
 
-          <h3 class="card-title">
+          <h2 class="card-title">
             <a href="#/section/${item.id}">${highlightedTitle}</a>
-          </h3>
+          </h2>
 
           <p class="card-explanation">${highlightedExplanation}</p>
 
@@ -560,9 +562,9 @@ export const ui = {
           ${this.getBadgeHtml(item.change)}
         </div>
 
-        <h3 class="card-title">
+        <h2 class="card-title">
           <a href="#/section/${item.id}">${highlightedTitle}</a>
-        </h3>
+        </h2>
 
         <p class="card-explanation">${highlightedExplanation}</p>
 
@@ -705,7 +707,7 @@ export const ui = {
         const emptyDiv = document.createElement('div');
         emptyDiv.className = 'empty-state';
         emptyDiv.innerHTML = `
-          <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             <line x1="8" y1="11" x2="14" y2="11"></line>
@@ -848,7 +850,7 @@ export const ui = {
       document.title = 'Section Not Found — BNS Mapper';
       this.appContainer.innerHTML = `
         <div class="empty-state" style="margin-top: 40px;">
-          <h2>Section Not Found</h2>
+          <h1>Section Not Found</h1>
           <p style="margin-bottom: 24px;">Could not locate section "${this.escapeHtml(idOrNumber)}" in current database.</p>
           <a href="#/" class="btn btn-primary">&larr; Back to Search</a>
         </div>
@@ -858,8 +860,11 @@ export const ui = {
 
     const bnsLabel = this.formatSections(item.bns);
     const ipcLabel = this.formatSections(item.ipc);
+    const hasIpc = ipcLabel && ipcLabel !== 'None';
 
-    document.title = `IPC ${ipcLabel} → BNS ${bnsLabel}: ${item.title} — BNS Mapper`;
+    document.title = hasIpc
+      ? `BNS Section ${bnsLabel} (IPC ${ipcLabel}): ${item.title} — BNS Mapper`
+      : `BNS Section ${bnsLabel}: ${item.title} — BNS Mapper`;
     const isBookmarked = storage.isBookmarked(item.id);
     const isPinned = storage.isComparing(item.id);
 
@@ -930,7 +935,7 @@ export const ui = {
             `}
           </div>
 
-          <h2 id="detail-title" class="detail-title">${this.escapeHtml(item.title)}</h2>
+          <h1 id="detail-title" class="detail-title">${this.escapeHtml(item.title)}</h1>
 
           <div class="mapping-banner-box">
             <div>
@@ -1109,7 +1114,7 @@ export const ui = {
         <svg width="64" height="64" aria-hidden="true" style="margin-bottom: 16px;">
           <use href="#bns-logo-symbol" />
         </svg>
-        <h2 id="not-found-title">Page Not Found (404)</h2>
+        <h1 id="not-found-title">Page Not Found (404)</h1>
         <p style="max-width: 480px; margin: 8px auto 20px;">
           We could not find <code>${this.escapeHtml(path)}</code>. Use the button below to return to the BNS Mapper home screen.
         </p>
@@ -1125,7 +1130,7 @@ export const ui = {
         <svg width="64" height="64" aria-hidden="true" style="margin-bottom: 16px;">
           <use href="#bns-logo-symbol" />
         </svg>
-        <h2 id="offline-title">You Are Currently Offline</h2>
+        <h1 id="offline-title">You Are Currently Offline</h1>
         <p style="max-width: 500px; margin: 8px auto 20px;">
           Cached BNS chapters, search, glossary, and saved sections continue to work offline. Reconnect anytime to sync updates.
         </p>
@@ -1228,7 +1233,7 @@ export const ui = {
   // View 3: Chapter Browser (Chapters Index Grouping)
   // -------------------------------------------------------------
   renderChaptersView({ filterChange = 'all' } = {}) {
-    document.title = 'Chapters & Categories — BNS Mapper';
+    document.title = 'BNS Chapters I–XX Browser — BNS Mapper';
     const allSections = searchEngine.getAllSections();
     const filtered = filterChange === 'all'
       ? allSections
@@ -1247,7 +1252,7 @@ export const ui = {
     this.appContainer.innerHTML = `
       <section class="chapters-view-container" aria-labelledby="chapters-title">
         <div style="margin-bottom: 20px;">
-          <h2 id="chapters-title" style="font-size: 2rem; margin-bottom: 8px;">Chapter Browser</h2>
+          <h1 id="chapters-title" style="font-size: 2rem; margin-bottom: 8px;">Chapter Browser</h1>
           <p>Explore provisions organized by BNS chapters (Chapters I to XX) with multi-section mappings.</p>
         </div>
 
@@ -1266,11 +1271,11 @@ export const ui = {
               <div class="chapter-group">
                 <div class="chapter-header" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
                   <div>
-                    <h3 class="chapter-title">
+                    <h2 class="chapter-title">
                       <a href="#/chapters/${chKey.toLowerCase()}" style="color: var(--text-primary); text-decoration: none;">
                         Chapter ${this.escapeHtml(chKey)}: ${this.escapeHtml(chTitle)}
                       </a>
-                    </h3>
+                    </h2>
                   </div>
                   <div style="display: flex; align-items: center; gap: 10px;">
                     <span class="chapter-count-badge">${items.length} ${items.length === 1 ? 'section' : 'sections'}</span>
@@ -1328,7 +1333,7 @@ export const ui = {
       c.file.toLowerCase().includes(rawKey.toLowerCase())
     ) || { chapter: rawKey, title: `Chapter ${rawKey}`, range: '1-358' };
 
-    document.title = `Chapter ${chMeta.chapter}: ${chMeta.title} — BNS Mapper`;
+    document.title = `BNS Chapter ${chMeta.chapter}: ${chMeta.title} — BNS Mapper`;
 
     const filterChange = query.filter || 'all';
     const pageSize = query.size ? parseInt(query.size, 10) : getStoredPageSize();
@@ -1359,9 +1364,9 @@ export const ui = {
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px;">
             <div>
               <span class="card-chapter-tag" style="font-size: 0.85rem;">Chapter ${this.escapeHtml(chMeta.chapter)} • Sections ${this.escapeHtml(chMeta.range)}</span>
-              <h2 id="chapter-detail-title" style="font-size: 2.2rem; margin: 4px 0 6px;">
+              <h1 id="chapter-detail-title" style="font-size: 2.2rem; margin: 4px 0 6px;">
                 ${this.escapeHtml(chMeta.title)}
-              </h2>
+              </h1>
               <p style="color: var(--text-secondary); margin: 0;">
                 Showing statutory provisions codified in Chapter ${this.escapeHtml(chMeta.chapter)} of Bharatiya Nyaya Sanhita, 2023.
               </p>
@@ -1477,14 +1482,14 @@ export const ui = {
             <use href="#bns-logo-symbol" />
           </svg>
           <div>
-            <h1>BNS Mapper — My Sections Cheat Sheet</h1>
+            <p class="print-header-title" style="font-size: 20pt; font-weight: 700; margin: 0;">BNS Mapper — My Sections Cheat Sheet</p>
             <p>Indian Penal Code &harr; Bharatiya Nyaya Sanhita Quick Reference Guide</p>
           </div>
         </div>
 
         <div class="bookmarks-view-header">
           <div>
-            <h2 id="bookmarks-title" style="font-size: 2rem; margin-bottom: 4px;">My Saved Sections</h2>
+            <h1 id="bookmarks-title" style="font-size: 2rem; margin-bottom: 4px;">My Saved Sections</h1>
             <p>Your custom study list saved locally on this browser (${savedSections.length} sections bookmarked).</p>
           </div>
 
@@ -1507,7 +1512,7 @@ export const ui = {
 
         ${savedSections.length === 0 ? `
           <div class="empty-state">
-            <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg class="empty-state-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
               <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
             </svg>
             <h3>No Bookmarked Sections Yet</h3>
@@ -1623,7 +1628,7 @@ export const ui = {
       <section class="quiz-container" aria-labelledby="quiz-page-title">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
           <div>
-            <h2 id="quiz-page-title" style="font-size: 2rem; margin-bottom: 4px;">${this.escapeHtml(i18n.t('quiz_title', 'Law Student Quiz Mode'))}</h2>
+            <h1 id="quiz-page-title" style="font-size: 2rem; margin-bottom: 4px;">${this.escapeHtml(i18n.t('quiz_title', 'Law Student Quiz Mode'))}</h1>
             <p>${this.escapeHtml(i18n.t('quiz_subtitle', 'Test your knowledge of the transition from IPC to BNS with instant feedback.'))}</p>
           </div>
           <div style="display: flex; gap: 8px;">
@@ -1686,7 +1691,7 @@ export const ui = {
 
         <section style="margin-top: 40px;" aria-labelledby="dashboard-title">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-            <h3 id="dashboard-title" style="font-size: 1.5rem;">Study Performance Dashboard</h3>
+            <h2 id="dashboard-title" style="font-size: 1.5rem;">Study Performance Dashboard</h2>
             <div class="streak-flame ${stats.currentStreak >= 3 ? 'celebration-burst' : ''}" title="Consecutive sessions with 70%+ score">
               🔥 <span>${stats.currentStreak} Session Streak</span> (Max: ${stats.maxStreak})
             </div>
@@ -1856,7 +1861,7 @@ export const ui = {
     const pathD = points.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
 
     return `
-      <svg class="svg-chart" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none">
+      <svg class="svg-chart" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="Quiz accuracy trend chart">
         <line x1="${padding}" y1="${height - padding}" x2="${width - padding}" y2="${height - padding}" stroke="var(--border-strong)" stroke-width="1" />
         <line x1="${padding}" y1="${padding}" x2="${width - padding}" y2="${padding}" stroke="var(--border-light)" stroke-dasharray="4" />
         <text x="4" y="${padding + 4}" fill="var(--text-muted)" font-size="9" font-family="sans-serif">100%</text>
@@ -2133,7 +2138,7 @@ export const ui = {
         <p style="margin-bottom: 24px;">Here is how you performed on this practice set:</p>
 
         <div style="position: relative; width: 120px; height: 120px; margin: 0 auto 20px;">
-          <svg width="120" height="120" viewBox="0 0 100 100">
+          <svg width="120" height="120" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
             <circle cx="50" cy="50" r="42" stroke="var(--bg-muted)" stroke-width="8" fill="none" />
             <circle id="quiz-score-circle" cx="50" cy="50" r="42" stroke="${pct >= 70 ? 'var(--color-success)' : 'var(--accent)'}" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)" style="transition: stroke-dashoffset 1s ease-out;" />
           </svg>
@@ -2277,7 +2282,7 @@ export const ui = {
         </nav>
 
         <div style="text-align: center; margin-bottom: 20px;">
-          <h2 id="flashcards-title" style="font-size: 2rem; margin-bottom: 6px;">Leitner Spaced Repetition</h2>
+          <h1 id="flashcards-title" style="font-size: 2rem; margin-bottom: 6px;">Leitner Spaced Repetition</h1>
           <p>Click card to flip between Old Law and New Sanhita. Cards advance to Box 5 as you master them.</p>
         </div>
 
@@ -2410,7 +2415,7 @@ export const ui = {
       <section class="detail-view" aria-labelledby="whats-new-title">
         <div style="margin-bottom: 24px;">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 8px;">
-            <h2 id="whats-new-title" style="font-size: 2.2rem; margin: 0;">What's New in Bharatiya Nyaya Sanhita, 2023</h2>
+            <h1 id="whats-new-title" style="font-size: 2.2rem; margin: 0;">What's New in Bharatiya Nyaya Sanhita, 2023</h1>
             <span class="badge badge-new" style="font-size: 0.9rem; padding: 6px 14px;">
               ${newSections.length} Brand-New Statutory Provisions
             </span>
@@ -2439,11 +2444,11 @@ export const ui = {
                 </div>
               </div>
 
-              <h3 style="font-size: 1.35rem; margin-bottom: 8px;">
+              <h2 style="font-size: 1.35rem; margin-bottom: 8px;">
                 <a href="#/section/${sec.id}" style="color: var(--text-primary); text-decoration: none;">
                   ${this.escapeHtml(sec.title)} &rarr;
                 </a>
-              </h3>
+              </h2>
 
               <div style="margin-bottom: 12px; font-size: 0.95rem; line-height: 1.5; color: var(--text-secondary);">
                 ${this.escapeHtml(sec.new_text)}
@@ -2576,7 +2581,7 @@ export const ui = {
       <section class="detail-view" aria-labelledby="coverage-page-title">
         <div style="margin-bottom: 24px;">
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 8px;">
-            <h2 id="coverage-page-title" style="font-size: 2.2rem; margin: 0;">BNS Codification &amp; Verification Dashboard</h2>
+            <h1 id="coverage-page-title" style="font-size: 2.2rem; margin: 0;">BNS Codification &amp; Verification Dashboard</h1>
             <span class="badge badge-modified" style="font-size: 0.9rem; padding: 6px 14px;">
               All 20 Chapters Accounted For
             </span>
@@ -2688,7 +2693,7 @@ export const ui = {
 
         <!-- Verification Workflow Banner -->
         <div class="detail-header-card" style="background: var(--bg-subtle); border-left: 4px solid var(--accent); margin-bottom: 28px;">
-          <h3 style="font-size: 1.25rem; margin-bottom: 8px;">Community Gazette Verification Workflow</h3>
+          <h2 style="font-size: 1.25rem; margin-bottom: 8px;">Community Gazette Verification Workflow</h2>
           <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px;">
             Law students and advocates: help verify provisions against the official Ministry of Law &amp; Justice Gazette (Act No. 45 of 2023). Pick any chapter below, check the operative summaries and punishment terms, and submit a pull request flipping <code>"verified": true</code>!
           </p>
@@ -2705,7 +2710,7 @@ export const ui = {
         <!-- Chapter-by-Chapter Coverage Breakdown with Pagination -->
         <div style="margin-bottom: 16px;">
           <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;">
-            <h3 style="font-size: 1.4rem; margin: 0;">Chapter-by-Chapter Codification &amp; Verification Status</h3>
+            <h2 style="font-size: 1.4rem; margin: 0;">Chapter-by-Chapter Codification &amp; Verification Status</h2>
             <span style="font-size: 0.85rem; color: var(--text-secondary);">
               Showing Chapters ${(chCurrentPage - 1) * chPageSize + 1}–${Math.min(chCurrentPage * chPageSize, chapterRows.length)} of ${chapterRows.length}
             </span>
@@ -2720,11 +2725,11 @@ export const ui = {
                   <div style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">
                     Chapter ${ch.chapter} &bull; Sections ${ch.range}
                   </div>
-                  <h4 style="font-size: 1.15rem; margin-top: 2px;">
+                  <h3 style="font-size: 1.15rem; margin-top: 2px;">
                     <a href="#/chapters/${ch.chapter.toLowerCase()}" style="color: var(--text-primary); text-decoration: none;">
                       ${this.escapeHtml(ch.title)}
                     </a>
-                  </h4>
+                  </h3>
                 </div>
 
                 <div style="display: flex; align-items: center; gap: 8px;">
@@ -2778,7 +2783,7 @@ export const ui = {
 
         <!-- Section-by-Section Verification Table (Paginated across all 358 sections) -->
         <div style="margin-top: 40px; margin-bottom: 16px;">
-          <h3 id="sec-coverage-heading" style="font-size: 1.4rem; margin-bottom: 8px;">Section-by-Section Verification Table</h3>
+          <h2 id="sec-coverage-heading" style="font-size: 1.4rem; margin-bottom: 8px;">Section-by-Section Verification Table</h2>
           <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 16px;">
             Comprehensive registry of all 358 codified Bharatiya Nyaya Sanhita sections with gazette review statuses.
           </p>
@@ -2890,7 +2895,7 @@ export const ui = {
       <section class="detail-view" style="max-width: 1100px;" aria-labelledby="compare-mode-title">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 24px;">
           <div>
-            <h2 id="compare-mode-title" style="font-size: 2rem; margin-bottom: 4px;">Side-by-Side Comparison Mode</h2>
+            <h1 id="compare-mode-title" style="font-size: 2rem; margin-bottom: 4px;">Side-by-Side Comparison Mode</h1>
             <p>Pin up to 3 provisions from search results to evaluate differences simultaneously.</p>
           </div>
           ${pinnedSections.length > 0 ? `
@@ -2920,7 +2925,7 @@ export const ui = {
                   <button class="remove-pin-btn icon-btn" data-unpin-id="${sec.id}" title="Remove from comparison">&times;</button>
                 </div>
 
-                <h3 style="font-size: 1.15rem;"><a href="#/section/${sec.id}">${this.escapeHtml(sec.title)}</a></h3>
+                <h2 style="font-size: 1.15rem;"><a href="#/section/${sec.id}">${this.escapeHtml(sec.title)}</a></h2>
 
                 <div class="punishment-box">
                   <div class="punishment-tag">New Punishment:</div>

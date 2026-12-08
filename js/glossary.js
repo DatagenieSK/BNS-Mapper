@@ -184,9 +184,9 @@ class GlossaryManager {
       <section class="glossary-view" aria-labelledby="glossary-page-title">
         <div class="pe-header">
           <div>
-            <h2 id="glossary-page-title" style="font-size: 2.1rem; margin-bottom: 6px;">
+            <h1 id="glossary-page-title" style="font-size: 2.1rem; margin-bottom: 6px;">
               ${this.escapeHtml(i18n.t('glossary_title', 'Multilingual Legal Glossary'))}
-            </h2>
+            </h1>
             <p style="color: var(--text-secondary); margin: 0;">
               ${this.escapeHtml(i18n.t('glossary_subtitle', 'Core BNS criminal law terms in English, Hindi (हिन्दी), and Bengali (বাংলা).'))}
             </p>
@@ -236,7 +236,7 @@ class GlossaryManager {
 
           ${filtered.length === 0 ? `
             <div class="empty-state">
-              <h3>No matching glossary terms</h3>
+              <h2>No matching glossary terms</h2>
               <p>Try another keyword or reset the A–Z filter.</p>
             </div>
           ` : `
@@ -272,7 +272,7 @@ class GlossaryManager {
       <article class="glossary-card" data-term-id="${this.escapeHtml(term.id)}">
         <div class="glossary-card-top">
           <div>
-            <h3 class="glossary-term-heading">${this.escapeHtml(primaryTerm)}</h3>
+            <h2 class="glossary-term-heading">${this.escapeHtml(primaryTerm)}</h2>
             ${activeLang !== 'en' ? `<div class="glossary-en-sub">English: ${this.escapeHtml(term.term_en)}</div>` : ''}
           </div>
           <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap;">

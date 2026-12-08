@@ -230,10 +230,10 @@ class RelationsManager {
             const isExternal = type === 'procedure' || type === 'evidence';
             return `
               <div class="related-group-box">
-                <h3 class="related-group-title">
+                <h2 class="related-group-title">
                   ${RELATION_LABELS[type]}
                   ${isExternal ? '<span class="external-pair-pill">External Pair</span>' : ''}
-                </h3>
+                </h2>
                 <div class="related-items-list">
                   ${entries.map(({ rel, target }) => this.renderRelatedLinkItem(rel, target, false)).join('')}
                 </div>

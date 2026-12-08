@@ -110,7 +110,7 @@ class CasesManager {
                   <span class="badge badge-modified">${this.escapeHtml(c.court)} &bull; ${c.year}</span>
                   <span class="case-principle-chip">${this.escapeHtml(c.principle)}</span>
                 </div>
-                <h3 class="case-card-title">${this.escapeHtml(c.name)}</h3>
+                <h2 class="case-card-title">${this.escapeHtml(c.name)}</h2>
                 <div class="case-ipc-note">
                   ${this.escapeHtml(i18n.t('cases_decided_under', 'Decided under'))} <strong>${this.escapeHtml(c.decided_under)}</strong>, ${this.escapeHtml(i18n.t('cases_now_bns', 'now'))} <strong>BNS ${this.escapeHtml(bnsStr)}</strong>
                   ${c.citation ? ` &bull; <span style="font-family: var(--font-mono);">${this.escapeHtml(c.citation)}</span>` : ''}
@@ -176,7 +176,7 @@ class CasesManager {
     appContainer.innerHTML = `
       <section class="cases-explorer-view" aria-labelledby="cases-page-title">
         <div style="margin-bottom: 18px;">
-          <h2 id="cases-page-title" style="font-size: 2.1rem; margin-bottom: 6px;">${this.escapeHtml(i18n.t('cases_title', 'Landmark Case Law Explorer'))}</h2>
+          <h1 id="cases-page-title" style="font-size: 2.1rem; margin-bottom: 6px;">${this.escapeHtml(i18n.t('cases_title', 'Landmark Case Law Explorer'))}</h1>
           <div class="pe-notice-banner" role="note" style="margin-top: 8px;">
             <strong>Study Aid Notice:</strong> ${this.escapeHtml(i18n.t('cases_disclaimer', 'Case summaries are study aids. Read the full judgment before relying on them.'))}
             Judgments decided under the IPC are mapped to their corresponding BNS provisions for comparative study.
@@ -248,7 +248,7 @@ class CasesManager {
 
           ${filtered.length === 0 ? `
             <div class="empty-state">
-              <h3>No matching landmark cases</h3>
+              <h2>No matching landmark cases</h2>
               <p>Try clearing your search or broadening the year/court filters.</p>
               <button type="button" id="cases-empty-reset-btn" class="btn btn-primary" style="margin-top: 12px;">
                 ${this.escapeHtml(i18n.t('btn_reset_filters', 'Reset All Filters'))}
@@ -268,7 +268,7 @@ class CasesManager {
                       <span class="badge badge-modified">${this.escapeHtml(c.court)} &bull; ${c.year}</span>
                       <span class="case-principle-chip">${this.escapeHtml(c.principle)}</span>
                     </div>
-                    <h3 class="case-card-title">${this.escapeHtml(c.name)}</h3>
+                    <h2 class="case-card-title">${this.escapeHtml(c.name)}</h2>
                     <div class="case-ipc-note">
                       Decided under <strong>${this.escapeHtml(c.decided_under)}</strong> &rarr; ${mappedLinks}
                       ${c.citation ? ` &bull; <span style="font-family: var(--font-mono);">${this.escapeHtml(c.citation)}</span>` : ''}

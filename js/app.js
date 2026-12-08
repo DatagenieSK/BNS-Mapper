@@ -31,7 +31,7 @@ async function bootstrap() {
 
   if (isFastExit) {
     ui.updateSplashProgress(100, 'Ready');
-    setTimeout(() => ui.dismissSplash(), 220);
+    ui.dismissSplash(true);
   } else {
     ui.updateSplashProgress(15, 'Indexing statutory chapters...');
   }
@@ -285,9 +285,7 @@ async function bootstrap() {
   appRouter.handleRouting();
 
   if (!isFastExit) {
-    setTimeout(() => {
-      ui.dismissSplash();
-    }, 280);
+    ui.dismissSplash(false);
   }
 }
 
