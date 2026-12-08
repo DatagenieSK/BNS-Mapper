@@ -34,6 +34,9 @@ jobs:
       - name: Run Pagination Unit Tests
         run: node tests/test_pagination.js
 
+      - name: Build Static SEO Section Pages & Sitemap
+        run: node tools/build_seo_pages.mjs
+
   deploy:
     environment:
       name: github-pages
@@ -44,6 +47,14 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Build Static SEO Section Pages & Sitemap
+        run: node tools/build_seo_pages.mjs
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
