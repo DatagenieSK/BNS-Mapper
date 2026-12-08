@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-298",
-    "bns": ["298"],
-    "ipc": ["295"],
+    "bns": [
+      "298"
+    ],
+    "ipc": [
+      "295"
+    ],
     "title": "Injuring or defiling place of worship with intent to insult the religion of any class",
     "chapter": "XVI",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 298 replaces IPC Section 295 protecting sacred places and religious shrines from defilement and desecration. It penalizes physical destruction or defiling of religious sites committed with intent to insult any religious denomination.",
-    "tags": ["place of worship", "defilement", "religious feelings", "sacred object"],
+    "tags": [
+      "place of worship",
+      "defilement",
+      "religious feelings",
+      "sacred object"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-299",
-    "bns": ["299"],
-    "ipc": ["295A"],
+    "bns": [
+      "299"
+    ],
+    "ipc": [
+      "295A"
+    ],
     "title": "Deliberate and malicious acts intended to outrage religious feelings of any class by insulting its religion or religious beliefs",
     "chapter": "XVI",
     "change": "renumbered",
@@ -27,14 +43,26 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
     "punishment_new": "Imprisonment up to 3 years, or fine, or both",
     "explanation": "BNS Section 299 replaces IPC Section 295A penalizing deliberate speech, publications, or representations made with malicious intention to outrage religious feelings. This provision continues to require proof of calculated malice rather than casual criticism.",
-    "tags": ["religious feelings", "hate speech", "malicious intent", "outrage religion"],
+    "tags": [
+      "religious feelings",
+      "hate speech",
+      "malicious intent",
+      "outrage religion"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-300",
-    "bns": ["300"],
-    "ipc": ["296"],
+    "bns": [
+      "300"
+    ],
+    "ipc": [
+      "296"
+    ],
     "title": "Disturbing religious assembly",
     "chapter": "XVI",
     "change": "renumbered",
@@ -43,14 +71,26 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine, or both",
     "explanation": "BNS Section 300 replaces IPC Section 296 protecting congregation peace during lawful religious rites and gatherings. Disrupting legitimate prayer services or religious ceremonies carries imprisonment up to 1 year or fine.",
-    "tags": ["religious assembly", "worship disturbance", "prayer gathering", "religious peace"],
+    "tags": [
+      "religious assembly",
+      "worship disturbance",
+      "prayer gathering",
+      "religious peace"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-301",
-    "bns": ["301"],
-    "ipc": ["297"],
+    "bns": [
+      "301"
+    ],
+    "ipc": [
+      "297"
+    ],
     "title": "Trespassing on burial places, etc.",
     "chapter": "XVI",
     "change": "renumbered",
@@ -59,14 +99,27 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine, or both",
     "explanation": "BNS Section 301 replaces IPC Section 297 penalizing unauthorized intrusions or desecrations in cemeteries, burial plots, and cremation grounds. It also punishes causing indignity to any human corpse.",
-    "tags": ["burial ground", "crematorium", "trespass", "human corpse", "funeral"],
+    "tags": [
+      "burial ground",
+      "crematorium",
+      "trespass",
+      "human corpse",
+      "funeral"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-302",
-    "bns": ["302"],
-    "ipc": ["298"],
+    "bns": [
+      "302"
+    ],
+    "ipc": [
+      "298"
+    ],
     "title": "Uttering words, etc., with deliberate intent to wound religious feelings of any person",
     "chapter": "XVI",
     "change": "renumbered",
@@ -75,8 +128,16 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine, or both",
     "explanation": "BNS Section 302 replaces IPC Section 298 targeting interpersonal oral insults or provocative gestures aimed at wounding an individual's religious sentiments. It is a critical section number change since '302' in IPC was famously the section for murder punishment.",
-    "tags": ["wound religious feelings", "verbal insult", "religious sentiment", "section 302 shift"],
+    "tags": [
+      "wound religious feelings",
+      "verbal insult",
+      "religious sentiment",
+      "section 302 shift"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

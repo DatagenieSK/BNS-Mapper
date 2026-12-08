@@ -37,8 +37,15 @@ The BNS Mapper dataset has achieved complete statutory coverage across all **20 
      - **Section 4 & Section 303(2):** Community service as a statutory reformative sentencing alternative
 
 4. **Codification & Verification Coverage Dashboard (`#/coverage`)**
-   - Chapter-by-chapter progress indicators tracking how many sections are codified, verified, and clean of TODOs.
+   - Chapter-by-chapter progress indicators tracking how many sections are codified, verified, filled with structured `punishment` / `classification` data, and how many relations are reviewed.
    - Real-time animated progress bars for each of the 20 chapters.
+
+5. **Punishment & BNSS Classification Explorer (`#/punishments`)**
+   - Filter offences by dual-handle imprisonment range (years), punishment type (fine only, fixed imprisonment, life, death), rigorous/simple description, BNSS First Schedule classification (cognizable, bailable, compoundable, triable by), and IPC comparison (`increased` / `decreased` / `same` / `new`).
+   - Includes quick presets, inline SVG punishment distribution chart, side-by-side IPC vs BNS comparison drawer, CSV export, and print view.
+
+6. **Related-Sections Links & Mini Relation Map**
+   - Section detail pages group connected provisions into *See also*, *Aggravated form*, *Lesser form*, *Often charged together*, *Defences and exceptions*, *Procedure (BNSS)*, and *Evidence (BSA)* with an interactive inline SVG graph and list-view fallback.
 
 5. **Multi-Mode Quiz & Exam Practice (`#/quiz`)**
    - **Mixed Exam Practice:** 8 randomized questions drawing from all 20 chapters.
@@ -118,15 +125,23 @@ BNS-Mapper/
 │   ├── storage.js          # LocalStorage bookmarks, Leitner boxes, and quiz stats
 │   ├── quiz.js             # Multi-statute quiz generator & Leitner flashcard logic
 │   └── ui.js               # Accessible DOM renderers, animations, and dashboards
+│   ├── pagination.js       # Reusable client-side pagination & URL state sync
+│   ├── punishments.js      # Punishment Explorer (#/punishments) filters, SVG chart & CSV
+│   └── relations.js        # Related-Sections grouping, previews & mini SVG graph
 ├── data/
 │   ├── schema.json         # JSON Schema (Draft-07) for dataset
 │   ├── chapters.json       # Index of all 20 chapters with section ranges
 │   ├── chapters/           # Modular chapter files (chI.json to chXX.json)
+│   ├── relations.json      # Hand-reviewed cross-section & external-pair relations
+│   ├── suggested_relations.json # Auto-seeded candidate relations awaiting PR review
 │   ├── omitted_ipc.json    # Catalog of dropped/omitted IPC provisions
 │   ├── quiz_scenarios.json # 87 hand-crafted case scenarios across all chapters
 │   ├── sections.json       # Fallback consolidated IPC-to-BNS mapping records
 │   ├── bnss_sections.json  # CrPC -> BNSS sample dataset
 │   └── bsa_sections.json   # Evidence Act -> BSA sample dataset
+├── tools/
+│   ├── add_fields.mjs      # Migration script adding punishment/classification/related fields
+│   └── suggest_related.mjs # Generates candidate relations from shared tags & chapters
 └── scripts/
     └── validate.js         # Strict Node.js data integrity & 358-section coverage validator
 ```

@@ -7,6 +7,11 @@
 import { storage, DIRECTIONS, STATUTES } from './storage.js';
 import { searchEngine } from './search.js';
 import { quizEngine } from './quiz.js';
+import { relationsManager } from './relations.js';
+import { punishmentsExplorer } from './punishments.js';
+import { casesManager } from './cases.js';
+import { glossaryManager } from './glossary.js';
+import { i18n } from './i18n.js';
 import {
   getPageCount,
   clampPage,
@@ -270,10 +275,15 @@ export const ui = {
           <span id="hero-morph-new" class="morph-pill">BNS 1</span>
         </div>
 
-        <h2 id="hero-title" class="hero-title">Navigate Indian Criminal Law</h2>
+        <h2 id="hero-title" class="hero-title">${this.escapeHtml(i18n.t('hero_title', 'Navigate Indian Criminal Law'))}</h2>
         <p class="hero-subtitle">
-          Instant multi-section cross-reference for <strong>${statutePairName}</strong> with full operative extracts and plain-English analysis.
+          ${this.escapeHtml(i18n.t('hero_subtitle', 'Instant multi-section cross-reference'))} (<strong>${statutePairName}</strong>)
         </p>
+        ${i18n.getLang() !== 'en' ? `
+          <div class="pe-notice-banner" role="note" style="max-width: 760px; margin: 0 auto 14px; text-align: left;">
+            ${this.escapeHtml(i18n.t('authoritative_notice'))}
+          </div>
+        ` : ''}
 
         <div class="search-box-wrapper">
           <div class="search-input-container">
@@ -555,6 +565,29 @@ export const ui = {
 
         <p class="card-explanation">${highlightedExplanation}</p>
 
+        ${(() => {
+          const relItems = relationsManager.getCardRelated(item.id, 3);
+          const compareCandidates = relationsManager.getCompareCandidateIds(item.id);
+          if (relItems.length === 0) return '';
+          return `
+            <div class="card-related-row">
+              <span class="card-related-label">Related:</span>
+              <div class="card-related-pills">
+                ${relItems.map(({ target }) => `
+                  <a href="#/section/${target.id}" class="card-related-pill" title="${this.escapeHtml(target.title)}">
+                    ${this.escapeHtml(relationsManager.formatTargetCode(target))}
+                  </a>
+                `).join('')}
+              </div>
+              ${compareCandidates.length > 1 ? `
+                <button type="button" class="card-compare-related-btn compare-related-btn" data-compare-source="${this.escapeHtml(item.id)}" title="Send this section and up to 2 related sections to Compare Mode">
+                  Compare with related
+                </button>
+              ` : ''}
+            </div>
+          `;
+        })()}
+
         <div class="card-footer">
           <span class="card-chapter-tag" title="${chLabel}">${chLabel}</span>
           <a href="#/section/${item.id}" class="card-read-more" aria-label="Compare Section ${item.id}">
@@ -788,6 +821,22 @@ export const ui = {
         this.renderCompareTray();
       };
     });
+
+    document.querySelectorAll('.compare-related-btn').forEach(btn => {
+      btn.onclick = (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const sourceId = btn.getAttribute('data-compare-source');
+        const ids = relationsManager.getCompareCandidateIds(sourceId);
+        if (ids.length <= 1) return;
+        storage.clearCompare();
+        ids.slice(0, 3).forEach(id => storage.toggleCompare(id));
+        this.renderCompareTray();
+        this.showToast(`Added ${ids.slice(0, 3).length} related sections to Compare Mode`);
+        if (this.router) this.router.navigate('#/compare');
+        else window.location.hash = '#/compare';
+      };
+    });
   },
 
   // -------------------------------------------------------------
@@ -935,7 +984,7 @@ export const ui = {
 
         <section class="explanation-card" aria-labelledby="explanation-heading">
           <div class="section-label" id="explanation-heading">Plain-English Legal Analysis</div>
-          <p class="explanation-text">${this.escapeHtml(item.explanation)}</p>
+          <p class="explanation-text">${glossaryManager.annotateExplanationHtml(item.explanation)}</p>
 
           <div class="tags-row">
             ${(item.tags || []).map(t => `<span class="tag-item">#${this.escapeHtml(t)}</span>`).join('')}
@@ -952,6 +1001,10 @@ export const ui = {
             </span>
           </div>
         </section>
+
+        ${casesManager.renderSectionCasesBlock(item)}
+
+        ${relationsManager.renderDetailRelatedBlock(item)}
 
         <nav style="display: flex; justify-content: space-between; gap: 16px; margin-top: 32px;" aria-label="Adjacent provisions">
           ${prevItem ? `
@@ -1013,6 +1066,32 @@ export const ui = {
     }
 
     this.initReadingProgressBar();
+    this.renderCompareTray();
+    relationsManager.bindDetailEvents(this.router);
+    this.bindCardActions();
+  },
+
+  // -------------------------------------------------------------
+  // View 2b: Punishment & BNSS Classification Explorer
+  // -------------------------------------------------------------
+  renderPunishmentsView(query = {}) {
+    punishmentsExplorer.render(this.appContainer, query);
+    this.renderCompareTray();
+  },
+
+  // -------------------------------------------------------------
+  // View 2c: Landmark Case Law Explorer (#/cases)
+  // -------------------------------------------------------------
+  async renderCasesView(query = {}) {
+    await casesManager.renderCasesPage(this.appContainer, query);
+    this.renderCompareTray();
+  },
+
+  // -------------------------------------------------------------
+  // View 2d: Multilingual Legal Glossary (#/glossary)
+  // -------------------------------------------------------------
+  async renderGlossaryView(query = {}) {
+    await glossaryManager.renderGlossaryPage(this.appContainer, query);
     this.renderCompareTray();
   },
 
@@ -1410,8 +1489,8 @@ export const ui = {
       <section class="quiz-container" aria-labelledby="quiz-page-title">
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
           <div>
-            <h2 id="quiz-page-title" style="font-size: 2rem; margin-bottom: 4px;">Law Student Quiz Mode</h2>
-            <p>Test your knowledge of the transition from IPC to BNS with instant feedback.</p>
+            <h2 id="quiz-page-title" style="font-size: 2rem; margin-bottom: 4px;">${this.escapeHtml(i18n.t('quiz_title', 'Law Student Quiz Mode'))}</h2>
+            <p>${this.escapeHtml(i18n.t('quiz_subtitle', 'Test your knowledge of the transition from IPC to BNS with instant feedback.'))}</p>
           </div>
           <div style="display: flex; gap: 8px;">
             <a href="#/flashcards" class="btn btn-outline">
@@ -1429,13 +1508,17 @@ export const ui = {
             <div>
               <div class="section-label">Select Mode</div>
               <div class="filter-pills-row" style="justify-content: flex-start;">
-                <button class="filter-pill ${mode === 'mixed' ? 'active' : ''}" data-quiz-mode="mixed">Mixed Exam (8 Qs)</button>
-                <button class="filter-pill ${mode === 'timed' ? 'active' : ''}" data-quiz-mode="timed">Timed 60s Challenge</button>
-                <button class="filter-pill ${mode === 'match' ? 'active' : ''}" data-quiz-mode="match">Match the Pairs Game</button>
+                <button class="filter-pill ${mode === 'mixed' ? 'active' : ''}" data-quiz-mode="mixed">${this.escapeHtml(i18n.t('quiz_mode_mixed', 'Mixed Exam (8 Qs)'))}</button>
+                <button class="filter-pill ${mode === 'timed' ? 'active' : ''}" data-quiz-mode="timed">${this.escapeHtml(i18n.t('quiz_mode_timed', 'Timed 60s Challenge'))}</button>
+                <button class="filter-pill ${mode === 'match' ? 'active' : ''}" data-quiz-mode="match">${this.escapeHtml(i18n.t('quiz_mode_match', 'Match the Pairs Game'))}</button>
+                <button class="filter-pill ${mode === 'cases' ? 'active' : ''}" data-quiz-mode="cases">${this.escapeHtml(i18n.t('quiz_mode_cases', 'Landmark Cases Quiz'))}</button>
+                <button class="filter-pill ${mode === 'glossary_meaning' ? 'active' : ''}" data-quiz-mode="glossary_meaning">${this.escapeHtml(i18n.t('quiz_mode_glossary_meaning', 'Glossary: Pick Meaning'))}</button>
+                <button class="filter-pill ${mode === 'glossary_match' ? 'active' : ''}" data-quiz-mode="glossary_match">${this.escapeHtml(i18n.t('quiz_mode_glossary_match', 'Glossary: Match Term'))}</button>
+                <button class="filter-pill ${mode === 'glossary_reverse' ? 'active' : ''}" data-quiz-mode="glossary_reverse">${this.escapeHtml(i18n.t('quiz_mode_glossary_reverse', 'Glossary: HI/BN → EN'))}</button>
               </div>
             </div>
 
-            ${mode !== 'match' ? `
+            ${(mode !== 'match' && mode !== 'glossary_match') ? `
               <div style="display: flex; flex-wrap: wrap; gap: 20px;">
                 <div>
                   <div class="section-label">Chapter Filter</div>
@@ -1529,8 +1612,8 @@ export const ui = {
       startBtn.onclick = () => {
         const chSelect = document.getElementById('quiz-chapter-select');
         const selectedCh = chSelect ? chSelect.value : 'all';
-        if (mode === 'match') {
-          this.startMatchGame();
+        if (mode === 'match' || mode === 'glossary_match') {
+          this.startMatchGame(mode);
         } else {
           this.startStandardQuiz({ mode, chapter: selectedCh, difficulty });
         }
@@ -1946,11 +2029,14 @@ export const ui = {
     }
   },
 
-  startMatchGame() {
+  startMatchGame(mode = 'match') {
     const playArea = document.getElementById('quiz-play-area');
     if (!playArea) return;
 
-    const game = quizEngine.generateMatchPairs(5);
+    const isGlossaryMatch = mode === 'glossary_match';
+    const game = isGlossaryMatch
+      ? glossaryManager.generateMatchPairs(5)
+      : quizEngine.generateMatchPairs(5);
     let selectedLeft = null;
     let selectedRight = null;
     let matchedCount = 0;
@@ -2311,6 +2397,9 @@ export const ui = {
 
     const codifiedPct = Math.round((totalPresent / totalTarget) * 100);
     const verifiedPct = Math.round((verifiedCount / totalTarget) * 100);
+    const punishmentFilledCount = bnsInDataset.filter(s => s.punishment !== null && s.punishment !== undefined).length;
+    const classificationFilledCount = bnsInDataset.filter(s => s.classification !== null && s.classification !== undefined).length;
+    const relStats = relationsManager.getStats();
 
     // Compute metrics per chapter
     const chapterRows = chaptersIndex.map(ch => {
@@ -2398,6 +2487,63 @@ export const ui = {
               ${todoCount === 0 ? 'Clean dataset &mdash; zero open TODOs' : 'Provisions requiring resolution'}
             </div>
           </div>
+
+          <div class="punishment-box" style="border-top: 4px solid var(--accent);">
+            <div class="punishment-tag">Punishment &amp; Classification</div>
+            <div style="font-size: 1.5rem; font-weight: 700; color: var(--accent); margin-top: 4px;">
+              ${punishmentFilledCount} / ${totalTarget} <span style="font-size: 0.9rem; color: var(--text-secondary);">punish</span>
+            </div>
+            <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
+              ${classificationFilledCount} / ${totalTarget} BNSS classified &bull; <a href="#/punishments">Open Explorer &rarr;</a>
+            </div>
+          </div>
+
+          <div class="punishment-box" style="border-top: 4px solid #19682C;">
+            <div class="punishment-tag">Reviewed Relations</div>
+            <div style="font-size: 1.8rem; font-weight: 700; color: #19682C; margin-top: 4px;">
+              ${relStats.reviewedCount}
+            </div>
+            <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
+              ${relStats.suggestedCount} suggested awaiting PR review
+            </div>
+          </div>
+
+          ${(() => {
+            const caseStats = casesManager.getStats();
+            const glStats = glossaryManager.getStats();
+            const i18nStats = i18n.getStats();
+            return `
+              <div class="punishment-box" style="border-top: 4px solid #D97706;">
+                <div class="punishment-tag">Landmark Cases</div>
+                <div style="font-size: 1.5rem; font-weight: 700; color: #D97706; margin-top: 4px;">
+                  ${caseStats.verified} / ${caseStats.total} <span style="font-size: 0.85rem; color: var(--text-secondary);">verified</span>
+                </div>
+                <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
+                  <a href="#/cases">Browse Case Law &rarr;</a>
+                </div>
+              </div>
+
+              <div class="punishment-box" style="border-top: 4px solid var(--accent);">
+                <div class="punishment-tag">Multilingual Glossary</div>
+                <div style="font-size: 1.35rem; font-weight: 700; color: var(--accent); margin-top: 4px;">
+                  ${glStats.total} Terms
+                </div>
+                <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
+                  HI reviewed: ${glStats.hiReviewed}/${glStats.total} &bull; BN reviewed: ${glStats.bnReviewed}/${glStats.total}
+                </div>
+              </div>
+
+              <div class="punishment-box" style="border-top: 4px solid #19682C;">
+                <div class="punishment-tag">Interface Translations</div>
+                <div style="font-size: 1.35rem; font-weight: 700; color: #19682C; margin-top: 4px;">
+                  ${i18nStats.totalKeys} UI Keys
+                </div>
+                <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
+                  HI: ${i18nStats.hiTranslated}/${i18nStats.totalKeys} &bull; BN: ${i18nStats.bnTranslated}/${i18nStats.totalKeys}
+                </div>
+              </div>
+            `;
+          })()}
         </div>
 
         <!-- Verification Workflow Banner -->
@@ -2951,6 +3097,9 @@ export const ui = {
       const actions = [
         { label: 'Go to Search & Explorer', hash: '#/', badge: 'Route' },
         { label: 'Browse 20 Chapters', hash: '#/chapters', badge: 'Route' },
+        { label: 'Punishment & Classification Explorer', hash: '#/punishments', badge: 'Route' },
+        { label: 'Landmark Case Law Explorer', hash: '#/cases', badge: 'Route' },
+        { label: 'Multilingual Legal Glossary (EN / HI / BN)', hash: '#/glossary', badge: 'Route' },
         { label: 'What\'s New in BNS', hash: '#/whats-new', badge: 'Route' },
         { label: 'Scenario Quiz & Practice', hash: '#/quiz', badge: 'Route' },
         { label: 'Flashcards (Leitner System)', hash: '#/flashcards', badge: 'Route' },

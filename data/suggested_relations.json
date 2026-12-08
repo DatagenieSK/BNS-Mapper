@@ -1,0 +1,3418 @@
+[
+  {
+    "source_id": "bns-3",
+    "target_id": "bns-190",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: constructive liability, group liability",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-4",
+    "target_id": "bns-7",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-4",
+    "target_id": "bns-10",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-5",
+    "target_id": "bns-6",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: life imprisonment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-6",
+    "target_id": "bns-5",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: life imprisonment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-7",
+    "target_id": "bns-4",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-7",
+    "target_id": "bns-10",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-7",
+    "target_id": "bns-11",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: rigorous imprisonment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-10",
+    "target_id": "bns-4",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-10",
+    "target_id": "bns-7",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: sentencing",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-11",
+    "target_id": "bns-7",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: rigorous imprisonment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-11",
+    "target_id": "bns-12",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: solitary confinement",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-12",
+    "target_id": "bns-11",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: solitary confinement",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-14",
+    "target_id": "bns-17",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: mistake of fact, general exceptions, good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-14",
+    "target_id": "bns-15",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-14",
+    "target_id": "bns-19",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-15",
+    "target_id": "bns-14",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-15",
+    "target_id": "bns-17",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-15",
+    "target_id": "bns-19",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-17",
+    "target_id": "bns-14",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: mistake of fact, general exceptions, good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-17",
+    "target_id": "bns-15",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-17",
+    "target_id": "bns-19",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-19",
+    "target_id": "bns-14",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-19",
+    "target_id": "bns-15",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-19",
+    "target_id": "bns-17",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-20",
+    "target_id": "bns-21",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-21",
+    "target_id": "bns-20",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-25",
+    "target_id": "bns-26",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consent",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-26",
+    "target_id": "bns-14",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-26",
+    "target_id": "bns-15",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-26",
+    "target_id": "bns-17",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-30",
+    "target_id": "bns-14",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-30",
+    "target_id": "bns-15",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-30",
+    "target_id": "bns-17",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: good faith",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-34",
+    "target_id": "bns-44",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: justification",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-35",
+    "target_id": "bns-41",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: defence of property",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-35",
+    "target_id": "bns-42",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: theft",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-37",
+    "target_id": "bns-39",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: proportionality",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-38",
+    "target_id": "bns-44",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: deadly assault",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-39",
+    "target_id": "bns-37",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: proportionality",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-41",
+    "target_id": "bns-35",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: defence of property",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-42",
+    "target_id": "bns-35",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: theft",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-44",
+    "target_id": "bns-34",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: justification",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-44",
+    "target_id": "bns-38",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: deadly assault",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-45",
+    "target_id": "bns-62",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: inchoate offences",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-47",
+    "target_id": "bns-48",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: cross-border, extra-territorial",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-48",
+    "target_id": "bns-47",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: cross-border, extra-territorial",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-50",
+    "target_id": "bns-100",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: mens rea, knowledge",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-56",
+    "target_id": "bns-59",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-58",
+    "target_id": "bns-60",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: concealment, facilitation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-58",
+    "target_id": "bns-59",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: concealment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-59",
+    "target_id": "bns-56",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-59",
+    "target_id": "bns-58",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: concealment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-59",
+    "target_id": "bns-60",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: concealment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-60",
+    "target_id": "bns-58",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: concealment, facilitation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-60",
+    "target_id": "bns-59",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: concealment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-62",
+    "target_id": "bns-45",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: inchoate offences",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-64",
+    "target_id": "bns-65",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-64",
+    "target_id": "bns-80",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-65",
+    "target_id": "bns-70",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: minor victim, capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-65",
+    "target_id": "bns-64",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-65",
+    "target_id": "bns-66",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-66",
+    "target_id": "bns-65",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-66",
+    "target_id": "bns-70",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-66",
+    "target_id": "bns-71",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-69",
+    "target_id": "bns-95",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: landmark change",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-70",
+    "target_id": "bns-65",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: minor victim, capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-70",
+    "target_id": "bns-66",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-70",
+    "target_id": "bns-71",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-71",
+    "target_id": "bns-143",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: capital punishment, natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-71",
+    "target_id": "bns-65",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-71",
+    "target_id": "bns-66",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-72",
+    "target_id": "bns-73",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: victim privacy",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-73",
+    "target_id": "bns-72",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: victim privacy",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-75",
+    "target_id": "bns-79",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: verbal harassment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-78",
+    "target_id": "bns-86",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harassment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-79",
+    "target_id": "bns-355",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: insulting modesty, privacy intrusion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-79",
+    "target_id": "bns-75",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: verbal harassment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-80",
+    "target_id": "bns-64",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-80",
+    "target_id": "bns-65",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-86",
+    "target_id": "bns-78",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harassment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-88",
+    "target_id": "bns-91",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: foetal protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-91",
+    "target_id": "bns-88",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: foetal protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-93",
+    "target_id": "bns-96",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-93",
+    "target_id": "bns-98",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-95",
+    "target_id": "bns-69",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: landmark change",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-96",
+    "target_id": "bns-97",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: anti-trafficking, gender neutral",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-96",
+    "target_id": "bns-98",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: anti-trafficking, child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-96",
+    "target_id": "bns-141",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: gender neutral, anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-97",
+    "target_id": "bns-141",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: cross-border trafficking, gender neutral, anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-97",
+    "target_id": "bns-96",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: gender neutral, anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-97",
+    "target_id": "bns-98",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-98",
+    "target_id": "bns-96",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: child protection, anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-98",
+    "target_id": "bns-93",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-98",
+    "target_id": "bns-97",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-99",
+    "target_id": "bns-96",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-99",
+    "target_id": "bns-97",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-99",
+    "target_id": "bns-98",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-100",
+    "target_id": "bns-50",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: mens rea, knowledge",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-100",
+    "target_id": "bns-110",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-101",
+    "target_id": "bns-105",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-101",
+    "target_id": "bns-110",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-104",
+    "target_id": "bns-109",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: life convict",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-104",
+    "target_id": "bns-139",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-104",
+    "target_id": "bns-143",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-105",
+    "target_id": "bns-101",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-105",
+    "target_id": "bns-110",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-106",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: rash and negligent",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-107",
+    "target_id": "bns-108",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: abetment of suicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-107",
+    "target_id": "bns-139",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-107",
+    "target_id": "bns-144",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-108",
+    "target_id": "bns-107",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: abetment of suicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-109",
+    "target_id": "bns-104",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: life convict",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-109",
+    "target_id": "bns-110",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: hurt caused",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-110",
+    "target_id": "bns-100",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-110",
+    "target_id": "bns-101",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-110",
+    "target_id": "bns-105",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: culpable homicide",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-111",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: extortion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-112",
+    "target_id": "bns-134",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: snatching",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-114",
+    "target_id": "bns-128",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: definition",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-120",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-116",
+    "target_id": "bns-117",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: grievous hurt",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-117",
+    "target_id": "bns-116",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: grievous hurt",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-118",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-118",
+    "target_id": "bns-120",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-118",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-119",
+    "target_id": "bns-308",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: extortion, coercion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-119",
+    "target_id": "bns-111",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: extortion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-119",
+    "target_id": "bns-115",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-120",
+    "target_id": "bns-115",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-120",
+    "target_id": "bns-118",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-120",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-121",
+    "target_id": "bns-132",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public servant, deterring duty",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-122",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-122",
+    "target_id": "bns-136",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: provocation, fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-122",
+    "target_id": "bns-194",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-124",
+    "target_id": "bns-115",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-124",
+    "target_id": "bns-118",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-124",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-125",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-125",
+    "target_id": "bns-194",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-125",
+    "target_id": "bns-106",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: rash and negligent",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-126",
+    "target_id": "bns-115",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine increase",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-127",
+    "target_id": "bns-140",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: major consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-128",
+    "target_id": "bns-114",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: definition",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-129",
+    "target_id": "bns-131",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: criminal force",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-129",
+    "target_id": "bns-135",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: criminal force",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-131",
+    "target_id": "bns-135",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: criminal force, fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-131",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-131",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-132",
+    "target_id": "bns-121",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public servant, deterring duty",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-134",
+    "target_id": "bns-112",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: snatching",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-135",
+    "target_id": "bns-131",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: criminal force, fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-135",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-135",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-136",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: provocation, fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-136",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-136",
+    "target_id": "bns-131",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-137",
+    "target_id": "bns-115",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-137",
+    "target_id": "bns-118",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-137",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-139",
+    "target_id": "bns-104",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-139",
+    "target_id": "bns-107",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-139",
+    "target_id": "bns-124",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: mandatory minimum",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-140",
+    "target_id": "bns-127",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: major consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-140",
+    "target_id": "bns-143",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-141",
+    "target_id": "bns-97",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: cross-border trafficking, anti-trafficking, gender neutral",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-141",
+    "target_id": "bns-96",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: gender neutral, anti-trafficking",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-143",
+    "target_id": "bns-71",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: natural life, capital punishment",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-143",
+    "target_id": "bns-104",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-143",
+    "target_id": "bns-139",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: natural life",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-144",
+    "target_id": "bns-107",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-144",
+    "target_id": "bns-139",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: child protection",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-147",
+    "target_id": "bns-148",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: insurgency",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-148",
+    "target_id": "bns-147",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: insurgency",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-148",
+    "target_id": "bns-150",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: state security",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-150",
+    "target_id": "bns-148",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: state security",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-154",
+    "target_id": "bns-155",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: forfeiture",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-155",
+    "target_id": "bns-154",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: forfeiture",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-156",
+    "target_id": "bns-157",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: state prisoner",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-157",
+    "target_id": "bns-156",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: state prisoner",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-165",
+    "target_id": "bns-168",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-168",
+    "target_id": "bns-165",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-176",
+    "target_id": "bns-177",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-177",
+    "target_id": "bns-176",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-179",
+    "target_id": "bns-180",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-179",
+    "target_id": "bns-181",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-180",
+    "target_id": "bns-179",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-180",
+    "target_id": "bns-181",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-181",
+    "target_id": "bns-179",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-181",
+    "target_id": "bns-180",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-182",
+    "target_id": "bns-186",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-186",
+    "target_id": "bns-182",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-189",
+    "target_id": "bns-191",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: deadly weapons, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-189",
+    "target_id": "bns-190",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: common object",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-189",
+    "target_id": "bns-194",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-190",
+    "target_id": "bns-3",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: group liability, constructive liability",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-190",
+    "target_id": "bns-189",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: common object",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-191",
+    "target_id": "bns-189",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: deadly weapons, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-191",
+    "target_id": "bns-194",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-193",
+    "target_id": "bns-194",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-194",
+    "target_id": "bns-122",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-194",
+    "target_id": "bns-125",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fine revision, consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-194",
+    "target_id": "bns-189",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: consolidation",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-196",
+    "target_id": "bns-197",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: communal harmony, electronic communication",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-196",
+    "target_id": "bns-353",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: hate speech, communal harmony",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-197",
+    "target_id": "bns-196",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: communal harmony, electronic communication",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-198",
+    "target_id": "bns-202",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-202",
+    "target_id": "bns-198",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-206",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-206",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-206",
+    "target_id": "bns-210",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-207",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-207",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-207",
+    "target_id": "bns-210",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-208",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-208",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-208",
+    "target_id": "bns-210",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-210",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-210",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-210",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-211",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-211",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-211",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-213",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-213",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-213",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-214",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-214",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-214",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-217",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-217",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-217",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-218",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-218",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-218",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-221",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-221",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-221",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-222",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-222",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-222",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-223",
+    "target_id": "bns-206",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-223",
+    "target_id": "bns-207",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-223",
+    "target_id": "bns-208",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fine revision",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-227",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-227",
+    "target_id": "bns-233",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-227",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-228",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-228",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-228",
+    "target_id": "bns-231",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, fabricating evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-229",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-229",
+    "target_id": "bns-233",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-229",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-230",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-230",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-230",
+    "target_id": "bns-231",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-231",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-231",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fabricating evidence, false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-231",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-232",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-232",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-232",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-233",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-233",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-233",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-234",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: fabricating evidence, false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-234",
+    "target_id": "bns-231",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, fabricating evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-234",
+    "target_id": "bns-235",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false certificate, false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-235",
+    "target_id": "bns-234",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false certificate, false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-235",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-235",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-236",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-236",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-236",
+    "target_id": "bns-230",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false evidence, perjury",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-237",
+    "target_id": "bns-236",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: false declaration, false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-237",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-237",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: false evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-238",
+    "target_id": "bns-239",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-238",
+    "target_id": "bns-240",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-238",
+    "target_id": "bns-241",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: destroying evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-239",
+    "target_id": "bns-238",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-239",
+    "target_id": "bns-240",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-239",
+    "target_id": "bns-249",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-240",
+    "target_id": "bns-238",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-240",
+    "target_id": "bns-239",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-240",
+    "target_id": "bns-249",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-241",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: electronic record, judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-241",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-241",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-242",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-242",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-242",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-243",
+    "target_id": "bns-242",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-243",
+    "target_id": "bns-244",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-243",
+    "target_id": "bns-245",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-244",
+    "target_id": "bns-242",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-244",
+    "target_id": "bns-243",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-244",
+    "target_id": "bns-245",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-245",
+    "target_id": "bns-246",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-245",
+    "target_id": "bns-247",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-245",
+    "target_id": "bns-242",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-246",
+    "target_id": "bns-245",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-246",
+    "target_id": "bns-247",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-246",
+    "target_id": "bns-242",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-247",
+    "target_id": "bns-245",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-247",
+    "target_id": "bns-246",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: court fraud, abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-247",
+    "target_id": "bns-242",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: court fraud",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-248",
+    "target_id": "bns-245",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-248",
+    "target_id": "bns-246",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-248",
+    "target_id": "bns-247",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: abuse of process",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-249",
+    "target_id": "bns-250",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: screening offender, harbouring",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-249",
+    "target_id": "bns-253",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: harbouring, spousal exception",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-249",
+    "target_id": "bns-254",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: harbouring, safehouse",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-250",
+    "target_id": "bns-249",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: harbouring, screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-250",
+    "target_id": "bns-251",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: hush money, screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-250",
+    "target_id": "bns-238",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-251",
+    "target_id": "bns-250",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: hush money, screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-251",
+    "target_id": "bns-238",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-251",
+    "target_id": "bns-239",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-252",
+    "target_id": "bns-238",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-252",
+    "target_id": "bns-239",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-252",
+    "target_id": "bns-240",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-253",
+    "target_id": "bns-249",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: harbouring, spousal exception",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-253",
+    "target_id": "bns-250",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harbouring",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-253",
+    "target_id": "bns-254",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harbouring",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-254",
+    "target_id": "bns-249",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: harbouring, safehouse",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-254",
+    "target_id": "bns-250",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harbouring",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-254",
+    "target_id": "bns-253",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: harbouring",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-255",
+    "target_id": "bns-259",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct, screening offender",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-255",
+    "target_id": "bns-260",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-255",
+    "target_id": "bns-264",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-256",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fabricating evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-256",
+    "target_id": "bns-231",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fabricating evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-256",
+    "target_id": "bns-234",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: fabricating evidence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-257",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-257",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-257",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-258",
+    "target_id": "bns-255",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-258",
+    "target_id": "bns-256",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-258",
+    "target_id": "bns-257",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-259",
+    "target_id": "bns-255",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public servant misconduct, screening offender, dereliction of duty",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-259",
+    "target_id": "bns-260",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-259",
+    "target_id": "bns-264",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-260",
+    "target_id": "bns-255",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public servant misconduct, dereliction of duty",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-260",
+    "target_id": "bns-259",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-260",
+    "target_id": "bns-264",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-261",
+    "target_id": "bns-264",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: escape from custody, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-261",
+    "target_id": "bns-255",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-261",
+    "target_id": "bns-256",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-262",
+    "target_id": "bns-263",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: resisting arrest, escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-262",
+    "target_id": "bns-265",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: resisting arrest, escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-262",
+    "target_id": "bns-261",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-263",
+    "target_id": "bns-262",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: escape from custody, resisting arrest",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-263",
+    "target_id": "bns-265",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: resisting arrest, escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-263",
+    "target_id": "bns-261",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-264",
+    "target_id": "bns-255",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public servant misconduct, dereliction of duty",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-264",
+    "target_id": "bns-259",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-264",
+    "target_id": "bns-260",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: dereliction of duty, public servant misconduct",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-265",
+    "target_id": "bns-262",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: escape from custody, resisting arrest",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-265",
+    "target_id": "bns-263",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: resisting arrest, escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-265",
+    "target_id": "bns-261",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: escape from custody",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-267",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-267",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-267",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-268",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-268",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-268",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-269",
+    "target_id": "bns-227",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-269",
+    "target_id": "bns-228",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-269",
+    "target_id": "bns-229",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: judicial proceeding",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-270",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-270",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-270",
+    "target_id": "bns-273",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-271",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: infection, public health, epidemic",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-271",
+    "target_id": "bns-273",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: quarantine, epidemic, public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-271",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-272",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: epidemic, infection, public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-272",
+    "target_id": "bns-273",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: epidemic, public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-272",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-273",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: epidemic, public health, quarantine",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-273",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: public health, epidemic",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-273",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-274",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-274",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-274",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-275",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-275",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-275",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-276",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-276",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-276",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-277",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-277",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-277",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-278",
+    "target_id": "bns-277",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: pharmacy",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-280",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-280",
+    "target_id": "bns-271",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-280",
+    "target_id": "bns-272",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public health",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-281",
+    "target_id": "bns-287",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: negligence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-284",
+    "target_id": "bns-288",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-284",
+    "target_id": "bns-291",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-287",
+    "target_id": "bns-281",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: negligence",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-288",
+    "target_id": "bns-284",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-288",
+    "target_id": "bns-291",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-291",
+    "target_id": "bns-284",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-291",
+    "target_id": "bns-288",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public safety",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-297",
+    "target_id": "bns-270",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: public nuisance",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-298",
+    "target_id": "bns-299",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: religious feelings",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-299",
+    "target_id": "bns-298",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: religious feelings",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-305",
+    "target_id": "bns-327",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: dwelling house",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-308",
+    "target_id": "bns-119",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: extortion, coercion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-311",
+    "target_id": "bns-312",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: deadly weapon",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-312",
+    "target_id": "bns-311",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: deadly weapon",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-327",
+    "target_id": "bns-305",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: dwelling house",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-338",
+    "target_id": "bns-345",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: valuable security",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-345",
+    "target_id": "bns-338",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: valuable security",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-353",
+    "target_id": "bns-196",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: hate speech, communal harmony",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-355",
+    "target_id": "bns-79",
+    "relation": "see_also",
+    "note": "Suggested via shared topics: insulting modesty, privacy intrusion",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-355",
+    "target_id": "bns-356",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-355",
+    "target_id": "bns-357",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-356",
+    "target_id": "bns-355",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-356",
+    "target_id": "bns-357",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-357",
+    "target_id": "bns-355",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  },
+  {
+    "source_id": "bns-357",
+    "target_id": "bns-356",
+    "relation": "see_also",
+    "note": "Suggested via shared topic: community service",
+    "reviewed": false,
+    "suggested": true
+  }
+]

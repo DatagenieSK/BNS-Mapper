@@ -60,16 +60,32 @@ To add a scenario question:
 
 ---
 
-## 4. Local Validation
+## 4. Filling & Verifying Punishment, Classification & Related Sections
+
+### A. Structured `punishment` & `classification` Fields
+In `data/chapters/chXX.json`, each entry supports:
+- `punishment`: `imprisonment_min_months`, `imprisonment_max_months`, `life_imprisonment`, `death`, `fine` (`none` | `with_fine` | `fine_only` | `unspecified`), `rigorous` (`rigorous` | `simple` | `either` | `unspecified`), `text`, optional `ipc_comparison`, and optional `variants` array for sub-clauses with different sentences.
+- `classification`: `cognizable` (`true`/`false`/`null`), `bailable` (`true`/`false`/`null`), `compoundable` (`yes` | `with_permission` | `no` | `null`), `triable_by` (`magistrate` | `sessions` | `any_magistrate` | `null`), and `"source": "BNSS First Schedule"`.
+- Never guess unknown values — set uncertain fields to `null` and add a `"note": "TODO: Verify against BNSS First Schedule"`. Keep `"verified": false` until formally cross-checked against the official Gazette.
+
+### B. Reviewing & Confirming Related Sections
+1. Run `node tools/suggest_related.mjs` to refresh candidate links in `data/suggested_relations.json`.
+2. To confirm a link, move it into `data/relations.json` with `"reviewed": true`, a clear one-line `"note"`, and a valid `"relation"` (`see_also`, `aggravated_form`, `lesser_form`, `often_charged_together`, `defences_and_exceptions`, `procedure`, or `evidence`).
+3. Ensure reciprocal links are added for `see_also`, `often_charged_together`, and `aggravated_form` ↔ `lesser_form`.
+
+---
+
+## 5. Local Validation
 
 If you have Node.js installed, test your changes before submitting:
 
 ```bash
 node scripts/validate.js
+node tests/test_pagination.js
 ```
 
 ---
 
-## 5. Important Disclaimer
+## 6. Important Disclaimer
 
 BNS Mapper is an educational study aid. Always cite and consult the official Gazette of India published by the Ministry of Law and Justice for court filings or formal citations.

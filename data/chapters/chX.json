@@ -1,8 +1,15 @@
 [
   {
     "id": "bns-178",
-    "bns": ["178"],
-    "ipc": ["231", "232", "255", "489A"],
+    "bns": [
+      "178"
+    ],
+    "ipc": [
+      "231",
+      "232",
+      "255",
+      "489A"
+    ],
     "title": "Counterfeiting coin, Government stamps, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
@@ -11,14 +18,32 @@
     "punishment_old": "Dispersed in IPC 231, 232, 255, 489A with penalties up to life imprisonment or 10 years and fine.",
     "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 178).",
     "explanation": "Consolidates multiple fragmented IPC counterfeiting provisions across coins, revenue stamps, and currency notes into a single unified umbrella section with a unified maximum punishment of life imprisonment.",
-    "tags": ["counterfeiting", "fake currency", "counterfeit coin", "government stamp", "major consolidation"],
+    "tags": [
+      "counterfeiting",
+      "fake currency",
+      "counterfeit coin",
+      "government stamp",
+      "major consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 178; IPC Sections 231, 232, 255, 489A"
+    "source": "BNS Section 178; IPC Sections 231, 232, 255, 489A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-179",
-    "bns": ["179"],
-    "ipc": ["239", "240", "241", "258", "260", "489B"],
+    "bns": [
+      "179"
+    ],
+    "ipc": [
+      "239",
+      "240",
+      "241",
+      "258",
+      "260",
+      "489B"
+    ],
     "title": "Using as genuine, forged or counterfeit coin, Government stamp, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
@@ -27,14 +52,29 @@
     "punishment_old": "Dispersed across IPC 239-241, 258, 260, 489B carrying up to life imprisonment and fine.",
     "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 179).",
     "explanation": "Consolidates all provisions regarding trafficking, circulation, and commercial deployment of counterfeit coins, stamps, and currency notes into one unified section. Renumbered and merged from IPC Sections 239-241, 258, 260, and 489B.",
-    "tags": ["circulating fake currency", "trafficking counterfeit", "using as genuine", "consolidation"],
+    "tags": [
+      "circulating fake currency",
+      "trafficking counterfeit",
+      "using as genuine",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 179; IPC Sections 239-241, 258, 260, 489B"
+    "source": "BNS Section 179; IPC Sections 239-241, 258, 260, 489B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-180",
-    "bns": ["180"],
-    "ipc": ["242", "243", "259", "489C"],
+    "bns": [
+      "180"
+    ],
+    "ipc": [
+      "242",
+      "243",
+      "259",
+      "489C"
+    ],
     "title": "Possession of forged or counterfeit coin, Government stamp, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
@@ -43,14 +83,31 @@
     "punishment_old": "Dispersed across IPC 242, 243, 259, 489C with penalties up to 7 years or fine.",
     "punishment_new": "Imprisonment of either description up to seven years, or with fine, or with both (BNS Section 180).",
     "explanation": "Merges multiple IPC possession offences regarding fake coins, revenue stamps, and forged banknotes into a single section requiring proof of mens rea to circulate or use as genuine.",
-    "tags": ["possession of fake notes", "counterfeit possession", "intent to use", "consolidation"],
+    "tags": [
+      "possession of fake notes",
+      "counterfeit possession",
+      "intent to use",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 180; IPC Sections 242, 243, 259, 489C"
+    "source": "BNS Section 180; IPC Sections 242, 243, 259, 489C",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-181",
-    "bns": ["181"],
-    "ipc": ["233", "234", "235", "256", "257", "489D"],
+    "bns": [
+      "181"
+    ],
+    "ipc": [
+      "233",
+      "234",
+      "235",
+      "256",
+      "257",
+      "489D"
+    ],
     "title": "Making or possessing instruments or materials for forging or counterfeiting coin, Government stamp, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
@@ -59,14 +116,26 @@
     "punishment_old": "Dispersed across IPC 233-235, 256, 257, 489D up to life imprisonment and fine.",
     "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 181).",
     "explanation": "Consolidates all offences relating to the production, possession, or procurement of printing presses, dyes, engraving plates, and specialized paper used for counterfeiting.",
-    "tags": ["counterfeiting machinery", "forgery apparatus", "currency printing", "consolidation"],
+    "tags": [
+      "counterfeiting machinery",
+      "forgery apparatus",
+      "currency printing",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 181; IPC Sections 233-235, 256, 257, 489D"
+    "source": "BNS Section 181; IPC Sections 233-235, 256, 257, 489D",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-182",
-    "bns": ["182"],
-    "ipc": ["489E"],
+    "bns": [
+      "182"
+    ],
+    "ipc": [
+      "489E"
+    ],
     "title": "Making or using documents resembling currency-notes or bank-notes",
     "chapter": "X",
     "change": "renumbered",
@@ -75,14 +144,26 @@
     "punishment_old": "Fine up to ₹100 (IPC Section 489E).",
     "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 182).",
     "explanation": "Prohibits commercial advertisements, promotional coupons, or play money deceptively resembling official legal tender notes, increasing the fine limit fiftyfold from ₹100 to ₹5,000. Renumbered from IPC Section 489E.",
-    "tags": ["resembling notes", "play money", "commercial replicas", "fine revision"],
+    "tags": [
+      "resembling notes",
+      "play money",
+      "commercial replicas",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 182; IPC Section 489E"
+    "source": "BNS Section 182; IPC Section 489E",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-183",
-    "bns": ["183"],
-    "ipc": ["261"],
+    "bns": [
+      "183"
+    ],
+    "ipc": [
+      "261"
+    ],
     "title": "Effacing writing from substance bearing Government stamp, or removing from document a stamp used for it, with intent to cause loss to Government",
     "chapter": "X",
     "change": "renumbered",
@@ -91,14 +172,26 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 261).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 183).",
     "explanation": "Protects fiscal revenue by criminalizing the chemical erasure or physical removal of adhesive and judicial stamps from legal documents. Renumbered from IPC Section 261.",
-    "tags": ["effacing stamp", "stamp reuse", "revenue fraud", "judicial stamp"],
+    "tags": [
+      "effacing stamp",
+      "stamp reuse",
+      "revenue fraud",
+      "judicial stamp"
+    ],
     "verified": false,
-    "source": "BNS Section 183; IPC Section 261"
+    "source": "BNS Section 183; IPC Section 261",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-184",
-    "bns": ["184"],
-    "ipc": ["262"],
+    "bns": [
+      "184"
+    ],
+    "ipc": [
+      "262"
+    ],
     "title": "Using Government stamp known to have been before used",
     "chapter": "X",
     "change": "renumbered",
@@ -107,14 +200,25 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 262).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 184).",
     "explanation": "Penalizes recycling canceled revenue or postage stamps to defraud the exchequer. Renumbered from IPC Section 262.",
-    "tags": ["recycled stamp", "used stamp", "revenue evasion"],
+    "tags": [
+      "recycled stamp",
+      "used stamp",
+      "revenue evasion"
+    ],
     "verified": false,
-    "source": "BNS Section 184; IPC Section 262"
+    "source": "BNS Section 184; IPC Section 262",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-185",
-    "bns": ["185"],
-    "ipc": ["263"],
+    "bns": [
+      "185"
+    ],
+    "ipc": [
+      "263"
+    ],
     "title": "Erasure of mark denoting that stamp has been used",
     "chapter": "X",
     "change": "renumbered",
@@ -123,14 +227,25 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 263).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 185).",
     "explanation": "Criminalizes bleaching, erasing, or washing postal obliteration marks or cancellation seals from stamps. Renumbered from IPC Section 263.",
-    "tags": ["erasing cancellation", "stamp washing", "cancellation seal"],
+    "tags": [
+      "erasing cancellation",
+      "stamp washing",
+      "cancellation seal"
+    ],
     "verified": false,
-    "source": "BNS Section 185; IPC Section 263"
+    "source": "BNS Section 185; IPC Section 263",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-186",
-    "bns": ["186"],
-    "ipc": ["263A"],
+    "bns": [
+      "186"
+    ],
+    "ipc": [
+      "263A"
+    ],
     "title": "Prohibition of fictitious stamps",
     "chapter": "X",
     "change": "renumbered",
@@ -139,14 +254,26 @@
     "punishment_old": "Fine up to ₹200 (IPC Section 263A).",
     "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 186).",
     "explanation": "Prohibits the manufacture, sale, or postal transmission of bogus or fictitious stamps, raising the maximum fine twenty-five-fold from ₹200 to ₹5,000. Renumbered from IPC Section 263A.",
-    "tags": ["fictitious stamp", "postal fraud", "fine revision"],
+    "tags": [
+      "fictitious stamp",
+      "postal fraud",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 186; IPC Section 263A"
+    "source": "BNS Section 186; IPC Section 263A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-187",
-    "bns": ["187"],
-    "ipc": ["244", "245"],
+    "bns": [
+      "187"
+    ],
+    "ipc": [
+      "244",
+      "245"
+    ],
     "title": "Person employed in mint causing coin to be of different weight or composition from that fixed by law",
     "chapter": "X",
     "change": "merged",
@@ -155,14 +282,25 @@
     "punishment_old": "Imprisonment up to 7 years, and fine (IPC Section 244).",
     "punishment_new": "Imprisonment of either description up to seven years, and fine (BNS Section 187).",
     "explanation": "Punishes corruption and illegal debasement of currency coins by employees within government mints. Merges and renumbers IPC Sections 244 and 245.",
-    "tags": ["mint employee", "coin debasement", "mint corruption"],
+    "tags": [
+      "mint employee",
+      "coin debasement",
+      "mint corruption"
+    ],
     "verified": false,
-    "source": "BNS Section 187; IPC Sections 244, 245"
+    "source": "BNS Section 187; IPC Sections 244, 245",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-188",
-    "bns": ["188"],
-    "ipc": ["245"],
+    "bns": [
+      "188"
+    ],
+    "ipc": [
+      "245"
+    ],
     "title": "Unlawfully taking coining instrument from mint",
     "chapter": "X",
     "change": "renumbered",
@@ -171,8 +309,15 @@
     "punishment_old": "Imprisonment up to 7 years, and fine (IPC Section 245).",
     "punishment_new": "Imprisonment of either description up to seven years, and shall also be liable to fine (BNS Section 188).",
     "explanation": "Penalizes the theft or unauthorized removal of official coining dies, stamps, or apparatus from sovereign mints. Marks the final section of Chapter X. Renumbered from IPC Section 245.",
-    "tags": ["stealing mint tool", "coining die", "mint security"],
+    "tags": [
+      "stealing mint tool",
+      "coining die",
+      "mint security"
+    ],
     "verified": false,
-    "source": "BNS Section 188; IPC Section 245"
+    "source": "BNS Section 188; IPC Section 245",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

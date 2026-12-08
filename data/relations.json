@@ -1,0 +1,324 @@
+[
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-101",
+    "relation": "see_also",
+    "note": "Section 101 defines murder; Section 103 prescribes the punishment for murder and mob lynching.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-101",
+    "target_id": "bns-103",
+    "relation": "see_also",
+    "note": "Section 103 prescribes the punishment for murder defined under Section 101.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-105",
+    "relation": "lesser_form",
+    "note": "Culpable homicide not amounting to murder is the lesser homicide offence when an exception applies.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-105",
+    "target_id": "bns-103",
+    "relation": "aggravated_form",
+    "note": "Murder (Section 103) is the aggravated form when culpable homicide falls within Section 101 without exceptions.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-104",
+    "relation": "aggravated_form",
+    "note": "Murder committed by a life-convict attracts Section 104 (death or natural life imprisonment).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-104",
+    "target_id": "bns-103",
+    "relation": "lesser_form",
+    "note": "General punishment for murder by a non-life-convict is governed by Section 103.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-109",
+    "relation": "see_also",
+    "note": "Attempt to murder applies where the act does not result in death.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-109",
+    "target_id": "bns-103",
+    "relation": "see_also",
+    "note": "Completed murder is punishable under Section 103.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-3",
+    "relation": "often_charged_together",
+    "note": "Common intention under Section 3(5) is frequently invoked with Section 103 for joint liability.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-3",
+    "target_id": "bns-103",
+    "relation": "often_charged_together",
+    "note": "Section 3(5) establishes joint criminal liability in murder trials under Section 103.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-61",
+    "relation": "often_charged_together",
+    "note": "Criminal conspiracy (Section 61) is commonly charged alongside murder where pre-arranged.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-61",
+    "target_id": "bns-103",
+    "relation": "often_charged_together",
+    "note": "Conspiracy to commit murder is tried together with the substantive offence under Section 103.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "bns-34",
+    "relation": "defences_and_exceptions",
+    "note": "Right of private defence of the body (extending to causing death under Section 38) is a primary defence.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "crpc-154",
+    "relation": "procedure",
+    "note": "FIR registration for cognizable offences like murder is governed by BNSS Section 173 (formerly CrPC 154).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-103",
+    "target_id": "iea-27",
+    "relation": "evidence",
+    "note": "Discovery of murder weapon on accused's disclosure is proved under BSA Section 23 (formerly IEA 27).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-100",
+    "target_id": "bns-101",
+    "relation": "aggravated_form",
+    "note": "Murder (Section 101) is the aggravated species of culpable homicide (Section 100).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-101",
+    "target_id": "bns-100",
+    "relation": "lesser_form",
+    "note": "Culpable homicide (Section 100) is the genus offence from which murder is carved out.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-100",
+    "target_id": "bns-105",
+    "relation": "see_also",
+    "note": "Section 105 prescribes the two-tier punishment for culpable homicide not amounting to murder.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-105",
+    "target_id": "bns-100",
+    "relation": "see_also",
+    "note": "Section 100 defines the elements of culpable homicide punished under Section 105.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-106",
+    "target_id": "bns-281",
+    "relation": "often_charged_together",
+    "note": "Rash driving on a public way (Section 281) is routinely charged with causing death by negligence (Section 106).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-281",
+    "target_id": "bns-106",
+    "relation": "often_charged_together",
+    "note": "When rash driving under Section 281 results in fatality, Section 106 applies.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-106",
+    "target_id": "bns-18",
+    "relation": "defences_and_exceptions",
+    "note": "Accident in doing a lawful act (Section 18) is a statutory defence to negligence charges.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-117",
+    "relation": "aggravated_form",
+    "note": "Voluntarily causing grievous hurt (Section 117) is the aggravated form of simple hurt (Section 115).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-117",
+    "target_id": "bns-115",
+    "relation": "lesser_form",
+    "note": "Simple hurt (Section 115) applies where injuries do not meet the grievous hurt criteria of Section 116.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-118",
+    "relation": "aggravated_form",
+    "note": "Hurt caused by dangerous weapons or means escalates to Section 118.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-118",
+    "target_id": "bns-115",
+    "relation": "lesser_form",
+    "note": "Simple hurt without dangerous weapons is punishable under Section 115.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-115",
+    "target_id": "bns-33",
+    "relation": "defences_and_exceptions",
+    "note": "Acts causing slight harm (de minimis non curat lex, Section 33) may excuse trivial hurt.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-80",
+    "target_id": "iea-113b",
+    "relation": "evidence",
+    "note": "Mandatory presumption as to dowry death is governed by BSA Section 118 (formerly IEA 113B).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-80",
+    "target_id": "bns-85",
+    "relation": "often_charged_together",
+    "note": "Cruelty by husband or relatives (Section 85) is frequently charged alongside dowry death (Section 80).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-85",
+    "target_id": "bns-80",
+    "relation": "often_charged_together",
+    "note": "If cruelty under Section 85 precedes an unnatural death within 7 years of marriage, Section 80 applies.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-63",
+    "target_id": "bns-64",
+    "relation": "see_also",
+    "note": "Section 64 prescribes punishment for rape defined in Section 63.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-64",
+    "target_id": "bns-63",
+    "relation": "see_also",
+    "note": "Section 63 defines the substantive ingredients of rape.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-64",
+    "target_id": "bns-70",
+    "relation": "aggravated_form",
+    "note": "Gang rape (Section 70) carries enhanced minimum 20 years to life/death punishment.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-70",
+    "target_id": "bns-64",
+    "relation": "lesser_form",
+    "note": "Individual rape offence without gang participation is punishable under Section 64.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-303",
+    "target_id": "bns-304",
+    "relation": "see_also",
+    "note": "Snatching (Section 304) is a newly codified cognate offence for sudden forcible grabbing.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-304",
+    "target_id": "bns-303",
+    "relation": "see_also",
+    "note": "General theft (Section 303) applies when property is taken dishonestly without sudden forcible grabbing.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-303",
+    "target_id": "bns-305",
+    "relation": "aggravated_form",
+    "note": "Theft in a dwelling house, means of transport, or place of worship escalates to Section 305 (up to 7 years).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-305",
+    "target_id": "bns-303",
+    "relation": "lesser_form",
+    "note": "Simple theft outside dwellings/transport/worship places falls under Section 303.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-303",
+    "target_id": "bns-309",
+    "relation": "aggravated_form",
+    "note": "Theft becomes robbery (Section 309) if death, hurt, or wrongful restraint is caused or attempted.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-309",
+    "target_id": "bns-303",
+    "relation": "lesser_form",
+    "note": "Without violence or restraint, the taking of property remains simple theft (Section 303).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-309",
+    "target_id": "bns-310",
+    "relation": "aggravated_form",
+    "note": "Robbery committed conjointly by five or more persons constitutes dacoity (Section 310).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-310",
+    "target_id": "bns-309",
+    "relation": "lesser_form",
+    "note": "Robbery committed by fewer than five persons is punished under Section 309.",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-318",
+    "target_id": "bns-316",
+    "relation": "see_also",
+    "note": "Distinguish cheating (initial dishonest inducement, s.318) from criminal breach of trust (initial lawful entrustment, s.316).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-316",
+    "target_id": "bns-318",
+    "relation": "see_also",
+    "note": "Compare criminal breach of trust (entrustment) with cheating (deception from inception, s.318).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-318",
+    "target_id": "iea-65b",
+    "relation": "evidence",
+    "note": "Online cheating and cyber fraud cases rely on electronic record admissibility under BSA Section 63 (IEA 65B).",
+    "reviewed": true
+  },
+  {
+    "source_id": "bns-303",
+    "target_id": "crpc-41",
+    "relation": "procedure",
+    "note": "Police arrest powers without warrant for theft (<7 years) are governed by BNSS Section 35 (CrPC 41).",
+    "reviewed": true
+  }
+]

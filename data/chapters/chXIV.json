@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-227",
-    "bns": ["227"],
-    "ipc": ["191"],
+    "bns": [
+      "227"
+    ],
+    "ipc": [
+      "191"
+    ],
     "title": "Giving false evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 193.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 229.",
     "explanation": "Establishes the core definition of perjury under Indian penal law. Applies to oral testimony, written pleadings, and sworn affidavits. Renumbered from IPC Section 191.",
-    "tags": ["false evidence", "perjury", "judicial proceeding", "sworn statement"],
+    "tags": [
+      "false evidence",
+      "perjury",
+      "judicial proceeding",
+      "sworn statement"
+    ],
     "verified": false,
-    "source": "BNS Section 227; IPC Section 191"
+    "source": "BNS Section 227; IPC Section 191",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-228",
-    "bns": ["228"],
-    "ipc": ["192"],
+    "bns": [
+      "228"
+    ],
+    "ipc": [
+      "192"
+    ],
     "title": "Fabricating false evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -27,14 +43,26 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 193.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 229.",
     "explanation": "Penalizes planting false clues, altering accounts, or fabricating digital logs intended to produce an erroneous judicial opinion. Renumbered from IPC Section 192.",
-    "tags": ["fabricating evidence", "false evidence", "electronic record", "judicial proceeding"],
+    "tags": [
+      "fabricating evidence",
+      "false evidence",
+      "electronic record",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 228; IPC Section 192"
+    "source": "BNS Section 228; IPC Section 192",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-229",
-    "bns": ["229"],
-    "ipc": ["193"],
+    "bns": [
+      "229"
+    ],
+    "ipc": [
+      "193"
+    ],
     "title": "Punishment for false evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -43,14 +71,26 @@
     "punishment_old": "Judicial: up to 7 years and fine; Non-judicial: up to 3 years and fine (IPC Section 193).",
     "punishment_new": "Judicial: imprisonment up to seven years, and fine; Non-judicial: imprisonment up to three years, and fine (BNS Section 229).",
     "explanation": "Prescribes sentencing for giving or fabricating false evidence, bifurcating between court proceedings and administrative inquiries. Renumbered from IPC Section 193.",
-    "tags": ["false evidence", "perjury", "punishment", "judicial proceeding"],
+    "tags": [
+      "false evidence",
+      "perjury",
+      "punishment",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 229; IPC Section 193"
+    "source": "BNS Section 229; IPC Section 193",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-230",
-    "bns": ["230"],
-    "ipc": ["194"],
+    "bns": [
+      "230"
+    ],
+    "ipc": [
+      "194"
+    ],
     "title": "Giving or fabricating false evidence with intent to procure conviction of capital offence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -59,14 +99,26 @@
     "punishment_old": "Life imprisonment or up to 10 years and fine; if innocent person executed: death or life imprisonment (IPC Section 194).",
     "punishment_new": "Imprisonment for life, or rigorous imprisonment up to ten years, and fine; if execution occurs: death or life imprisonment (BNS Section 230).",
     "explanation": "Aggravated perjury aimed at causing the judicial execution of an innocent person. Retains capital punishment if execution was carried out. Renumbered from IPC Section 194.",
-    "tags": ["false evidence", "capital offence", "perjury", "judicial execution"],
+    "tags": [
+      "false evidence",
+      "capital offence",
+      "perjury",
+      "judicial execution"
+    ],
     "verified": false,
-    "source": "BNS Section 230; IPC Section 194"
+    "source": "BNS Section 230; IPC Section 194",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-231",
-    "bns": ["231"],
-    "ipc": ["195"],
+    "bns": [
+      "231"
+    ],
+    "ipc": [
+      "195"
+    ],
     "title": "Giving or fabricating false evidence with intent to procure conviction of offence punishable with imprisonment for life or imprisonment",
     "chapter": "XIV",
     "change": "renumbered",
@@ -75,14 +127,26 @@
     "punishment_old": "Punished in the same manner as an innocent person convicted of that offence would be liable (IPC Section 195).",
     "punishment_new": "Punished in the same manner as a person convicted of that offence would be liable (BNS Section 231).",
     "explanation": "Subjects malicious perjurers to the exact penalty prescribed for the grave crime they falsely attributed to the accused. Renumbered from IPC Section 195.",
-    "tags": ["false evidence", "fabricating evidence", "prosecution fraud", "perjury"],
+    "tags": [
+      "false evidence",
+      "fabricating evidence",
+      "prosecution fraud",
+      "perjury"
+    ],
     "verified": false,
-    "source": "BNS Section 231; IPC Section 195"
+    "source": "BNS Section 231; IPC Section 195",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-232",
-    "bns": ["232"],
-    "ipc": ["195A"],
+    "bns": [
+      "232"
+    ],
+    "ipc": [
+      "195A"
+    ],
     "title": "Threatening any person to give false evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -91,14 +155,26 @@
     "punishment_old": "Imprisonment up to 7 years, or fine, or both; if conviction results, matching penalty (IPC Section 195A).",
     "punishment_new": "Imprisonment of either description up to seven years, or with fine, or with both; matching penalty if wrongful conviction occurs (BNS Section 232).",
     "explanation": "Criminalizes witness intimidation, threats, and coercion designed to corrupt court testimony. Renumbered from IPC Section 195A.",
-    "tags": ["witness tampering", "threatening witness", "false evidence", "judicial proceeding"],
+    "tags": [
+      "witness tampering",
+      "threatening witness",
+      "false evidence",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 232; IPC Section 195A"
+    "source": "BNS Section 232; IPC Section 195A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-233",
-    "bns": ["233"],
-    "ipc": ["196"],
+    "bns": [
+      "233"
+    ],
+    "ipc": [
+      "196"
+    ],
     "title": "Using evidence known to be false",
     "chapter": "XIV",
     "change": "renumbered",
@@ -107,14 +183,26 @@
     "punishment_old": "Punished in the same manner as giving or fabricating false evidence (IPC Section 196).",
     "punishment_new": "Punished in the same manner as giving or fabricating false evidence (BNS Section 233).",
     "explanation": "Targets litigants or prosecutors who introduce forged documents or coached testimony into trial records knowing them to be untrue. Renumbered from IPC Section 196.",
-    "tags": ["false evidence", "using forged evidence", "judicial proceeding", "perjury"],
+    "tags": [
+      "false evidence",
+      "using forged evidence",
+      "judicial proceeding",
+      "perjury"
+    ],
     "verified": false,
-    "source": "BNS Section 233; IPC Section 196"
+    "source": "BNS Section 233; IPC Section 196",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-234",
-    "bns": ["234"],
-    "ipc": ["197"],
+    "bns": [
+      "234"
+    ],
+    "ipc": [
+      "197"
+    ],
     "title": "Issuing or signing false certificate",
     "chapter": "XIV",
     "change": "renumbered",
@@ -123,14 +211,26 @@
     "punishment_old": "Punished in the same manner as giving false evidence (IPC Section 197).",
     "punishment_new": "Punished in the same manner as giving false evidence (BNS Section 234).",
     "explanation": "Penalizes doctors, engineers, public officials, or professionals signing bogus verification certificates used in evidence. Renumbered from IPC Section 197.",
-    "tags": ["false certificate", "fabricating evidence", "professional misconduct", "false evidence"],
+    "tags": [
+      "false certificate",
+      "fabricating evidence",
+      "professional misconduct",
+      "false evidence"
+    ],
     "verified": false,
-    "source": "BNS Section 234; IPC Section 197"
+    "source": "BNS Section 234; IPC Section 197",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-235",
-    "bns": ["235"],
-    "ipc": ["198"],
+    "bns": [
+      "235"
+    ],
+    "ipc": [
+      "198"
+    ],
     "title": "Using as true a certificate known to be false",
     "chapter": "XIV",
     "change": "renumbered",
@@ -139,14 +239,25 @@
     "punishment_old": "Punished in the same manner as giving false evidence (IPC Section 198).",
     "punishment_new": "Punished in the same manner as giving false evidence (BNS Section 235).",
     "explanation": "Penalizes presenting fabricated certificates before courts or public authorities to claim benefits or establish false facts. Renumbered from IPC Section 198.",
-    "tags": ["false certificate", "using false certificate", "false evidence"],
+    "tags": [
+      "false certificate",
+      "using false certificate",
+      "false evidence"
+    ],
     "verified": false,
-    "source": "BNS Section 235; IPC Section 198"
+    "source": "BNS Section 235; IPC Section 198",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-236",
-    "bns": ["236"],
-    "ipc": ["199"],
+    "bns": [
+      "236"
+    ],
+    "ipc": [
+      "199"
+    ],
     "title": "False statement made in declaration which is by law receivable as evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -155,14 +266,26 @@
     "punishment_old": "Punished in the same manner as giving false evidence (IPC Section 199).",
     "punishment_new": "Punished in the same manner as giving false evidence (BNS Section 236).",
     "explanation": "Criminalizes filing sworn false declarations, verification clauses in affidavits, and statutory declarations. Renumbered from IPC Section 199.",
-    "tags": ["false declaration", "false evidence", "sworn affidavit", "perjury"],
+    "tags": [
+      "false declaration",
+      "false evidence",
+      "sworn affidavit",
+      "perjury"
+    ],
     "verified": false,
-    "source": "BNS Section 236; IPC Section 199"
+    "source": "BNS Section 236; IPC Section 199",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-237",
-    "bns": ["237"],
-    "ipc": ["200"],
+    "bns": [
+      "237"
+    ],
+    "ipc": [
+      "200"
+    ],
     "title": "Using as true such declaration knowing it to be false",
     "chapter": "XIV",
     "change": "renumbered",
@@ -171,14 +294,25 @@
     "punishment_old": "Punished in the same manner as giving false evidence (IPC Section 200).",
     "punishment_new": "Punished in the same manner as giving false evidence (BNS Section 237).",
     "explanation": "Penalizes tendering known false declarations in judicial proceedings. Clarifies that technical informality in the declaration does not bar liability. Renumbered from IPC Section 200.",
-    "tags": ["false declaration", "using false declaration", "false evidence"],
+    "tags": [
+      "false declaration",
+      "using false declaration",
+      "false evidence"
+    ],
     "verified": false,
-    "source": "BNS Section 237; IPC Section 200"
+    "source": "BNS Section 237; IPC Section 200",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-238",
-    "bns": ["238"],
-    "ipc": ["201"],
+    "bns": [
+      "238"
+    ],
+    "ipc": [
+      "201"
+    ],
     "title": "Causing disappearance of evidence of offence, or giving false information to screen offender",
     "chapter": "XIV",
     "change": "renumbered",
@@ -187,14 +321,26 @@
     "punishment_old": "Capital crime: up to 7 years and fine; Life crime: up to 3 years and fine; Other: up to 1/4 of longest term or fine (IPC Section 201).",
     "punishment_new": "Capital offence: imprisonment up to seven years, and fine; Life offence: imprisonment up to three years, and fine; Other offences: up to one-fourth term or fine or both (BNS Section 238).",
     "explanation": "The primary section punishing destruction of crime scenes, wiping CCTV footage, disposing of murder weapons, or misguiding investigators. Renumbered from IPC Section 201.",
-    "tags": ["destroying evidence", "screening offender", "tampering with evidence", "crime scene"],
+    "tags": [
+      "destroying evidence",
+      "screening offender",
+      "tampering with evidence",
+      "crime scene"
+    ],
     "verified": false,
-    "source": "BNS Section 238; IPC Section 201"
+    "source": "BNS Section 238; IPC Section 201",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-239",
-    "bns": ["239"],
-    "ipc": ["202"],
+    "bns": [
+      "239"
+    ],
+    "ipc": [
+      "202"
+    ],
     "title": "Intentional omission to give information of an offence by a person bound to inform",
     "chapter": "XIV",
     "change": "renumbered",
@@ -203,14 +349,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine, or both (IPC Section 202).",
     "punishment_new": "Imprisonment of either description up to six months, or with fine, or with both (BNS Section 239).",
     "explanation": "Penalizes individuals under statutory reporting duties who remain silent to shield criminal acts. Renumbered from IPC Section 202.",
-    "tags": ["omission to inform", "screening offender", "mandatory reporting", "duty to inform"],
+    "tags": [
+      "omission to inform",
+      "screening offender",
+      "mandatory reporting",
+      "duty to inform"
+    ],
     "verified": false,
-    "source": "BNS Section 239; IPC Section 202"
+    "source": "BNS Section 239; IPC Section 202",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-240",
-    "bns": ["240"],
-    "ipc": ["203"],
+    "bns": [
+      "240"
+    ],
+    "ipc": [
+      "203"
+    ],
     "title": "Giving false information respecting an offence committed",
     "chapter": "XIV",
     "change": "renumbered",
@@ -219,14 +377,25 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 203).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 240).",
     "explanation": "Criminalizes feeding deceptive leads, fabricated witness narratives, or diversionary stories to police regarding a crime. Renumbered from IPC Section 203.",
-    "tags": ["false information", "screening offender", "misleading police"],
+    "tags": [
+      "false information",
+      "screening offender",
+      "misleading police"
+    ],
     "verified": false,
-    "source": "BNS Section 240; IPC Section 203"
+    "source": "BNS Section 240; IPC Section 203",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-241",
-    "bns": ["241"],
-    "ipc": ["204"],
+    "bns": [
+      "241"
+    ],
+    "ipc": [
+      "204"
+    ],
     "title": "Destruction of document or electronic record to prevent its production as evidence",
     "chapter": "XIV",
     "change": "renumbered",
@@ -235,14 +404,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 204).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 241).",
     "explanation": "Explicitly criminalizes deleting hard drives, shredding ledgers, or purging digital evidence under court subpoena. Renumbered from IPC Section 204.",
-    "tags": ["destroying evidence", "electronic record", "document shredding", "judicial proceeding"],
+    "tags": [
+      "destroying evidence",
+      "electronic record",
+      "document shredding",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 241; IPC Section 204"
+    "source": "BNS Section 241; IPC Section 204",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-242",
-    "bns": ["242"],
-    "ipc": ["205"],
+    "bns": [
+      "242"
+    ],
+    "ipc": [
+      "205"
+    ],
     "title": "False personation for the purpose of an act or proceeding in a suit or prosecution",
     "chapter": "XIV",
     "change": "renumbered",
@@ -251,14 +432,26 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 205).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 242).",
     "explanation": "Penalizes impersonating court litigants, standing fake bail sureties, or confessing judgments in another citizen's name. Renumbered from IPC Section 205.",
-    "tags": ["false personation", "court fraud", "fake surety", "judicial proceeding"],
+    "tags": [
+      "false personation",
+      "court fraud",
+      "fake surety",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 242; IPC Section 205"
+    "source": "BNS Section 242; IPC Section 205",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-243",
-    "bns": ["243"],
-    "ipc": ["206"],
+    "bns": [
+      "243"
+    ],
+    "ipc": [
+      "206"
+    ],
     "title": "Fraudulent removal or concealment of property to prevent its seizure as forfeited or in execution",
     "chapter": "XIV",
     "change": "renumbered",
@@ -267,14 +460,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 206).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 243).",
     "explanation": "Criminalizes transferring or spiriting away assets to defeat judicial attachment orders or court decrees. Renumbered from IPC Section 206.",
-    "tags": ["fraudulent removal", "evading execution", "court fraud", "property attachment"],
+    "tags": [
+      "fraudulent removal",
+      "evading execution",
+      "court fraud",
+      "property attachment"
+    ],
     "verified": false,
-    "source": "BNS Section 243; IPC Section 206"
+    "source": "BNS Section 243; IPC Section 206",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-244",
-    "bns": ["244"],
-    "ipc": ["207"],
+    "bns": [
+      "244"
+    ],
+    "ipc": [
+      "207"
+    ],
     "title": "Fraudulent claim to property to prevent its seizure as forfeited or in execution",
     "chapter": "XIV",
     "change": "renumbered",
@@ -283,14 +488,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 207).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 244).",
     "explanation": "Penalizes third parties who collude with judgment debtors by filing false ownership claims over attached property. Renumbered from IPC Section 207.",
-    "tags": ["fraudulent claim", "bogus ownership", "court fraud", "execution obstruction"],
+    "tags": [
+      "fraudulent claim",
+      "bogus ownership",
+      "court fraud",
+      "execution obstruction"
+    ],
     "verified": false,
-    "source": "BNS Section 244; IPC Section 207"
+    "source": "BNS Section 244; IPC Section 207",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-245",
-    "bns": ["245"],
-    "ipc": ["208"],
+    "bns": [
+      "245"
+    ],
+    "ipc": [
+      "208"
+    ],
     "title": "Fraudulently suffering a decree for a sum not due",
     "chapter": "XIV",
     "change": "renumbered",
@@ -299,14 +516,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 208).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 245).",
     "explanation": "Penalizes collusive lawsuits where debtors consent to bogus money decrees to shield wealth from legitimate creditors. Renumbered from IPC Section 208.",
-    "tags": ["collusive decree", "court fraud", "defrauding creditors", "abuse of process"],
+    "tags": [
+      "collusive decree",
+      "court fraud",
+      "defrauding creditors",
+      "abuse of process"
+    ],
     "verified": false,
-    "source": "BNS Section 245; IPC Section 208"
+    "source": "BNS Section 245; IPC Section 208",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-246",
-    "bns": ["246"],
-    "ipc": ["209"],
+    "bns": [
+      "246"
+    ],
+    "ipc": [
+      "209"
+    ],
     "title": "Dishonestly making a false claim in Court",
     "chapter": "XIV",
     "change": "renumbered",
@@ -315,14 +544,26 @@
     "punishment_old": "Imprisonment up to 2 years, and fine (IPC Section 209).",
     "punishment_new": "Imprisonment of either description up to two years, and shall also be liable to fine (BNS Section 246).",
     "explanation": "Crucial provision targeting vexatious litigants and extortionate plaintiffs filing false civil or criminal plaints. Renumbered from IPC Section 209.",
-    "tags": ["false claim", "vexatious litigation", "court fraud", "abuse of process"],
+    "tags": [
+      "false claim",
+      "vexatious litigation",
+      "court fraud",
+      "abuse of process"
+    ],
     "verified": false,
-    "source": "BNS Section 246; IPC Section 209"
+    "source": "BNS Section 246; IPC Section 209",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-247",
-    "bns": ["247"],
-    "ipc": ["210"],
+    "bns": [
+      "247"
+    ],
+    "ipc": [
+      "210"
+    ],
     "title": "Fraudulently obtaining a decree for a sum not due",
     "chapter": "XIV",
     "change": "renumbered",
@@ -331,14 +572,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 210).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 247).",
     "explanation": "Penalizes obtaining court orders for fabricated debts or re-executing decrees that have already been discharged. Renumbered from IPC Section 210.",
-    "tags": ["fraudulent decree", "bogus debt", "court fraud", "abuse of process"],
+    "tags": [
+      "fraudulent decree",
+      "bogus debt",
+      "court fraud",
+      "abuse of process"
+    ],
     "verified": false,
-    "source": "BNS Section 247; IPC Section 210"
+    "source": "BNS Section 247; IPC Section 210",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-248",
-    "bns": ["248"],
-    "ipc": ["211"],
+    "bns": [
+      "248"
+    ],
+    "ipc": [
+      "211"
+    ],
     "title": "False charge of an offence made with intent to injure",
     "chapter": "XIV",
     "change": "renumbered",
@@ -347,14 +600,26 @@
     "punishment_old": "General: up to 2 years, or fine, or both; Capital/life/7+ years false charge: up to 7 years and fine (IPC Section 211).",
     "punishment_new": "General: imprisonment up to two years, or fine, or both; Capital/life/7+ years false charge: imprisonment up to seven years, and fine (BNS Section 248).",
     "explanation": "The benchmark section punishing malicious prosecution and lodging bogus criminal FIRs to harass innocent citizens. Renumbered from IPC Section 211.",
-    "tags": ["false charge", "malicious prosecution", "bogus fir", "abuse of process"],
+    "tags": [
+      "false charge",
+      "malicious prosecution",
+      "bogus fir",
+      "abuse of process"
+    ],
     "verified": false,
-    "source": "BNS Section 248; IPC Section 211"
+    "source": "BNS Section 248; IPC Section 211",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-249",
-    "bns": ["249"],
-    "ipc": ["212"],
+    "bns": [
+      "249"
+    ],
+    "ipc": [
+      "212"
+    ],
     "title": "Harbouring an offender",
     "chapter": "XIV",
     "change": "renumbered",
@@ -363,14 +628,26 @@
     "punishment_old": "Capital: up to 5 years and fine; Life: up to 3 years and fine; Other: up to 1/4 term or fine (IPC Section 212).",
     "punishment_new": "Capital: imprisonment up to five years, and fine; Life: imprisonment up to three years, and fine; Other: up to one-fourth of longest term or fine (BNS Section 249).",
     "explanation": "Penalizes operating criminal safehouses to shield fugitives from arrest, while maintaining the marital exception for spouses. Renumbered from IPC Section 212.",
-    "tags": ["harbouring", "safehouse", "screening offender", "spousal exception"],
+    "tags": [
+      "harbouring",
+      "safehouse",
+      "screening offender",
+      "spousal exception"
+    ],
     "verified": false,
-    "source": "BNS Section 249; IPC Section 212"
+    "source": "BNS Section 249; IPC Section 212",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-250",
-    "bns": ["250"],
-    "ipc": ["213"],
+    "bns": [
+      "250"
+    ],
+    "ipc": [
+      "213"
+    ],
     "title": "Taking a gift, etc., to screen an offender from punishment",
     "chapter": "XIV",
     "change": "renumbered",
@@ -379,14 +656,26 @@
     "punishment_old": "Capital: up to 7 years and fine; Life: up to 3 years and fine; Other: up to 1/4 term or fine (IPC Section 213).",
     "punishment_new": "Capital offence: imprisonment up to seven years, and fine; Life offence: imprisonment up to three years, and fine; Other: up to one-fourth term or fine (BNS Section 250).",
     "explanation": "Penalizes witnesses or complainants accepting hush-money to conceal crimes or screen perpetrators. Renumbered from IPC Section 213.",
-    "tags": ["hush money", "screening offender", "bribing witness", "harbouring"],
+    "tags": [
+      "hush money",
+      "screening offender",
+      "bribing witness",
+      "harbouring"
+    ],
     "verified": false,
-    "source": "BNS Section 250; IPC Section 213"
+    "source": "BNS Section 250; IPC Section 213",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-251",
-    "bns": ["251"],
-    "ipc": ["214"],
+    "bns": [
+      "251"
+    ],
+    "ipc": [
+      "214"
+    ],
     "title": "Offering gift or restoration of property in consideration of screening offender",
     "chapter": "XIV",
     "change": "renumbered",
@@ -395,14 +684,25 @@
     "punishment_old": "Capital: up to 7 years and fine; Life: up to 3 years and fine; Other: up to 1/4 term or fine (IPC Section 214).",
     "punishment_new": "Capital offence: imprisonment up to seven years, and fine; Life offence: imprisonment up to three years, and fine; Other: up to one-fourth term or fine (BNS Section 251).",
     "explanation": "Penalizes the person offering hush-money or settlement bribes to hush up serious non-compoundable crimes. Renumbered from IPC Section 214.",
-    "tags": ["hush money", "screening offender", "illegal compromise"],
+    "tags": [
+      "hush money",
+      "screening offender",
+      "illegal compromise"
+    ],
     "verified": false,
-    "source": "BNS Section 251; IPC Section 214"
+    "source": "BNS Section 251; IPC Section 214",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-252",
-    "bns": ["252"],
-    "ipc": ["215"],
+    "bns": [
+      "252"
+    ],
+    "ipc": [
+      "215"
+    ],
     "title": "Taking gift to help to recover stolen property, etc.",
     "chapter": "XIV",
     "change": "renumbered",
@@ -411,14 +711,25 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 215).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 252).",
     "explanation": "Penalizes middlemen and underworld fixers who collect fees to 'recover' stolen vehicles or goods without helping police arrest the thieves. Renumbered from IPC Section 215.",
-    "tags": ["stolen property", "recovery middleman", "screening offender"],
+    "tags": [
+      "stolen property",
+      "recovery middleman",
+      "screening offender"
+    ],
     "verified": false,
-    "source": "BNS Section 252; IPC Section 215"
+    "source": "BNS Section 252; IPC Section 215",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-253",
-    "bns": ["253"],
-    "ipc": ["216"],
+    "bns": [
+      "253"
+    ],
+    "ipc": [
+      "216"
+    ],
     "title": "Harbouring offender who has escaped from custody or whose apprehension has been ordered",
     "chapter": "XIV",
     "change": "renumbered",
@@ -427,14 +738,26 @@
     "punishment_old": "Capital: up to 7 years and fine; Life: up to 3 years and fine; Other: up to 1/4 term or fine (IPC Section 216).",
     "punishment_new": "Capital offence: imprisonment up to seven years, and fine; Life offence: imprisonment up to three years, and fine; Other: up to one-fourth term or fine (BNS Section 253).",
     "explanation": "Penalizes harbouring escaped prison convicts or proclaimed fugitives carrying active arrest warrants. Renumbered from IPC Section 216.",
-    "tags": ["harbouring", "escaped convict", "arrest warrant", "spousal exception"],
+    "tags": [
+      "harbouring",
+      "escaped convict",
+      "arrest warrant",
+      "spousal exception"
+    ],
     "verified": false,
-    "source": "BNS Section 253; IPC Section 216"
+    "source": "BNS Section 253; IPC Section 216",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-254",
-    "bns": ["254"],
-    "ipc": ["216A"],
+    "bns": [
+      "254"
+    ],
+    "ipc": [
+      "216A"
+    ],
     "title": "Penalty for harbouring robbers or dacoits",
     "chapter": "XIV",
     "change": "renumbered",
@@ -443,14 +766,26 @@
     "punishment_old": "Rigorous imprisonment up to 7 years, and fine (IPC Section 216A).",
     "punishment_new": "Rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine (BNS Section 254).",
     "explanation": "Targeted anti-dacoity provision penalizing persons who furnish safehouses, arms, or sustenance to armed robbery gangs. Renumbered from IPC Section 216A.",
-    "tags": ["harbouring", "dacoits", "robbery gang", "safehouse"],
+    "tags": [
+      "harbouring",
+      "dacoits",
+      "robbery gang",
+      "safehouse"
+    ],
     "verified": false,
-    "source": "BNS Section 254; IPC Section 216A"
+    "source": "BNS Section 254; IPC Section 216A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-255",
-    "bns": ["255"],
-    "ipc": ["217"],
+    "bns": [
+      "255"
+    ],
+    "ipc": [
+      "217"
+    ],
     "title": "Public servant disobeying direction of law with intent to save person from punishment or property from forfeiture",
     "chapter": "XIV",
     "change": "renumbered",
@@ -459,14 +794,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 217).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 255).",
     "explanation": "Penalizes corrupt police or public officers who intentionally botch procedures to protect favored criminals from conviction. Renumbered from IPC Section 217.",
-    "tags": ["public servant misconduct", "saving offender", "screening offender", "dereliction of duty"],
+    "tags": [
+      "public servant misconduct",
+      "saving offender",
+      "screening offender",
+      "dereliction of duty"
+    ],
     "verified": false,
-    "source": "BNS Section 255; IPC Section 217"
+    "source": "BNS Section 255; IPC Section 217",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-256",
-    "bns": ["256"],
-    "ipc": ["218"],
+    "bns": [
+      "256"
+    ],
+    "ipc": [
+      "218"
+    ],
     "title": "Public servant framing incorrect record or writing with intent to save person from punishment or property from forfeiture",
     "chapter": "XIV",
     "change": "renumbered",
@@ -475,14 +822,26 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 218).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 256).",
     "explanation": "Penalizes falsifying official police diaries, forensic reports, or land registries to shield suspects from criminal liability. Renumbered from IPC Section 218.",
-    "tags": ["public servant misconduct", "false record", "fabricating evidence", "police diary"],
+    "tags": [
+      "public servant misconduct",
+      "false record",
+      "fabricating evidence",
+      "police diary"
+    ],
     "verified": false,
-    "source": "BNS Section 256; IPC Section 218"
+    "source": "BNS Section 256; IPC Section 218",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-257",
-    "bns": ["257"],
-    "ipc": ["219"],
+    "bns": [
+      "257"
+    ],
+    "ipc": [
+      "219"
+    ],
     "title": "Public servant in judicial proceeding corruptly making report, etc., contrary to law",
     "chapter": "XIV",
     "change": "renumbered",
@@ -491,14 +850,26 @@
     "punishment_old": "Imprisonment up to 7 years, or fine, or both (IPC Section 219).",
     "punishment_new": "Imprisonment of either description up to seven years, or with fine, or with both (BNS Section 257).",
     "explanation": "Guarantees judicial probity by penalizing corrupt judges, magistrates, or court officials issuing knowingly unlawful orders. Renumbered from IPC Section 219.",
-    "tags": ["corrupt judicial report", "public servant misconduct", "judicial integrity", "judicial proceeding"],
+    "tags": [
+      "corrupt judicial report",
+      "public servant misconduct",
+      "judicial integrity",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 257; IPC Section 219"
+    "source": "BNS Section 257; IPC Section 219",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-258",
-    "bns": ["258"],
-    "ipc": ["220"],
+    "bns": [
+      "258"
+    ],
+    "ipc": [
+      "220"
+    ],
     "title": "Commitment for trial or confinement by person having authority who knows that he is acting contrary to law",
     "chapter": "XIV",
     "change": "renumbered",
@@ -507,14 +878,26 @@
     "punishment_old": "Imprisonment up to 7 years, or fine, or both (IPC Section 220).",
     "punishment_new": "Imprisonment of either description up to seven years, or with fine, or with both (BNS Section 258).",
     "explanation": "Protects personal liberty against tyrannical judicial or police officers who remand innocent citizens to jail knowing it violates the law. Renumbered from IPC Section 220.",
-    "tags": ["unlawful remand", "corrupt commitment", "personal liberty", "public servant misconduct"],
+    "tags": [
+      "unlawful remand",
+      "corrupt commitment",
+      "personal liberty",
+      "public servant misconduct"
+    ],
     "verified": false,
-    "source": "BNS Section 258; IPC Section 220"
+    "source": "BNS Section 258; IPC Section 220",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-259",
-    "bns": ["259"],
-    "ipc": ["221"],
+    "bns": [
+      "259"
+    ],
+    "ipc": [
+      "221"
+    ],
     "title": "Intentional omission to apprehend on the part of public servant bound to apprehend",
     "chapter": "XIV",
     "change": "renumbered",
@@ -523,14 +906,25 @@
     "punishment_old": "Capital: up to 7 years and fine; Life/10+ years: up to 3 years or fine; Other: up to 2 years or fine (IPC Section 221).",
     "punishment_new": "Capital offence: imprisonment up to seven years, with or without fine; Life offence: up to three years, with or without fine; Other: up to two years, with or without fine (BNS Section 259).",
     "explanation": "Penalizes police officers who intentionally let wanted criminals slip away rather than arresting them. Renumbered from IPC Section 221.",
-    "tags": ["dereliction of duty", "public servant misconduct", "screening offender"],
+    "tags": [
+      "dereliction of duty",
+      "public servant misconduct",
+      "screening offender"
+    ],
     "verified": false,
-    "source": "BNS Section 259; IPC Section 221"
+    "source": "BNS Section 259; IPC Section 221",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-260",
-    "bns": ["260"],
-    "ipc": ["222"],
+    "bns": [
+      "260"
+    ],
+    "ipc": [
+      "222"
+    ],
     "title": "Intentional omission to apprehend on the part of public servant bound to apprehend person under sentence or lawfully committed",
     "chapter": "XIV",
     "change": "renumbered",
@@ -539,14 +933,25 @@
     "punishment_old": "Capital convict: life imprisonment or up to 14 years; Life convict: up to 7 years; Other: up to 3 years or fine (IPC Section 222).",
     "punishment_new": "Capital convict: imprisonment for life or up to fourteen years, and fine; Life convict: up to seven years and fine; Other: up to three years or fine (BNS Section 260).",
     "explanation": "Imposes severe sentences on jailers or police escorts who intentionally fail to apprehend convicted felons. Renumbered from IPC Section 222.",
-    "tags": ["dereliction of duty", "public servant misconduct", "convict escape"],
+    "tags": [
+      "dereliction of duty",
+      "public servant misconduct",
+      "convict escape"
+    ],
     "verified": false,
-    "source": "BNS Section 260; IPC Section 222"
+    "source": "BNS Section 260; IPC Section 222",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-261",
-    "bns": ["261"],
-    "ipc": ["223"],
+    "bns": [
+      "261"
+    ],
+    "ipc": [
+      "223"
+    ],
     "title": "Escape from confinement or custody resulting from negligence on the part of public servant",
     "chapter": "XIV",
     "change": "renumbered",
@@ -555,14 +960,26 @@
     "punishment_old": "Simple imprisonment up to 2 years, or fine, or both (IPC Section 223).",
     "punishment_new": "Simple imprisonment for a term which may extend to two years, or with fine, or with both (BNS Section 261).",
     "explanation": "Penalizes police guards and jail sentries whose gross carelessness or sleep on duty allows prisoners to escape. Renumbered from IPC Section 223.",
-    "tags": ["negligent escape", "custody breach", "public servant misconduct", "escape from custody"],
+    "tags": [
+      "negligent escape",
+      "custody breach",
+      "public servant misconduct",
+      "escape from custody"
+    ],
     "verified": false,
-    "source": "BNS Section 261; IPC Section 223"
+    "source": "BNS Section 261; IPC Section 223",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-262",
-    "bns": ["262"],
-    "ipc": ["224"],
+    "bns": [
+      "262"
+    ],
+    "ipc": [
+      "224"
+    ],
     "title": "Resistance or obstruction by a person to his lawful apprehension",
     "chapter": "XIV",
     "change": "renumbered",
@@ -571,14 +988,26 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 224).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 262).",
     "explanation": "Penalizes suspects resisting police arrest or prisoners breaking out of lockup or police custody. Renumbered from IPC Section 224.",
-    "tags": ["escape from custody", "resisting arrest", "jailbreak", "lockup escape"],
+    "tags": [
+      "escape from custody",
+      "resisting arrest",
+      "jailbreak",
+      "lockup escape"
+    ],
     "verified": false,
-    "source": "BNS Section 262; IPC Section 224"
+    "source": "BNS Section 262; IPC Section 224",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-263",
-    "bns": ["263"],
-    "ipc": ["225"],
+    "bns": [
+      "263"
+    ],
+    "ipc": [
+      "225"
+    ],
     "title": "Resistance or obstruction to lawful apprehension of another person",
     "chapter": "XIV",
     "change": "renumbered",
@@ -587,14 +1016,26 @@
     "punishment_old": "General: up to 2 years or fine; Capital charged: up to 7 years and fine; Death sentence convict: life or up to 10 years and fine (IPC Section 225).",
     "punishment_new": "General: up to two years or fine; Capital charged: up to seven years and fine; Death sentence convict: imprisonment for life or up to ten years, and fine (BNS Section 263).",
     "explanation": "Penalizes mob attacks on police vehicles or rescuing accomplices from judicial custody. Renumbered from IPC Section 225.",
-    "tags": ["rescue from custody", "obstruction to arrest", "resisting arrest", "escape from custody"],
+    "tags": [
+      "rescue from custody",
+      "obstruction to arrest",
+      "resisting arrest",
+      "escape from custody"
+    ],
     "verified": false,
-    "source": "BNS Section 263; IPC Section 225"
+    "source": "BNS Section 263; IPC Section 225",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-264",
-    "bns": ["264"],
-    "ipc": ["225A"],
+    "bns": [
+      "264"
+    ],
+    "ipc": [
+      "225A"
+    ],
     "title": "Omission to apprehend, or sufferance of escape, on part of public servant in cases not otherwise provided for",
     "chapter": "XIV",
     "change": "renumbered",
@@ -603,14 +1044,25 @@
     "punishment_old": "Intentional: up to 3 years or fine or both; Negligent: simple imprisonment up to 2 years or fine or both (IPC Section 225A).",
     "punishment_new": "Intentional: imprisonment up to three years, or fine, or both; Negligent: simple imprisonment up to two years, or fine, or both (BNS Section 264).",
     "explanation": "Residual clause punishing public servants for omissions regarding escapes where special provisions do not apply. Renumbered from IPC Section 225A.",
-    "tags": ["dereliction of duty", "escape from custody", "public servant misconduct"],
+    "tags": [
+      "dereliction of duty",
+      "escape from custody",
+      "public servant misconduct"
+    ],
     "verified": false,
-    "source": "BNS Section 264; IPC Section 225A"
+    "source": "BNS Section 264; IPC Section 225A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-265",
-    "bns": ["265"],
-    "ipc": ["225B"],
+    "bns": [
+      "265"
+    ],
+    "ipc": [
+      "225B"
+    ],
     "title": "Resistance or obstruction to lawful apprehension, or escape or rescue in cases not otherwise provided for",
     "chapter": "XIV",
     "change": "renumbered",
@@ -619,14 +1071,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 225B).",
     "punishment_new": "Imprisonment of either description up to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 265).",
     "explanation": "Residual provision penalizing obstruction to civil arrests, execution of civil warrants, or escape from civil confinement, raising the fine to ₹5,000. Renumbered from IPC Section 225B.",
-    "tags": ["resisting arrest", "civil arrest", "escape from custody", "fine revision"],
+    "tags": [
+      "resisting arrest",
+      "civil arrest",
+      "escape from custody",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 265; IPC Section 225B"
+    "source": "BNS Section 265; IPC Section 225B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-266",
-    "bns": ["266"],
-    "ipc": ["227"],
+    "bns": [
+      "266"
+    ],
+    "ipc": [
+      "227"
+    ],
     "title": "Violation of condition of remission of punishment",
     "chapter": "XIV",
     "change": "renumbered",
@@ -635,14 +1099,26 @@
     "punishment_old": "Punished with so much of the sentence as has not been served (IPC Section 227).",
     "punishment_new": "Remanded to undergo the unexpired portion of the original sentence (BNS Section 266).",
     "explanation": "Enforces conditions of executive pardons and remissions, canceling release and restoring the original sentence upon breach. Renumbered from IPC Section 227.",
-    "tags": ["remission breach", "parole violation", "executive pardon", "remission cancellation"],
+    "tags": [
+      "remission breach",
+      "parole violation",
+      "executive pardon",
+      "remission cancellation"
+    ],
     "verified": false,
-    "source": "BNS Section 266; IPC Section 227"
+    "source": "BNS Section 266; IPC Section 227",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-267",
-    "bns": ["267"],
-    "ipc": ["228"],
+    "bns": [
+      "267"
+    ],
+    "ipc": [
+      "228"
+    ],
     "title": "Intentional insult or interruption to public servant sitting in judicial proceeding",
     "chapter": "XIV",
     "change": "renumbered",
@@ -651,14 +1127,26 @@
     "punishment_old": "Simple imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 228).",
     "punishment_new": "Simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 267).",
     "explanation": "Protects courtroom decorum and judicial dignity by penalizing insults or disruptions before sitting judges, raising the fine fivefold to ₹5,000. Renumbered from IPC Section 228.",
-    "tags": ["contempt of court", "courtroom decorum", "judicial proceeding", "insulting judge"],
+    "tags": [
+      "contempt of court",
+      "courtroom decorum",
+      "judicial proceeding",
+      "insulting judge"
+    ],
     "verified": false,
-    "source": "BNS Section 267; IPC Section 228"
+    "source": "BNS Section 267; IPC Section 228",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-268",
-    "bns": ["268"],
-    "ipc": ["229"],
+    "bns": [
+      "268"
+    ],
+    "ipc": [
+      "229"
+    ],
     "title": "Personation of an assessor",
     "chapter": "XIV",
     "change": "renumbered",
@@ -667,14 +1155,26 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both (IPC Section 229).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 268).",
     "explanation": "Penalizes fraudulently infiltrating a judicial tribunal by impersonating an assessor. Renumbered from IPC Section 229.",
-    "tags": ["personation", "court assessor", "judicial proceeding", "tribunal fraud"],
+    "tags": [
+      "personation",
+      "court assessor",
+      "judicial proceeding",
+      "tribunal fraud"
+    ],
     "verified": false,
-    "source": "BNS Section 268; IPC Section 229"
+    "source": "BNS Section 268; IPC Section 229",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-269",
-    "bns": ["269"],
-    "ipc": ["229A"],
+    "bns": [
+      "269"
+    ],
+    "ipc": [
+      "229A"
+    ],
     "title": "Failure by person released on bail bond or bond to appear in Court",
     "chapter": "XIV",
     "change": "renumbered",
@@ -683,8 +1183,16 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both, in addition to bond forfeiture (IPC Section 229A).",
     "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both, in addition to bond forfeiture (BNS Section 269).",
     "explanation": "Specifically penalizes bail-jumping. Clarifies that the burden of proving sufficient cause rests squarely on the accused, and punishment is additive to bond forfeiture. Concludes Chapter XIV. Renumbered from IPC Section 229A.",
-    "tags": ["bail jumping", "failure to appear", "bond forfeiture", "judicial proceeding"],
+    "tags": [
+      "bail jumping",
+      "failure to appear",
+      "bond forfeiture",
+      "judicial proceeding"
+    ],
     "verified": false,
-    "source": "BNS Section 269; IPC Section 229A"
+    "source": "BNS Section 269; IPC Section 229A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

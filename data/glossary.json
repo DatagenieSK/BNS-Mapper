@@ -1,0 +1,1403 @@
+[
+  {
+    "id": "term-mens-rea",
+    "term_en": "Mens rea",
+    "def_en": "Guilty mind or criminal intent required as an essential element of most crimes.",
+    "term_hi": "आपराधिक मनःस्थिति (दुराशय)",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক অভিপ্রায়",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "duurashay mens rea",
+    "related_sections": [
+      "bns-14",
+      "bns-100"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-actus-reus",
+    "term_en": "Actus reus",
+    "def_en": "The external physical act or unlawful omission constituting a criminal offence.",
+    "term_hi": "आपराधिक कृत्य",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক কার্য",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "aparadhik kritya",
+    "related_sections": [
+      "bns-3",
+      "bns-100"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-culpable-homicide",
+    "term_en": "Culpable homicide",
+    "def_en": "Causing death with intention of causing death, or fatal bodily injury, or knowledge of probable death.",
+    "term_hi": "आपराधिक मानव वध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "নিন্দনীয় নরহত্যা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "aparadhik manav vadh",
+    "related_sections": [
+      "bns-100",
+      "bns-105"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-murder",
+    "term_en": "Murder",
+    "def_en": "Aggravated culpable homicide done with specific lethal intention or knowledge without statutory exceptions.",
+    "term_hi": "हत्या",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "খুন",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "hatya khun",
+    "related_sections": [
+      "bns-101",
+      "bns-103"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-hurt",
+    "term_en": "Hurt",
+    "def_en": "Causing bodily pain, disease, or infirmity to any person.",
+    "term_hi": "उपहति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আঘাত",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "upahati aaghat",
+    "related_sections": [
+      "bns-114",
+      "bns-115"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-grievous-hurt",
+    "term_en": "Grievous hurt",
+    "def_en": "Severe specified injuries including emasculation, permanent loss of sight/hearing, fracture, or 15-day endangerment.",
+    "term_hi": "घोर उपहति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "গুরুতর আঘাত",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "ghor upahati gurutor aaghat",
+    "related_sections": [
+      "bns-116",
+      "bns-117"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-abetment",
+    "term_en": "Abetment",
+    "def_en": "Instigating, engaging in conspiracy for, or intentionally aiding the doing of a criminal thing.",
+    "term_hi": "दुष्प्रेरण",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধে প্ররোচনা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "dushpreran prarochona",
+    "related_sections": [
+      "bns-45",
+      "bns-49"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-conspiracy",
+    "term_en": "Criminal conspiracy",
+    "def_en": "Agreement between two or more persons to do an illegal act, or a legal act by illegal means.",
+    "term_hi": "आपराधिक षड्यंत्र",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক ষড়যন্ত্র",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "shadyantra shorojontro",
+    "related_sections": [
+      "bns-61"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-attempt",
+    "term_en": "Attempt",
+    "def_en": "An intentional overt act moving towards commission of an offence beyond mere preparation.",
+    "term_hi": "प्रयत्न",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "উদ্যোগ / চেষ্টা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "prayatna cheshta",
+    "related_sections": [
+      "bns-62",
+      "bns-109"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-robbery",
+    "term_en": "Robbery",
+    "def_en": "Theft or extortion aggravated by causing or attempting death, hurt, or wrongful restraint.",
+    "term_hi": "लूट",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "দস্যুতা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "loot dosyuta",
+    "related_sections": [
+      "bns-309"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-dacoity",
+    "term_en": "Dacoity",
+    "def_en": "Robbery committed or attempted conjointly by five or more persons.",
+    "term_hi": "डकैती",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "ডাকাতি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "dakaiti dakati",
+    "related_sections": [
+      "bns-310"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-extortion",
+    "term_en": "Extortion",
+    "def_en": "Intentionally putting any person in fear of injury to dishonestly induce delivery of property or valuable security.",
+    "term_hi": "उद्दापन",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "জোরপূর্বক আদায়",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "uddapan",
+    "related_sections": [
+      "bns-308"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-cheating",
+    "term_en": "Cheating",
+    "def_en": "Deceiving any person fraudulently or dishonestly to induce delivery of property or consent to retain it.",
+    "term_hi": "छल",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "প্রতারণা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "chhal pratarona dhokha",
+    "related_sections": [
+      "bns-318",
+      "bns-319"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-defamation",
+    "term_en": "Defamation",
+    "def_en": "Making or publishing any imputation concerning a person intending or knowing it will harm their reputation.",
+    "term_hi": "मानहानि",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "মানহানি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "maanhani manhani",
+    "related_sections": [
+      "bns-356"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-private-defence",
+    "term_en": "Right of private defence",
+    "def_en": "Statutory right to defend one’s own or another’s body or property against unlawful aggression.",
+    "term_hi": "प्राइवेट प्रतिरक्षा का अधिकार",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আত্মরক্ষার অধিকার",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "prathmik pratiraksha atmaraksha",
+    "related_sections": [
+      "bns-34",
+      "bns-38"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-good-faith",
+    "term_en": "Good faith",
+    "def_en": "Nothing is said to be done or believed in good faith which is done or believed without due care and attention.",
+    "term_hi": "सद्भाव",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সদ্ভাব",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sadbhav sadbhab",
+    "related_sections": [
+      "bns-2",
+      "bns-14"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-wrongful-gain",
+    "term_en": "Wrongful gain",
+    "def_en": "Gain by unlawful means of property to which the person gaining is not legally entitled.",
+    "term_hi": "सदोष अभिलाभ",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অন্যায় লাভ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sadosh abhilabh anyay labh",
+    "related_sections": [
+      "bns-2"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-wrongful-loss",
+    "term_en": "Wrongful loss",
+    "def_en": "Loss by unlawful means of property to which the person losing it is legally entitled.",
+    "term_hi": "सदोष हानि",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অন্যায় ক্ষতি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sadosh hani anyay khoti",
+    "related_sections": [
+      "bns-2"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-dishonestly",
+    "term_en": "Dishonestly",
+    "def_en": "Doing anything with the intention of causing wrongful gain to one person or wrongful loss to another.",
+    "term_hi": "बेईमानी से",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অসৎভাবে",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "beimani asatbhabe",
+    "related_sections": [
+      "bns-2",
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-fraudulently",
+    "term_en": "Fraudulently",
+    "def_en": "Doing a thing with intent to defraud, involving deception and injury.",
+    "term_hi": "कपटपूर्वक",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "প্রবঞ্চনামূলকভাবে",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "kapatpurvak",
+    "related_sections": [
+      "bns-2",
+      "bns-318"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-unsound-mind",
+    "term_en": "Unsound mind",
+    "def_en": "Mental incapacity rendering a person incapable of knowing the nature of an act or that it is wrong or contrary to law.",
+    "term_hi": "विकृतचित्त",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বিকৃতমস্তিষ্ক",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "vikritchitta bikritamastishka",
+    "related_sections": [
+      "bns-22"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-common-intention",
+    "term_en": "Common intention",
+    "def_en": "Pre-arranged plan or meeting of minds among persons acting together, making each liable for the criminal act.",
+    "term_hi": "सामान्य आशय",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সাধারণ অভিপ্রায়",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "samanya ashay sadharon abhipray",
+    "related_sections": [
+      "bns-3"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-common-object",
+    "term_en": "Common object",
+    "def_en": "Shared unlawful purpose of five or more members of an unlawful assembly.",
+    "term_hi": "सामान्य उद्देश्य",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সাধারণ উদ্দেশ্য",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "samanya uddeshya",
+    "related_sections": [
+      "bns-189",
+      "bns-190"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-theft",
+    "term_en": "Theft",
+    "def_en": "Intending to take dishonestly any movable property out of possession of any person without consent and moving it.",
+    "term_hi": "चोरी",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "চুরি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "chori churi",
+    "related_sections": [
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-snatching",
+    "term_en": "Snatching",
+    "def_en": "Sudden, quick, or forcible seizing or grabbing of movable property from any person or possession (new BNS offence).",
+    "term_hi": "छीना-झपटी (स्नैचिंग)",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "ছিনতাই",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "chhina jhapti chhintai",
+    "related_sections": [
+      "bns-304"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-breach-of-trust",
+    "term_en": "Criminal breach of trust",
+    "def_en": "Dishonestly misappropriating or converting to one’s own use property entrusted to that person.",
+    "term_hi": "आपराधिक न्यासभंग",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক বিশ্বাসভঙ্গ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "nyasbhang bishwasbhanga",
+    "related_sections": [
+      "bns-316"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-misappropriation",
+    "term_en": "Criminal misappropriation of property",
+    "def_en": "Dishonestly misappropriating or converting movable property found or acquired without initial entrustment.",
+    "term_hi": "संपत्ति का आपराधिक दुर्विनियोग",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সম্পত্তির অপরাধমূলক আত্মসাৎ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "durviniyog",
+    "related_sections": [
+      "bns-314"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-stolen-property",
+    "term_en": "Stolen property",
+    "def_en": "Property whose possession has been transferred by theft, extortion, robbery, dacoity, or criminal breach of trust.",
+    "term_hi": "चुराई हुई संपत्ति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "চোরাই মাল",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "churai sampatti chorai mal",
+    "related_sections": [
+      "bns-317"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-mischief",
+    "term_en": "Mischief",
+    "def_en": "Intending or knowing it likely to cause wrongful loss or damage, causing destruction or diminution of value of property.",
+    "term_hi": "रिष्टि",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অনিষ্টসাধন",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "rishti anishtasadhan",
+    "related_sections": [
+      "bns-324"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-trespass",
+    "term_en": "Criminal trespass",
+    "def_en": "Entering or unlawfully remaining upon another’s property with intent to commit an offence or intimidate/annoy.",
+    "term_hi": "आपराधिक अतिचार",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক অনধিকার প্রবেশ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "atichar anadhikar prabesh",
+    "related_sections": [
+      "bns-329"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-house-trespass",
+    "term_en": "House-trespass",
+    "def_en": "Criminal trespass by entering into or remaining in any building, tent, or vessel used as a human dwelling.",
+    "term_hi": "गृह-अतिचार",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "গৃহ-অনধিকার প্রবেশ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "griha atichar",
+    "related_sections": [
+      "bns-329",
+      "bns-331"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-house-breaking",
+    "term_en": "House-breaking",
+    "def_en": "Committing house-trespass by entering or quitting through an unauthorized passage, scaling walls, or breaking locks.",
+    "term_hi": "गृह-भेदन",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সিঁধ কাটা / গৃহ-ভঙ্গ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "griha bhedan",
+    "related_sections": [
+      "bns-330",
+      "bns-331"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-kidnapping",
+    "term_en": "Kidnapping",
+    "def_en": "Taking or enticing a child under 18 or person of unsound mind out of lawful guardianship, or conveying any person beyond India.",
+    "term_hi": "व्यपहरण",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপহরণ (নাবালক/দেশান্তরে)",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "vyapaharan",
+    "related_sections": [
+      "bns-137"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-abduction",
+    "term_en": "Abduction",
+    "def_en": "Compelling by force or inducing by deceitful means any person to go from any place.",
+    "term_hi": "अपहरण",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বলপূর্বক বা প্রতারণায় অপহরণ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "apaharan",
+    "related_sections": [
+      "bns-138",
+      "bns-140"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-wrongful-restraint",
+    "term_en": "Wrongful restraint",
+    "def_en": "Voluntarily obstructing any person so as to prevent them from proceeding in any direction they have a right to proceed.",
+    "term_hi": "सदोष अवरोध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অন্যায় বাধা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sadosh avarodh",
+    "related_sections": [
+      "bns-126"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-wrongful-confinement",
+    "term_en": "Wrongful confinement",
+    "def_en": "Wrongfully restraining any person so as to prevent them from proceeding beyond certain circumscribing limits.",
+    "term_hi": "सदोष परिरोध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অন্যায় আটক",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sadosh parirodh",
+    "related_sections": [
+      "bns-127"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-force",
+    "term_en": "Force",
+    "def_en": "Causing motion, change of motion, or cessation of motion to another person or substance.",
+    "term_hi": "बल",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বল",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "bal",
+    "related_sections": [
+      "bns-128"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-force",
+    "term_en": "Criminal force",
+    "def_en": "Intentionally using force to any person without consent in order to commit an offence or cause injury, fear, or annoyance.",
+    "term_hi": "आपराधिक बल",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক বলপ্রয়োগ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "aparadhik bal",
+    "related_sections": [
+      "bns-129",
+      "bns-131"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-assault",
+    "term_en": "Assault",
+    "def_en": "Making any gesture or preparation intending or knowing it likely to cause apprehension of imminent criminal force.",
+    "term_hi": "हमला",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "হামলা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "hamla",
+    "related_sections": [
+      "bns-130",
+      "bns-131"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-unlawful-assembly",
+    "term_en": "Unlawful assembly",
+    "def_en": "An assembly of five or more persons whose common object is to overawe government, resist law, or commit mischief/offences.",
+    "term_hi": "विधिविरुद्ध जमाव",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বেআইনি সমাবেশ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "vidhiviruddha jamav beaini samabesh",
+    "related_sections": [
+      "bns-189"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-rioting",
+    "term_en": "Rioting",
+    "def_en": "Use of force or violence by an unlawful assembly or any member thereof in prosecution of its common object.",
+    "term_hi": "बलवा",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "দাঙ্গা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "balva danga",
+    "related_sections": [
+      "bns-191"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-affray",
+    "term_en": "Affray",
+    "def_en": "Two or more persons fighting in a public place and thereby disturbing the public peace.",
+    "term_hi": "दंगा",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "কলহ / জনশান্তি ভঙ্গ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "danga",
+    "related_sections": [
+      "bns-194"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-sovereignty-endangerment",
+    "term_en": "Acts endangering sovereignty",
+    "def_en": "Exciting secession, armed rebellion, or subversive activities endangering sovereignty, unity, and integrity of India.",
+    "term_hi": "संप्रभुता को खतरे में डालने वाले कार्य",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সার্বভৌমত্ব বিপন্নকারী কার্য",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "samprabhuta sarbabhaumatwa",
+    "related_sections": [
+      "bns-152"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-public-servant",
+    "term_en": "Public servant",
+    "def_en": "Designated categories including judges, commissioned officers, police, and persons remunerated by government for public duty.",
+    "term_hi": "लोक सेवक",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সরকারি কর্মচারী / জনসেবক",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "lok sevak",
+    "related_sections": [
+      "bns-2",
+      "bns-198"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-judge",
+    "term_en": "Judge",
+    "def_en": "Any person officially designated as a judge or empowered to give a definitive judgment in legal proceedings.",
+    "term_hi": "न्यायाधीश",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বিচারক",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "nyayadhish bicharak",
+    "related_sections": [
+      "bns-2"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-document",
+    "term_en": "Document",
+    "def_en": "Any matter expressed or described upon any substance by letters, figures, or marks, expressly including electronic and digital records.",
+    "term_hi": "दस्तावेज",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "দলিল",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "dastavej dalil",
+    "related_sections": [
+      "bns-2",
+      "bns-335"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-electronic-record",
+    "term_en": "Electronic record",
+    "def_en": "Data, record, image, or sound stored, received, or sent in electronic form or microfilm/computer-generated fiche.",
+    "term_hi": "इलेक्ट्रॉनिक अभिलेख",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "ইলেকট্রনিক নথি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "electronic abhilekh",
+    "related_sections": [
+      "bns-2"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-valuable-security",
+    "term_en": "Valuable security",
+    "def_en": "A document purporting to create, extend, transfer, restrict, extinguish, or release any legal right or liability.",
+    "term_hi": "मूल्यवान प्रतिभूति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "মূল্যবান জামানত",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "mulyavan pratibhuti",
+    "related_sections": [
+      "bns-2"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-movable-property",
+    "term_en": "Movable property",
+    "def_en": "Corporeal property of every description except land and things attached to the earth or permanently fastened.",
+    "term_hi": "जंगम संपत्ति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অস্থাবর সম্পত্তি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "jangam sampatti asthabar",
+    "related_sections": [
+      "bns-2",
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-harbouring",
+    "term_en": "Harbouring",
+    "def_en": "Supplying a person with shelter, food, drink, money, clothes, arms, or means of conveyance to evade apprehension.",
+    "term_hi": "संश्रय देना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আশ্রয় দান",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sanshray",
+    "related_sections": [
+      "bns-2",
+      "bns-249"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-false-evidence",
+    "term_en": "Giving false evidence",
+    "def_en": "Being legally bound by oath or law to state truth, intentionally making a false statement.",
+    "term_hi": "मिथ्या साक्ष्य देना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "মিথ্যা সাক্ষ্য দান",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "mithya sakshya",
+    "related_sections": [
+      "bns-227",
+      "bns-229"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-fabricating-evidence",
+    "term_en": "Fabricating false evidence",
+    "def_en": "Causing any circumstance to exist or making a false entry in a document/electronic record to mislead a judicial proceeding.",
+    "term_hi": "मिथ्या साक्ष्य गढ़ना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "মিথ্যা সাক্ষ্য তৈরি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "mithya sakshya gadhna",
+    "related_sections": [
+      "bns-228",
+      "bns-229"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-cognizable-offence",
+    "term_en": "Cognizable offence",
+    "def_en": "An offence for which a police officer may arrest without warrant in accordance with the BNSS First Schedule.",
+    "term_hi": "संज्ञेय अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আমলযোগ্য অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sangyey aparadh",
+    "related_sections": [
+      "bns-103",
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-non-cognizable-offence",
+    "term_en": "Non-cognizable offence",
+    "def_en": "An offence for which a police officer has no authority to arrest without a warrant from a Magistrate.",
+    "term_hi": "असंज्ञेय अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আমল অযোগ্য অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "asangyey",
+    "related_sections": [
+      "bns-115",
+      "bns-356"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-bailable-offence",
+    "term_en": "Bailable offence",
+    "def_en": "An offence shown as bailable in the BNSS First Schedule where bail is a matter of right.",
+    "term_hi": "जमानतीय अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "জামিনযোগ্য অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "jamantiy",
+    "related_sections": [
+      "bns-115",
+      "bns-126"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-non-bailable-offence",
+    "term_en": "Non-bailable offence",
+    "def_en": "An offence where bail is not an automatic right and is granted at the discretion of the Court.",
+    "term_hi": "अजमानतीय अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অ-জামিনযোগ্য অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "ajamantiy",
+    "related_sections": [
+      "bns-103",
+      "bns-309"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-compoundable-offence",
+    "term_en": "Compoundable offence",
+    "def_en": "An offence eligible for lawful compromise or settlement between the victim and accused, with or without court permission.",
+    "term_hi": "शमनीय अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "আপসযোগ্য অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "shamaniy",
+    "related_sections": [
+      "bns-115",
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-community-service",
+    "term_en": "Community service",
+    "def_en": "Unpaid work ordered by a court for the benefit of the community as a reformative punishment for specified minor BNS offences.",
+    "term_hi": "सामुदायिक सेवा",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সমাজসেবামূলক কাজ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "samudayik seva",
+    "related_sections": [
+      "bns-4",
+      "bns-303"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-solitary-confinement",
+    "term_en": "Solitary confinement",
+    "def_en": "Segregated confinement of a prisoner for limited statutory intervals when sentenced to rigorous imprisonment.",
+    "term_hi": "एकांत परिरोध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "নির্জন কারাবাস",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "ekant parirodh",
+    "related_sections": [
+      "bns-11",
+      "bns-12"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-life-imprisonment",
+    "term_en": "Imprisonment for life",
+    "def_en": "Rigorous imprisonment for the remainder of the convict’s natural life unless commuted or remitted under law.",
+    "term_hi": "आजीवन कारावास",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "যাবজ্জীবন কারাদণ্ড",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "ajivan karavas jabajjibon",
+    "related_sections": [
+      "bns-4",
+      "bns-103"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-mob-lynching",
+    "term_en": "Mob lynching",
+    "def_en": "Murder or grievous hurt committed by a group of five or more persons acting in concert on discriminatory grounds.",
+    "term_hi": "भीड़ द्वारा हत्या (मॉब लिंचिंग)",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "গণপিটুনিতে হত্যা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "mob lynching",
+    "related_sections": [
+      "bns-103",
+      "bns-117"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-organised-crime",
+    "term_en": "Organised crime",
+    "def_en": "Continuing unlawful activity by a syndicate using violence, threat, or coercion for pecuniary or other advantage.",
+    "term_hi": "संगठित अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সংগঠিত অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sangathit aparadh",
+    "related_sections": [
+      "bns-111"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-petty-organised-crime",
+    "term_en": "Petty organised crime",
+    "def_en": "Theft, snatching, cheating, unauthorized ticket selling, or similar acts committed by a group causing general insecurity.",
+    "term_hi": "छोटा संगठित अपराध",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "ক্ষুদ্র সংগঠিত অপরাধ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "chhota sangathit",
+    "related_sections": [
+      "bns-112"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-terrorist-act",
+    "term_en": "Terrorist act",
+    "def_en": "Act intended to threaten India’s unity, integrity, security, or strike terror using bombs, firearms, or hazardous substances.",
+    "term_hi": "आतंकवादी कृत्य",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সন্ত্রাসবাদী কার্যকলাপ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "atankvadi santrashbadi",
+    "related_sections": [
+      "bns-113"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-acid-attack",
+    "term_en": "Acid attack",
+    "def_en": "Causing permanent or partial damage, burns, or disfigurement by throwing or administering acid.",
+    "term_hi": "अम्ल हमला",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অ্যাসিড হামলা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "acid attack",
+    "related_sections": [
+      "bns-124"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-dowry-death",
+    "term_en": "Dowry death",
+    "def_en": "Death of a woman caused by burns or bodily injury within 7 years of marriage following cruelty for dowry.",
+    "term_hi": "दहेज मृत्यु",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "পণজনিত মৃত্যু",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "dahej mrityu",
+    "related_sections": [
+      "bns-80"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-cruelty",
+    "term_en": "Cruelty by husband or relatives",
+    "def_en": "Wilful conduct likely to drive a woman to suicide or cause grave injury, or harassment for unlawful property demands.",
+    "term_hi": "पति या नातेदार द्वारा क्रूरता",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "স্বামী বা আত্মীয়ের নিষ্ঠুরতা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "krurta",
+    "related_sections": [
+      "bns-85",
+      "bns-86"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-stalking",
+    "term_en": "Stalking",
+    "def_en": "Following, contacting, or monitoring a woman’s electronic communication repeatedly despite clear disinterest.",
+    "term_hi": "पीछा करना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "পিছু নেওয়া / স্টকিং",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "pichha karna",
+    "related_sections": [
+      "bns-78"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-voyeurism",
+    "term_en": "Voyeurism",
+    "def_en": "Watching or capturing the image of a woman engaging in a private act without her consent.",
+    "term_hi": "दृश्यरतिकता",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "গোপনে দৃশ্য ধারণ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "drishyaratikta",
+    "related_sections": [
+      "bns-77"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-rape",
+    "term_en": "Rape",
+    "def_en": "Non-consensual sexual penetration or specified acts by a man under the seven statutory circumstances of BNS Section 63.",
+    "term_hi": "बलात्संग",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "ধর্ষণ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "balatsang dharshan",
+    "related_sections": [
+      "bns-63",
+      "bns-64"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-consent",
+    "term_en": "Consent (under fear or misconception)",
+    "def_en": "Consent is invalid under BNS if given under fear of injury or misconception of fact, or by reason of unsoundness/intoxication.",
+    "term_hi": "सहमति",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "সম্মতি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "sahmati sammati",
+    "related_sections": [
+      "bns-28",
+      "bns-63"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-deceitful-marriage-promise",
+    "term_en": "Deceitful promise to marry",
+    "def_en": "Sexual intercourse by deceitful means or making a promise to marry without any intention of fulfilling the same.",
+    "term_hi": "विवाह का कपटपूर्ण वचन",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বিবাহের প্রতারণামূলক প্রতিশ্রুতি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "vivah vachan",
+    "related_sections": [
+      "bns-69"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-negligence",
+    "term_en": "Criminal negligence",
+    "def_en": "Gross failure to exercise reasonable care and precaution expected of a prudent person, causing death or hurt.",
+    "term_hi": "उपेक्षा",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অবহেলা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "upeksha",
+    "related_sections": [
+      "bns-106",
+      "bns-125"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-rash-act",
+    "term_en": "Rash act",
+    "def_en": "Acting hastily with indifference to obvious consequences and risks to human life or safety.",
+    "term_hi": "उतावलापन का कार्य",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "বেপরোয়া কাজ",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "utavalapan beporoa",
+    "related_sections": [
+      "bns-106",
+      "bns-281"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-mistake-of-fact",
+    "term_en": "Mistake of fact",
+    "def_en": "General exception excusing an act done by reason of a good-faith mistake of fact (not mistake of law).",
+    "term_hi": "तथ्य की भूल",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "তথ্যগত ভুল",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "tathya ki bhul",
+    "related_sections": [
+      "bns-14",
+      "bns-17"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-accident",
+    "term_en": "Accident in lawful act",
+    "def_en": "General exception excusing misfortune occurring while doing a lawful act in a lawful manner with proper care.",
+    "term_hi": "दुर्घटना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "দুর্ঘটনা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "durghatna",
+    "related_sections": [
+      "bns-18"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-necessity",
+    "term_en": "Necessity (preventing greater harm)",
+    "def_en": "General exception excusing an act done without criminal intent in good faith to prevent other harm to person or property.",
+    "term_hi": "आवश्यकता",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "প্রয়োজনীয়তা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "avashyakta",
+    "related_sections": [
+      "bns-19"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-intoxication",
+    "term_en": "Involuntary intoxication",
+    "def_en": "General exception where a person is incapable of knowing the nature of the act due to intoxication administered without knowledge/will.",
+    "term_hi": "मत्तता",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "মত্ততা",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "mattata",
+    "related_sections": [
+      "bns-23",
+      "bns-24"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-forgery",
+    "term_en": "Forgery",
+    "def_en": "Making a false document or false electronic record with intent to cause damage, support a claim, or commit fraud.",
+    "term_hi": "कूटकरण / कूटरचना",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "জালিয়াতি",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "kutrachana jaliyati",
+    "related_sections": [
+      "bns-336"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  },
+  {
+    "id": "term-criminal-intimidation",
+    "term_en": "Criminal intimidation",
+    "def_en": "Threatening another with injury to person, reputation, or property with intent to cause alarm or compel an act.",
+    "term_hi": "आपराधिक अभित्रास",
+    "def_hi": "TODO: Verify official Hindi Gazette definition",
+    "term_bn": "অপরাধমূলক ভীতিপ্রদর্শন",
+    "def_bn": "TODO: Verify official Bengali translation definition",
+    "translit": "abhitras",
+    "related_sections": [
+      "bns-351"
+    ],
+    "reviewed": {
+      "hi": false,
+      "bn": false
+    }
+  }
+]

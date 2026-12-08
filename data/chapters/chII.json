@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-4",
-    "bns": ["4"],
-    "ipc": ["53"],
+    "bns": [
+      "4"
+    ],
+    "ipc": [
+      "53"
+    ],
     "title": "Punishments",
     "chapter": "II",
     "change": "modified",
@@ -11,14 +15,28 @@
     "punishment_old": "Five traditional penal sanctions.",
     "punishment_new": "Introduces 'Community service' as an express sixth category of punishment in Indian criminal jurisprudence.",
     "explanation": "BNS Section 4 replaces IPC 53 and adds 'Community service' as a statutory punishment. This provides reformative alternatives for petty offences like defamation and first-time theft under ₹5,000.",
-    "tags": ["punishments", "community service", "sentencing", "reformative justice", "penal sanctions"],
+    "tags": [
+      "punishments",
+      "community service",
+      "sentencing",
+      "reformative justice",
+      "penal sanctions"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 4"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 4",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-5",
-    "bns": ["5"],
-    "ipc": ["54", "55"],
+    "bns": [
+      "5"
+    ],
+    "ipc": [
+      "54",
+      "55"
+    ],
     "title": "Commutation of Sentence",
     "chapter": "II",
     "change": "merged",
@@ -27,14 +45,27 @@
     "punishment_old": "Government commutation powers under IPC 54 and 55.",
     "punishment_new": "Consolidated commutation powers with statutory minimum floors.",
     "explanation": "Section 5 merges IPC Sections 54 and 55 into a unified commutation provision. It allows the appropriate Government to commute capital or life sentences without the offender's consent.",
-    "tags": ["commutation", "executive clemency", "life imprisonment", "death sentence", "government power"],
+    "tags": [
+      "commutation",
+      "executive clemency",
+      "life imprisonment",
+      "death sentence",
+      "government power"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 5"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 5",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-6",
-    "bns": ["6"],
-    "ipc": ["57"],
+    "bns": [
+      "6"
+    ],
+    "ipc": [
+      "57"
+    ],
     "title": "Fractions of Terms of Punishment",
     "chapter": "II",
     "change": "renumbered",
@@ -43,14 +74,27 @@
     "punishment_old": "Calculation standard: Life imprisonment reckoned as 20 years for fractions.",
     "punishment_new": "Calculation standard: Life imprisonment reckoned as 20 years for fractions.",
     "explanation": "This provision is verbatim renumbered from IPC Section 57 to BNS Section 6. It establishes the legal fiction that life imprisonment equals 20 years solely for mathematical fraction calculations (e.g., attempt).",
-    "tags": ["fractions", "twenty years", "life imprisonment", "calculation", "attempt"],
+    "tags": [
+      "fractions",
+      "twenty years",
+      "life imprisonment",
+      "calculation",
+      "attempt"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 6"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 6",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-7",
-    "bns": ["7"],
-    "ipc": ["60"],
+    "bns": [
+      "7"
+    ],
+    "ipc": [
+      "60"
+    ],
     "title": "Sentence May be Wholly or Partly Rigorous or Simple",
     "chapter": "II",
     "change": "renumbered",
@@ -59,14 +103,33 @@
     "punishment_old": "Discretion of court to award rigorous or simple imprisonment.",
     "punishment_new": "Discretion of court to award rigorous or simple imprisonment.",
     "explanation": "IPC Section 60 is renumbered as Section 7 of BNS without change. It gives sentencing courts discretion to divide prison terms into rigorous or simple labor segments.",
-    "tags": ["rigorous imprisonment", "simple imprisonment", "judicial discretion", "sentencing"],
+    "tags": [
+      "rigorous imprisonment",
+      "simple imprisonment",
+      "judicial discretion",
+      "sentencing"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 7"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 7",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-8",
-    "bns": ["8"],
-    "ipc": ["63", "64", "65", "66", "67", "68", "69", "70"],
+    "bns": [
+      "8"
+    ],
+    "ipc": [
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68",
+      "69",
+      "70"
+    ],
     "title": "Amount of Fine, Default Imprisonment and Recovery",
     "chapter": "II",
     "change": "merged",
@@ -75,14 +138,27 @@
     "punishment_old": "Scattered across IPC Sections 63 to 70.",
     "punishment_new": "Unified fine framework under BNS Section 8.",
     "explanation": "BNS Section 8 consolidates eight distinct IPC sections (63 to 70) regarding fines, default imprisonment, and recovery into a unified section. Key safeguards like the one-fourth default imprisonment cap and termination upon payment are preserved.",
-    "tags": ["fine", "default imprisonment", "fine recovery", "one-fourth rule", "payment"],
+    "tags": [
+      "fine",
+      "default imprisonment",
+      "fine recovery",
+      "one-fourth rule",
+      "payment"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 8"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 8",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-9",
-    "bns": ["9"],
-    "ipc": ["71"],
+    "bns": [
+      "9"
+    ],
+    "ipc": [
+      "71"
+    ],
     "title": "Limit of Punishment of Offence Made Up of Several Offences",
     "chapter": "II",
     "change": "renumbered",
@@ -91,14 +167,26 @@
     "punishment_old": "Prohibition of cumulative punishments for composite acts.",
     "punishment_new": "Prohibition of cumulative punishments for composite acts.",
     "explanation": "IPC Section 71 is renumbered as Section 9 of BNS. It prevents multiple punishments for composite criminal transactions, such as striking a victim 50 times with a stick.",
-    "tags": ["composite offences", "cumulative punishment", "multiple strokes", "double jeopardy"],
+    "tags": [
+      "composite offences",
+      "cumulative punishment",
+      "multiple strokes",
+      "double jeopardy"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 9"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 9",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-10",
-    "bns": ["10"],
-    "ipc": ["72"],
+    "bns": [
+      "10"
+    ],
+    "ipc": [
+      "72"
+    ],
     "title": "Punishment Where Judgment Doubtful of Which Offence Guilty",
     "chapter": "II",
     "change": "renumbered",
@@ -107,14 +195,26 @@
     "punishment_old": "Offender receives the lowest punishment among the alternative offences.",
     "punishment_new": "Offender receives the lowest punishment among the alternative offences.",
     "explanation": "IPC Section 72 is renumbered as BNS Section 10. When the court is certain an accused committed one of several offences but is doubtful as to which one, sentencing defaults to the lowest punishment.",
-    "tags": ["doubtful offences", "alternative verdict", "lowest punishment", "sentencing"],
+    "tags": [
+      "doubtful offences",
+      "alternative verdict",
+      "lowest punishment",
+      "sentencing"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 10"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 10",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-11",
-    "bns": ["11"],
-    "ipc": ["73"],
+    "bns": [
+      "11"
+    ],
+    "ipc": [
+      "73"
+    ],
     "title": "Solitary Confinement",
     "chapter": "II",
     "change": "renumbered",
@@ -123,14 +223,26 @@
     "punishment_old": "Solitary confinement capped at 3 months maximum.",
     "punishment_new": "Solitary confinement capped at 3 months maximum.",
     "explanation": "IPC Section 73 is renumbered as Section 11 of BNS. It limits solitary confinement to cases of rigorous imprisonment with a maximum ceiling of 3 months.",
-    "tags": ["solitary confinement", "rigorous imprisonment", "scale of confinement", "prison rules"],
+    "tags": [
+      "solitary confinement",
+      "rigorous imprisonment",
+      "scale of confinement",
+      "prison rules"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 11"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 11",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-12",
-    "bns": ["12"],
-    "ipc": ["74"],
+    "bns": [
+      "12"
+    ],
+    "ipc": [
+      "74"
+    ],
     "title": "Limit of Solitary Confinement",
     "chapter": "II",
     "change": "renumbered",
@@ -139,14 +251,26 @@
     "punishment_old": "Periodic interval limits to protect physical and mental health.",
     "punishment_new": "Periodic interval limits to protect physical and mental health.",
     "explanation": "IPC Section 74 is renumbered as Section 12 of BNS. It enforces strict breaks and limits solitary confinement to no more than 14 days at a stretch to safeguard prisoner health.",
-    "tags": ["solitary confinement", "fourteen days", "seven days limit", "intervals"],
+    "tags": [
+      "solitary confinement",
+      "fourteen days",
+      "seven days limit",
+      "intervals"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 12"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 12",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-13",
-    "bns": ["13"],
-    "ipc": ["75"],
+    "bns": [
+      "13"
+    ],
+    "ipc": [
+      "75"
+    ],
     "title": "Enhanced Punishment for Certain Offences After Previous Conviction",
     "chapter": "II",
     "change": "modified",
@@ -155,8 +279,16 @@
     "punishment_old": "Imprisonment for life or imprisonment up to 10 years.",
     "punishment_new": "Imprisonment for life or imprisonment up to 10 years.",
     "explanation": "BNS Section 13 replaces IPC 75, updating chapter cross-references for repeat offenders in property, counterfeiting, and currency crimes. Repeat convictions can elevate sentences to life imprisonment.",
-    "tags": ["enhanced punishment", "habitual offender", "recidivism", "previous conviction"],
+    "tags": [
+      "enhanced punishment",
+      "habitual offender",
+      "recidivism",
+      "previous conviction"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 13"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 13",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

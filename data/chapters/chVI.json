@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-100",
-    "bns": ["100"],
-    "ipc": ["299"],
+    "bns": [
+      "100"
+    ],
+    "ipc": [
+      "299"
+    ],
     "title": "Culpable homicide",
     "chapter": "VI",
     "change": "renumbered",
@@ -11,14 +15,37 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 304.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 105.",
     "explanation": "Defines the genus offence of culpable homicide across its three classic mental states: intention to cause death, intention to inflict fatal bodily injury, or knowledge of probable death. The definitions, explanations, and illustrations remain identical to IPC Section 299.",
-    "tags": ["culpable homicide", "mens rea", "bodily injury", "knowledge", "genus offence"],
+    "tags": [
+      "culpable homicide",
+      "mens rea",
+      "bodily injury",
+      "knowledge",
+      "genus offence"
+    ],
     "verified": false,
-    "source": "BNS Section 100; IPC Section 299"
+    "source": "BNS Section 100; IPC Section 299",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.105",
+      "text": "Substantive definition; punishment prescribed under BNS Section 105."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-101",
-    "bns": ["101"],
-    "ipc": ["300"],
+    "bns": [
+      "101"
+    ],
+    "ipc": [
+      "300"
+    ],
     "title": "Murder",
     "chapter": "VI",
     "change": "modified",
@@ -27,14 +54,37 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 302.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 103.",
     "explanation": "Defines the species offence of murder and preserves the five statutory exceptions where homicide does not amount to murder. Renumbered from IPC Section 300 with simplified structural phrasing.",
-    "tags": ["murder", "culpable homicide", "exceptions", "ordinary course of nature", "species offence"],
+    "tags": [
+      "murder",
+      "culpable homicide",
+      "exceptions",
+      "ordinary course of nature",
+      "species offence"
+    ],
     "verified": false,
-    "source": "BNS Section 101; IPC Section 300"
+    "source": "BNS Section 101; IPC Section 300",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.103",
+      "text": "Substantive definition; punishment prescribed under BNS Section 103."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-102",
-    "bns": ["102"],
-    "ipc": ["301"],
+    "bns": [
+      "102"
+    ],
+    "ipc": [
+      "301"
+    ],
     "title": "Culpable homicide by causing death of person other than person whose death was intended",
     "chapter": "VI",
     "change": "renumbered",
@@ -43,14 +93,42 @@
     "punishment_old": "Punished as murder or culpable homicide as if the intended target had died.",
     "punishment_new": "Punished as murder or culpable homicide as if the intended target had died.",
     "explanation": "Codifies the doctrine of transferred malice (aberratio ictus), ensuring an offender cannot escape murder charges because their bullet or weapon struck an unintended bystander. Renumbered from IPC Section 301.",
-    "tags": ["transferred malice", "aberratio ictus", "bystander death", "intent transfer"],
+    "tags": [
+      "transferred malice",
+      "aberratio ictus",
+      "bystander death",
+      "intent transfer"
+    ],
     "verified": false,
-    "source": "BNS Section 102; IPC Section 301"
+    "source": "BNS Section 102; IPC Section 301",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Punished as murder or culpable homicide of intended target",
+      "text": "Punished as murder or culpable homicide as if the intended target had died."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-103",
-    "bns": ["103"],
-    "ipc": ["302"],
+    "bns": [
+      "103"
+    ],
+    "ipc": [
+      "302"
+    ],
     "title": "Punishment for murder",
     "chapter": "VI",
     "change": "modified",
@@ -59,14 +137,65 @@
     "punishment_old": "Death or imprisonment for life, and fine (IPC Section 302).",
     "punishment_new": "Death or imprisonment for life, and fine (BNS Section 103(1)); Mob Lynching by group of 5+ on discriminatory grounds punishable with death or life imprisonment, and fine (BNS Section 103(2)).",
     "explanation": "A historic development: while sub-section (1) preserves the general sentencing for murder, sub-section (2) introduces a landmark statutory provision specifically penalizing mob lynching and group murders committed on grounds of caste, community, race, sex, or belief with mandatory capital punishment or life imprisonment for every participating member.",
-    "tags": ["murder punishment", "mob lynching", "hate crime", "group murder", "landmark reform"],
+    "tags": [
+      "murder punishment",
+      "mob lynching",
+      "hate crime",
+      "group murder",
+      "landmark reform"
+    ],
     "verified": false,
-    "source": "BNS Section 103; IPC Section 302"
+    "source": "BNS Section 103; IPC Section 302",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "103(1) Murder",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "unspecified",
+          "text": "Death or imprisonment for life, and fine"
+        },
+        {
+          "label": "103(2) Mob Lynching (5+ persons)",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "unspecified",
+          "text": "Death or imprisonment for life, and fine",
+          "ipc_comparison": "new"
+        }
+      ],
+      "text": "Death or imprisonment for life, and fine (BNS Section 103(1)); Mob Lynching by group of 5+ on discriminatory grounds punishable with death or life imprisonment, and fine (BNS Section 103(2))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-104",
-    "bns": ["104"],
-    "ipc": ["303"],
+    "bns": [
+      "104"
+    ],
+    "ipc": [
+      "303"
+    ],
     "title": "Punishment for murder by life-convict",
     "chapter": "VI",
     "change": "modified",
@@ -75,14 +204,42 @@
     "punishment_old": "Mandatory death sentence (void and unenforceable under Mithu v. State of Punjab).",
     "punishment_new": "Death or imprisonment for the remainder of natural life, and fine.",
     "explanation": "Cures the constitutional invalidity of former IPC Section 303 by removing the mandatory death penalty struck down in Mithu v. State of Punjab, providing judicial discretion between capital punishment and imprisonment for the remainder of natural life.",
-    "tags": ["life convict", "murder by prisoner", "constitutional cure", "mithu case", "natural life"],
+    "tags": [
+      "life convict",
+      "murder by prisoner",
+      "constitutional cure",
+      "mithu case",
+      "natural life"
+    ],
     "verified": false,
-    "source": "BNS Section 104; IPC Section 303"
+    "source": "BNS Section 104; IPC Section 303",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "text": "Death or imprisonment for the remainder of natural life, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-105",
-    "bns": ["105"],
-    "ipc": ["304"],
+    "bns": [
+      "105"
+    ],
+    "ipc": [
+      "304"
+    ],
     "title": "Punishment for culpable homicide not amounting to murder",
     "chapter": "VI",
     "change": "renumbered",
@@ -91,14 +248,63 @@
     "punishment_old": "Part I (intent): Life imprisonment or up to 10 years, and fine; Part II (knowledge): Imprisonment up to 10 years, or fine, or both.",
     "punishment_new": "Part I (intent): Life imprisonment or imprisonment 5 to 10 years, and fine; Part II (knowledge): Imprisonment up to 10 years, or fine, or both.",
     "explanation": "Preserves the two-part sentencing bifurcation between intentional culpable homicide and knowledge-based homicide, while introducing a minimum floor of 5 years imprisonment for intentional culpable homicide not amounting to murder. Renumbered from IPC Section 304.",
-    "tags": ["culpable homicide", "sentencing tiers", "intention vs knowledge", "minimum floor"],
+    "tags": [
+      "culpable homicide",
+      "sentencing tiers",
+      "intention vs knowledge",
+      "minimum floor"
+    ],
     "verified": false,
-    "source": "BNS Section 105; IPC Section 304"
+    "source": "BNS Section 105; IPC Section 304",
+    "punishment": {
+      "imprisonment_min_months": 60,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "Part I (With intention)",
+          "imprisonment_min_months": 60,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment for life, or imprisonment 5 to 10 years, and fine"
+        },
+        {
+          "label": "Part II (With knowledge)",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 10 years, or fine, or both"
+        }
+      ],
+      "text": "Part I (intent): Life imprisonment or imprisonment 5 to 10 years, and fine; Part II (knowledge): Imprisonment up to 10 years, or fine, or both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-106",
-    "bns": ["106"],
-    "ipc": ["304A"],
+    "bns": [
+      "106"
+    ],
+    "ipc": [
+      "304A"
+    ],
     "title": "Causing death by negligence",
     "chapter": "VI",
     "change": "modified",
@@ -107,14 +313,76 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or fine, or both (IPC 304A).",
     "punishment_new": "General negligence: up to 5 years and fine; Medical practitioner: up to 2 years and fine (106(1)); Hit-and-run driving: up to 10 years and fine (106(2)).",
     "explanation": "Significantly enhances penalties for criminal negligence from 2 years to 5 years, creates an explicit statutory carve-out for registered medical practitioners performing procedures (capped at 2 years), and introduces a stringent 10-year penalty for hit-and-run drivers who flee without reporting.",
-    "tags": ["rash and negligent", "hit and run", "medical negligence", "road accidents", "major enhancement"],
+    "tags": [
+      "rash and negligent",
+      "hit and run",
+      "medical negligence",
+      "road accidents",
+      "major enhancement"
+    ],
     "verified": false,
-    "source": "BNS Section 106; IPC Section 304A"
+    "source": "BNS Section 106; IPC Section 304A",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "106(1) General rash/negligent act",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 60,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 5 years, and fine"
+        },
+        {
+          "label": "106(1) Registered medical practitioner",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 24,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 2 years, and fine"
+        },
+        {
+          "label": "106(2) Hit-and-run without reporting",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 10 years, and fine",
+          "ipc_comparison": "new"
+        }
+      ],
+      "text": "General negligence: up to 5 years and fine; Medical practitioner: up to 2 years and fine (106(1)); Hit-and-run driving: up to 10 years and fine (106(2))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": null,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable status for 106(1) vs 106(2) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-107",
-    "bns": ["107"],
-    "ipc": ["305"],
+    "bns": [
+      "107"
+    ],
+    "ipc": [
+      "305"
+    ],
     "title": "Abetment of suicide of child or person of unsound mind",
     "chapter": "VI",
     "change": "renumbered",
@@ -123,14 +391,41 @@
     "punishment_old": "Death, or imprisonment for life, or imprisonment up to 10 years, and fine.",
     "punishment_new": "Death, or imprisonment for life, or imprisonment up to 14 years, and fine.",
     "explanation": "Penalizes abetment of suicide of vulnerable individuals (children, mentally unsound or intoxicated persons), raising the maximum term of determinate imprisonment from 10 to 14 years. Renumbered from IPC Section 305.",
-    "tags": ["abetment of suicide", "vulnerable victims", "child protection", "increased sentence"],
+    "tags": [
+      "abetment of suicide",
+      "vulnerable victims",
+      "child protection",
+      "increased sentence"
+    ],
     "verified": false,
-    "source": "BNS Section 107; IPC Section 305"
+    "source": "BNS Section 107; IPC Section 305",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 168,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Death, or imprisonment for life, or imprisonment up to 14 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-108",
-    "bns": ["108"],
-    "ipc": ["306"],
+    "bns": [
+      "108"
+    ],
+    "ipc": [
+      "306"
+    ],
     "title": "Abetment of suicide",
     "chapter": "VI",
     "change": "renumbered",
@@ -139,14 +434,40 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Governs the general offence of abetment of suicide, requiring clear active instigation or intentional facilitation. Renumbered from IPC Section 306.",
-    "tags": ["abetment of suicide", "instigation", "suicide penalty"],
+    "tags": [
+      "abetment of suicide",
+      "instigation",
+      "suicide penalty"
+    ],
     "verified": false,
-    "source": "BNS Section 108; IPC Section 306"
+    "source": "BNS Section 108; IPC Section 306",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 10 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-109",
-    "bns": ["109"],
-    "ipc": ["307"],
+    "bns": [
+      "109"
+    ],
+    "ipc": [
+      "307"
+    ],
     "title": "Attempt to murder",
     "chapter": "VI",
     "change": "modified",
@@ -155,14 +476,73 @@
     "punishment_old": "Up to 10 years and fine; if hurt caused, life or up to 10 years; life-convict causing hurt: death.",
     "punishment_new": "Up to 10 years and fine; if hurt caused, life or up to 10 years and fine; life-convict causing hurt: death or imprisonment for remainder of natural life.",
     "explanation": "Penalizes attempts to commit murder with graduated penalties depending on whether physical hurt resulted. Sub-section (2) removes the mandatory capital sentence for life-convicts, adding natural life imprisonment as a constitutional alternative. Renumbered from IPC Section 307.",
-    "tags": ["attempt to murder", "hurt caused", "life convict", "constitutional alignment"],
+    "tags": [
+      "attempt to murder",
+      "hurt caused",
+      "life convict",
+      "constitutional alignment"
+    ],
     "verified": false,
-    "source": "BNS Section 109; IPC Section 307"
+    "source": "BNS Section 109; IPC Section 307",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "109(1) Attempt without hurt",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 10 years, and fine"
+        },
+        {
+          "label": "109(1) Attempt causing hurt",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment for life, or up to 10 years and fine"
+        },
+        {
+          "label": "109(2) By life-convict causing hurt",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Death or imprisonment for remainder of natural life"
+        }
+      ],
+      "text": "Up to 10 years and fine; if hurt caused, life or up to 10 years and fine; life-convict causing hurt: death or imprisonment for remainder of natural life."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-110",
-    "bns": ["110"],
-    "ipc": ["308"],
+    "bns": [
+      "110"
+    ],
+    "ipc": [
+      "308"
+    ],
     "title": "Attempt to commit culpable homicide",
     "chapter": "VI",
     "change": "renumbered",
@@ -171,14 +551,63 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both; if hurt is caused, imprisonment up to 7 years, or fine, or both.",
     "punishment_new": "Imprisonment up to 3 years, or fine, or both; if hurt is caused, imprisonment up to 7 years, or fine, or both.",
     "explanation": "Penalizes failed or intercepted acts which, had death occurred, would have constituted culpable homicide not amounting to murder. Renumbered from IPC Section 308.",
-    "tags": ["attempt", "culpable homicide", "interrupted crime", "hurt caused"],
+    "tags": [
+      "attempt",
+      "culpable homicide",
+      "interrupted crime",
+      "hurt caused"
+    ],
     "verified": false,
-    "source": "BNS Section 110; IPC Section 308"
+    "source": "BNS Section 110; IPC Section 308",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "Without hurt",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 36,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 3 years, or fine, or both"
+        },
+        {
+          "label": "If hurt is caused",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, or fine, or both"
+        }
+      ],
+      "text": "Imprisonment up to 3 years, or fine, or both; if hurt is caused, imprisonment up to 7 years, or fine, or both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-111",
-    "bns": ["111"],
-    "ipc": ["None"],
+    "bns": [
+      "111"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Organised crime",
     "chapter": "VI",
     "change": "new",
@@ -187,14 +616,65 @@
     "punishment_old": "Not codified in the general Indian Penal Code.",
     "punishment_new": "If death results: death or imprisonment for life and fine not less than ₹10,00,000; in other cases: rigorous imprisonment 5 years to life and fine not less than ₹5,00,000.",
     "explanation": "A major statutory addition codifying organized crime syndicates, mafia networks, contract killing, and illicit extortion rings directly into India's substantive general criminal code. Prescribes mandatory heavy fines and capital punishment / life imprisonment where death ensues.",
-    "tags": ["new offence", "organised crime", "syndicate", "extortion", "contract killing", "landmark reform"],
+    "tags": [
+      "new offence",
+      "organised crime",
+      "syndicate",
+      "extortion",
+      "contract killing",
+      "landmark reform"
+    ],
     "verified": false,
-    "source": "BNS Section 111 (New Provision)"
+    "source": "BNS Section 111 (New Provision)",
+    "punishment": {
+      "imprisonment_min_months": 60,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "new",
+      "variants": [
+        {
+          "label": "111(2)(a) Resulting in death",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Death or imprisonment for life, and fine >= Rs. 10 lakh"
+        },
+        {
+          "label": "111(2)(b) Other cases",
+          "imprisonment_min_months": 60,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment 5 years to life, and fine >= Rs. 5 lakh"
+        }
+      ],
+      "text": "If death results: death or imprisonment for life and fine not less than ₹10,00,000; in other cases: rigorous imprisonment 5 years to life and fine not less than ₹5,00,000."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-112",
-    "bns": ["112"],
-    "ipc": ["None"],
+    "bns": [
+      "112"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Petty organised crime",
     "chapter": "VI",
     "change": "new",
@@ -203,14 +683,43 @@
     "punishment_old": "Charged as simple theft, cheating, or gambling under dispersed IPC sections.",
     "punishment_new": "Imprisonment of either description not less than 1 year but which may extend to 7 years, and fine.",
     "explanation": "Introduces a new specialized penal offence targeting recurring gang-operated street crime, pickpocketing, snatching, illegal ticketing networks, and examination paper leaks. Imposes a mandatory minimum sentence of one year.",
-    "tags": ["new offence", "petty organised crime", "snatching", "gang theft", "paper leak"],
+    "tags": [
+      "new offence",
+      "petty organised crime",
+      "snatching",
+      "gang theft",
+      "paper leak"
+    ],
     "verified": false,
-    "source": "BNS Section 112 (New Provision)"
+    "source": "BNS Section 112 (New Provision)",
+    "punishment": {
+      "imprisonment_min_months": 12,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "new",
+      "text": "Imprisonment of either description not less than 1 year but which may extend to 7 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by / bailable in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-113",
-    "bns": ["113"],
-    "ipc": ["None"],
+    "bns": [
+      "113"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Terrorist act",
     "chapter": "VI",
     "change": "new",
@@ -219,14 +728,64 @@
     "punishment_old": "Not codified in IPC (prosecuted under UAPA, 1967).",
     "punishment_new": "If death results: death or imprisonment for life, and fine; other cases: imprisonment not less than 5 years up to life, and fine.",
     "explanation": "Codifies terrorism directly into the general penal code for the first time in Indian legal history, defining acts that threaten India's unity, sovereignty, or public terror. Operates concurrently with special anti-terror enactments like UAPA.",
-    "tags": ["new offence", "terrorist act", "national security", "sovereignty", "landmark reform"],
+    "tags": [
+      "new offence",
+      "terrorist act",
+      "national security",
+      "sovereignty",
+      "landmark reform"
+    ],
     "verified": false,
-    "source": "BNS Section 113 (New Provision)"
+    "source": "BNS Section 113 (New Provision)",
+    "punishment": {
+      "imprisonment_min_months": 60,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "unspecified",
+      "ipc_comparison": "new",
+      "variants": [
+        {
+          "label": "113(2)(a) Resulting in death",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "unspecified",
+          "text": "Death or imprisonment for life, and fine"
+        },
+        {
+          "label": "113(2)(b) Other cases",
+          "imprisonment_min_months": 60,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "unspecified",
+          "text": "Imprisonment 5 years to life, and fine"
+        }
+      ],
+      "text": "If death results: death or imprisonment for life, and fine; other cases: imprisonment not less than 5 years up to life, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-114",
-    "bns": ["114"],
-    "ipc": ["319"],
+    "bns": [
+      "114"
+    ],
+    "ipc": [
+      "319"
+    ],
     "title": "Hurt",
     "chapter": "VI",
     "change": "renumbered",
@@ -235,14 +794,37 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 323.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 115.",
     "explanation": "Defines basic hurt through the three statutory components: bodily pain, disease, or infirmity. Identical in wording to IPC Section 319.",
-    "tags": ["hurt", "bodily pain", "infirmity", "definition"],
+    "tags": [
+      "hurt",
+      "bodily pain",
+      "infirmity",
+      "definition"
+    ],
     "verified": false,
-    "source": "BNS Section 114; IPC Section 319"
+    "source": "BNS Section 114; IPC Section 319",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.115",
+      "text": "Substantive definition; punishment prescribed under BNS Section 115."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-115",
-    "bns": ["115"],
-    "ipc": ["321", "323"],
+    "bns": [
+      "115"
+    ],
+    "ipc": [
+      "321",
+      "323"
+    ],
     "title": "Voluntarily causing hurt",
     "chapter": "VI",
     "change": "merged",
@@ -251,14 +833,40 @@
     "punishment_old": "Imprisonment up to 1 year, or fine up to ₹1,000, or both (IPC 323).",
     "punishment_new": "Imprisonment up to 1 year, or fine up to ₹10,000, or both (BNS 115(2)).",
     "explanation": "Merges the definition (IPC 321) and penal clause (IPC 323) into one section while increasing the maximum fine tenfold from ₹1,000 to ₹10,000.",
-    "tags": ["voluntarily causing hurt", "fine increase", "consolidation"],
+    "tags": [
+      "voluntarily causing hurt",
+      "fine increase",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 115; IPC Sections 321, 323"
+    "source": "BNS Section 115; IPC Sections 321, 323",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 12,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Imprisonment up to 1 year, or fine up to ₹10,000, or both (BNS 115(2))."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-116",
-    "bns": ["116"],
-    "ipc": ["320"],
+    "bns": [
+      "116"
+    ],
+    "ipc": [
+      "320"
+    ],
     "title": "Grievous hurt",
     "chapter": "VI",
     "change": "modified",
@@ -267,14 +875,38 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 325.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 117.",
     "explanation": "Retains the eight categories of grievous hurt with one vital modification: in the eighth clause, the duration of severe pain or inability to follow ordinary pursuits is reduced from 20 days to 15 days, broadening victim protection.",
-    "tags": ["grievous hurt", "fifteen days", "fracture", "disfiguration", "reduced threshold"],
+    "tags": [
+      "grievous hurt",
+      "fifteen days",
+      "fracture",
+      "disfiguration",
+      "reduced threshold"
+    ],
     "verified": false,
-    "source": "BNS Section 116; IPC Section 320"
+    "source": "BNS Section 116; IPC Section 320",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.117",
+      "text": "Substantive definition; punishment prescribed under BNS Section 117."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-117",
-    "bns": ["117"],
-    "ipc": ["322", "325"],
+    "bns": [
+      "117"
+    ],
+    "ipc": [
+      "322",
+      "325"
+    ],
     "title": "Voluntarily causing grievous hurt",
     "chapter": "VI",
     "change": "merged",
@@ -283,14 +915,78 @@
     "punishment_old": "Imprisonment up to 7 years and fine (IPC Section 325).",
     "punishment_new": "General: up to 7 years and fine (117(2)); Permanent disability / vegetative state: rigorous imprisonment 10 years to life, and fine (117(3)); Group of 5+ on grounds of race/caste: imprisonment up to 7 years and fine (117(4)).",
     "explanation": "Merges definition and general sentencing while creating two brand-new aggravated sub-clauses: Section 117(3) introduces 10-year to life sentences for causing permanent disability or vegetative state, and Section 117(4) penalizes mob attacks causing grievous hurt on discriminatory grounds.",
-    "tags": ["grievous hurt", "vegetative state", "permanent disability", "mob attack", "major enhancement"],
+    "tags": [
+      "grievous hurt",
+      "vegetative state",
+      "permanent disability",
+      "mob attack",
+      "major enhancement"
+    ],
     "verified": false,
-    "source": "BNS Section 117; IPC Sections 322, 325"
+    "source": "BNS Section 117; IPC Sections 322, 325",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "117(2) General grievous hurt",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, and fine"
+        },
+        {
+          "label": "117(3) Permanent disability / vegetative state",
+          "imprisonment_min_months": 120,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment 10 years to life, and fine",
+          "ipc_comparison": "new"
+        },
+        {
+          "label": "117(4) Group of 5+ on discriminatory grounds",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, and fine",
+          "ipc_comparison": "new"
+        }
+      ],
+      "text": "General: up to 7 years and fine (117(2)); Permanent disability / vegetative state: rigorous imprisonment 10 years to life, and fine (117(3)); Group of 5+ on grounds of race/caste: imprisonment up to 7 years and fine (117(4))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": null,
+      "compoundable": null,
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable/compoundable/triable_by for 117(2)-(4) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-118",
-    "bns": ["118"],
-    "ipc": ["324", "326"],
+    "bns": [
+      "118"
+    ],
+    "ipc": [
+      "324",
+      "326"
+    ],
     "title": "Voluntarily causing hurt or grievous hurt by dangerous weapons or means",
     "chapter": "VI",
     "change": "merged",
@@ -299,14 +995,66 @@
     "punishment_old": "Hurt with weapon (IPC 324): up to 3 years or fine or both; Grievous hurt with weapon (IPC 326): life or up to 10 years and fine.",
     "punishment_new": "Hurt with weapon (118(1)): imprisonment up to 3 years, or fine, or both; Grievous hurt with weapon (118(2)): imprisonment for life, or up to 10 years and fine.",
     "explanation": "Consolidates causing simple hurt (IPC 324) and grievous hurt (IPC 326) with dangerous weapons into a unified two-subsection section, preserving the statutory weapons categories.",
-    "tags": ["dangerous weapons", "stabbing", "shooting", "weapon assault", "consolidation"],
+    "tags": [
+      "dangerous weapons",
+      "stabbing",
+      "shooting",
+      "weapon assault",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 118; IPC Sections 324, 326"
+    "source": "BNS Section 118; IPC Sections 324, 326",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "118(1) Hurt by dangerous weapon",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 36,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 3 years, or fine, or both"
+        },
+        {
+          "label": "118(2) Grievous hurt by dangerous weapon",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment for life, or up to 10 years and fine"
+        }
+      ],
+      "text": "Hurt with weapon (118(1)): imprisonment up to 3 years, or fine, or both; Grievous hurt with weapon (118(2)): imprisonment for life, or up to 10 years and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable status of 118(1) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-119",
-    "bns": ["119"],
-    "ipc": ["327", "329"],
+    "bns": [
+      "119"
+    ],
+    "ipc": [
+      "327",
+      "329"
+    ],
     "title": "Voluntarily causing hurt or grievous hurt to extort property, or to constrain to an illegal act",
     "chapter": "VI",
     "change": "merged",
@@ -315,14 +1063,43 @@
     "punishment_old": "Hurt for extortion (IPC 327): up to 10 years and fine; Grievous hurt for extortion (IPC 329): life or up to 10 years and fine.",
     "punishment_new": "Hurt for extortion (119(1)): imprisonment up to 10 years, and fine; Grievous hurt for extortion (119(2)): imprisonment for life, or up to 10 years and fine.",
     "explanation": "Merges IPC Sections 327 and 329 into a single section with subsections differentiating simple hurt from grievous hurt inflicted during extortion.",
-    "tags": ["extortion", "coercion", "illegal act", "consolidation"],
+    "tags": [
+      "extortion",
+      "coercion",
+      "illegal act",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 119; IPC Sections 327, 329"
+    "source": "BNS Section 119; IPC Sections 327, 329",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Hurt for extortion (119(1)): imprisonment up to 10 years, and fine; Grievous hurt for extortion (119(2)): imprisonment for life, or up to 10 years and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by for 119(1) vs 119(2)"
+    },
+    "related": null
   },
   {
     "id": "bns-120",
-    "bns": ["120"],
-    "ipc": ["330", "331"],
+    "bns": [
+      "120"
+    ],
+    "ipc": [
+      "330",
+      "331"
+    ],
     "title": "Voluntarily causing hurt or grievous hurt to extort confession, or to compel restoration of property",
     "chapter": "VI",
     "change": "merged",
@@ -331,14 +1108,43 @@
     "punishment_old": "Hurt for confession (IPC 330): up to 7 years and fine; Grievous hurt for confession (IPC 331): up to 10 years and fine.",
     "punishment_new": "Hurt for confession (120(1)): imprisonment up to 7 years, and fine; Grievous hurt for confession (120(2)): imprisonment up to 10 years, and fine.",
     "explanation": "Merges IPC Sections 330 and 331 into a single section penalizing custodial torture or private coercion inflicted to extract confessions or compel property restitution.",
-    "tags": ["custodial torture", "extorting confession", "third degree", "consolidation"],
+    "tags": [
+      "custodial torture",
+      "extorting confession",
+      "third degree",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 120; IPC Sections 330, 331"
+    "source": "BNS Section 120; IPC Sections 330, 331",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Hurt for confession (120(1)): imprisonment up to 7 years, and fine; Grievous hurt for confession (120(2)): imprisonment up to 10 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": null,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable & triable_by in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-121",
-    "bns": ["121"],
-    "ipc": ["332", "333"],
+    "bns": [
+      "121"
+    ],
+    "ipc": [
+      "332",
+      "333"
+    ],
     "title": "Voluntarily causing hurt or grievous hurt to deter public servant from his duty",
     "chapter": "VI",
     "change": "merged",
@@ -347,14 +1153,43 @@
     "punishment_old": "Hurt to public servant (IPC 332): up to 3 years or fine or both; Grievous hurt (IPC 333): up to 10 years and fine.",
     "punishment_new": "Hurt to public servant (121(1)): imprisonment up to 5 years, or fine, or both; Grievous hurt (121(2)): imprisonment 1 to 10 years, and fine.",
     "explanation": "Consolidates IPC Sections 332 and 333 while increasing the maximum prison sentence for causing simple hurt to a public servant from 3 to 5 years, and establishing a 1-year minimum floor for grievous hurt.",
-    "tags": ["public servant", "deterring duty", "increased penalty", "police protection"],
+    "tags": [
+      "public servant",
+      "deterring duty",
+      "increased penalty",
+      "police protection"
+    ],
     "verified": false,
-    "source": "BNS Section 121; IPC Sections 332, 333"
+    "source": "BNS Section 121; IPC Sections 332, 333",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Hurt to public servant (121(1)): imprisonment up to 5 years, or fine, or both; Grievous hurt (121(2)): imprisonment 1 to 10 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by for 121(1) vs 121(2)"
+    },
+    "related": null
   },
   {
     "id": "bns-122",
-    "bns": ["122"],
-    "ipc": ["334", "335"],
+    "bns": [
+      "122"
+    ],
+    "ipc": [
+      "334",
+      "335"
+    ],
     "title": "Voluntarily causing hurt or grievous hurt on provocation",
     "chapter": "VI",
     "change": "merged",
@@ -363,14 +1198,42 @@
     "punishment_old": "Hurt on provocation (IPC 334): up to 1 month or fine ₹500; Grievous hurt (IPC 335): up to 4 years or fine ₹2,000.",
     "punishment_new": "Hurt on provocation (122(1)): imprisonment up to 1 month, or fine up to ₹5,000, or both; Grievous hurt (122(2)): imprisonment up to 5 years, or fine up to ₹10,000, or both.",
     "explanation": "Combines IPC Sections 334 and 335 into a unified mitigation section, adjusting the upper prison term for provoked grievous hurt from 4 to 5 years and significantly raising fine caps.",
-    "tags": ["provocation", "mitigated offence", "fine revision", "consolidation"],
+    "tags": [
+      "provocation",
+      "mitigated offence",
+      "fine revision",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 122; IPC Sections 334, 335"
+    "source": "BNS Section 122; IPC Sections 334, 335",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 60,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Hurt on provocation (122(1)): imprisonment up to 1 month, or fine up to ₹5,000, or both; Grievous hurt (122(2)): imprisonment up to 5 years, or fine up to ₹10,000, or both."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify 122(2) triable_by in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-123",
-    "bns": ["123"],
-    "ipc": ["328"],
+    "bns": [
+      "123"
+    ],
+    "ipc": [
+      "328"
+    ],
     "title": "Causing hurt by means of poison, etc., with intent to commit an offence",
     "chapter": "VI",
     "change": "renumbered",
@@ -379,14 +1242,42 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Penalizes spiking drinks, administering date-rape drugs, poisons, or intoxicating substances to incapacitate victims or execute collateral crimes. Renumbered from IPC Section 328.",
-    "tags": ["poisoning", "stupefying drug", "drink spiking", "facilitating crime"],
+    "tags": [
+      "poisoning",
+      "stupefying drug",
+      "drink spiking",
+      "facilitating crime"
+    ],
     "verified": false,
-    "source": "BNS Section 123; IPC Section 328"
+    "source": "BNS Section 123; IPC Section 328",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 10 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-124",
-    "bns": ["124"],
-    "ipc": ["326A", "326B"],
+    "bns": [
+      "124"
+    ],
+    "ipc": [
+      "326A",
+      "326B"
+    ],
     "title": "Voluntarily causing grievous hurt by use of acid, etc.",
     "chapter": "VI",
     "change": "merged",
@@ -395,14 +1286,66 @@
     "punishment_old": "Acid attack (IPC 326A): min 10 years up to life and fine; Attempt to throw acid (IPC 326B): min 5 years up to 7 years and fine.",
     "punishment_new": "Acid attack (124(1)): rigorous imprisonment not less than 10 years up to life, and fine payable to victim; Attempt (124(2)): imprisonment 5 to 7 years, and fine.",
     "explanation": "Merges IPC Sections 326A and 326B into a single comprehensive acid attack statute with two subsections for consummated attacks and attempts, explicitly directing fine proceeds toward victim medical rehabilitation.",
-    "tags": ["acid attack", "acid throwing", "medical compensation", "mandatory minimum", "consolidation"],
+    "tags": [
+      "acid attack",
+      "acid throwing",
+      "medical compensation",
+      "mandatory minimum",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 124; IPC Sections 326A, 326B"
+    "source": "BNS Section 124; IPC Sections 326A, 326B",
+    "punishment": {
+      "imprisonment_min_months": 120,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "124(1) Acid attack",
+          "imprisonment_min_months": 120,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment >= 10 years up to life, and fine"
+        },
+        {
+          "label": "124(2) Attempted acid attack",
+          "imprisonment_min_months": 60,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment 5 to 7 years, and fine"
+        }
+      ],
+      "text": "Acid attack (124(1)): rigorous imprisonment not less than 10 years up to life, and fine payable to victim; Attempt (124(2)): imprisonment 5 to 7 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-125",
-    "bns": ["125"],
-    "ipc": ["336", "337", "338"],
+    "bns": [
+      "125"
+    ],
+    "ipc": [
+      "336",
+      "337",
+      "338"
+    ],
     "title": "Act endangering life or personal safety of others",
     "chapter": "VI",
     "change": "merged",
@@ -411,14 +1354,43 @@
     "punishment_old": "IPC 336: up to 3 months or fine ₹250; IPC 337: up to 6 months or fine ₹500; IPC 338: up to 2 years or fine ₹1,000.",
     "punishment_new": "Endangerment (125(a)): up to 3 months or fine ₹2,500; Hurt caused (125(b)): up to 6 months or fine ₹5,000; Grievous hurt caused (125(c)): up to 3 years or fine ₹10,000, or both.",
     "explanation": "Consolidates three sequential IPC sections (336, 337, and 338) into a single streamlined section with graduated tiers, raising the maximum prison term for resulting grievous hurt from 2 to 3 years and increasing fines up to tenfold.",
-    "tags": ["rash and negligent", "endangering safety", "fine revision", "consolidation"],
+    "tags": [
+      "rash and negligent",
+      "endangering safety",
+      "fine revision",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 125; IPC Sections 336, 337, 338"
+    "source": "BNS Section 125; IPC Sections 336, 337, 338",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 36,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Endangerment (125(a)): up to 3 months or fine ₹2,500; Hurt caused (125(b)): up to 6 months or fine ₹5,000; Grievous hurt caused (125(c)): up to 3 years or fine ₹10,000, or both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "with_permission",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify compoundable status across 125(a)-(c)"
+    },
+    "related": null
   },
   {
     "id": "bns-126",
-    "bns": ["126"],
-    "ipc": ["339", "341"],
+    "bns": [
+      "126"
+    ],
+    "ipc": [
+      "339",
+      "341"
+    ],
     "title": "Wrongful restraint",
     "chapter": "VI",
     "change": "merged",
@@ -427,14 +1399,48 @@
     "punishment_old": "Simple imprisonment up to 1 month, or fine up to ₹500, or both (IPC 341).",
     "punishment_new": "Simple imprisonment up to 1 month, or fine up to ₹5,000, or both (BNS 126(2)).",
     "explanation": "Merges definition and penal clauses while multiplying the maximum fine tenfold from ₹500 to ₹5,000. Preserves the exception for bona fide obstruction of private pathways.",
-    "tags": ["wrongful restraint", "partial obstruction", "fine increase", "liberty of movement"],
+    "tags": [
+      "wrongful restraint",
+      "partial obstruction",
+      "fine increase",
+      "liberty of movement"
+    ],
     "verified": false,
-    "source": "BNS Section 126; IPC Sections 339, 341"
+    "source": "BNS Section 126; IPC Sections 339, 341",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 1,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "simple",
+      "ipc_comparison": "increased",
+      "text": "Simple imprisonment up to 1 month, or fine up to ₹5,000, or both (BNS 126(2))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-127",
-    "bns": ["127"],
-    "ipc": ["340", "342", "343", "344", "345", "346", "347", "348"],
+    "bns": [
+      "127"
+    ],
+    "ipc": [
+      "340",
+      "342",
+      "343",
+      "344",
+      "345",
+      "346",
+      "347",
+      "348"
+    ],
     "title": "Wrongful confinement",
     "chapter": "VI",
     "change": "merged",
@@ -443,14 +1449,42 @@
     "punishment_old": "Dispersed across IPC sections 342-348 ranging from 1 year to 3 years imprisonment.",
     "punishment_new": "Basic: up to 1 year or fine ₹5,000; 3+ days: up to 2 years or fine ₹10,000; 10+ days: up to 3 years and fine; Aggravated/extortion: up to 8 years and fine.",
     "explanation": "A massive structural consolidation replacing eight fragmented IPC sections (340 to 348) with a single comprehensive section governing total wrongful confinement and its duration-based and extortion-based aggravations.",
-    "tags": ["wrongful confinement", "total restraint", "duration tiers", "major consolidation"],
+    "tags": [
+      "wrongful confinement",
+      "total restraint",
+      "duration tiers",
+      "major consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 127; IPC Sections 340, 342-348"
+    "source": "BNS Section 127; IPC Sections 340, 342-348",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 96,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Basic: up to 1 year or fine ₹5,000; 3+ days: up to 2 years or fine ₹10,000; 10+ days: up to 3 years and fine; Aggravated/extortion: up to 8 years and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": null,
+      "compoundable": null,
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify sub-clause classifications in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-128",
-    "bns": ["128"],
-    "ipc": ["349"],
+    "bns": [
+      "128"
+    ],
+    "ipc": [
+      "349"
+    ],
     "title": "Force",
     "chapter": "VI",
     "change": "renumbered",
@@ -459,14 +1493,36 @@
     "punishment_old": "Substantive physical definition clause.",
     "punishment_new": "Substantive physical definition clause.",
     "explanation": "Defines the physical act of applying force under the criminal law, including motion, change of motion, or cessation of motion. Renumbered from IPC Section 349.",
-    "tags": ["force", "motion", "definition", "physical contact"],
+    "tags": [
+      "force",
+      "motion",
+      "definition",
+      "physical contact"
+    ],
     "verified": false,
-    "source": "BNS Section 128; IPC Section 349"
+    "source": "BNS Section 128; IPC Section 349",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition",
+      "text": "Substantive physical definition clause."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-129",
-    "bns": ["129"],
-    "ipc": ["350"],
+    "bns": [
+      "129"
+    ],
+    "ipc": [
+      "350"
+    ],
     "title": "Criminal force",
     "chapter": "VI",
     "change": "renumbered",
@@ -475,14 +1531,37 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 352.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 131.",
     "explanation": "Defines the penal concept of criminal force as intentional unconsented force deployed to commit an offence or cause injury, fear, or annoyance. Renumbered from IPC Section 350.",
-    "tags": ["criminal force", "non-consensual force", "injury", "fear", "annoyance"],
+    "tags": [
+      "criminal force",
+      "non-consensual force",
+      "injury",
+      "fear",
+      "annoyance"
+    ],
     "verified": false,
-    "source": "BNS Section 129; IPC Section 350"
+    "source": "BNS Section 129; IPC Section 350",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.131",
+      "text": "Substantive definition; punishment prescribed under BNS Section 131."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-130",
-    "bns": ["130"],
-    "ipc": ["351"],
+    "bns": [
+      "130"
+    ],
+    "ipc": [
+      "351"
+    ],
     "title": "Assault",
     "chapter": "VI",
     "change": "renumbered",
@@ -491,14 +1570,36 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 352.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 131.",
     "explanation": "Defines assault as gestures or overt preparations inducing a reasonable apprehension of imminent criminal force. Clarifies that mere words do not constitute assault unless accompanied by menacing gestures. Renumbered from IPC Section 351.",
-    "tags": ["assault", "apprehension", "gestures", "imminent force"],
+    "tags": [
+      "assault",
+      "apprehension",
+      "gestures",
+      "imminent force"
+    ],
     "verified": false,
-    "source": "BNS Section 130; IPC Section 351"
+    "source": "BNS Section 130; IPC Section 351",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition; punished under s.131",
+      "text": "Substantive definition; punishment prescribed under BNS Section 131."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-131",
-    "bns": ["131"],
-    "ipc": ["352"],
+    "bns": [
+      "131"
+    ],
+    "ipc": [
+      "352"
+    ],
     "title": "Punishment for assault or criminal force otherwise than on grave provocation",
     "chapter": "VI",
     "change": "renumbered",
@@ -507,14 +1608,40 @@
     "punishment_old": "Imprisonment up to 3 months, or fine up to ₹500, or both.",
     "punishment_new": "Imprisonment up to 3 months, or fine up to ₹1,000, or both.",
     "explanation": "The baseline penal clause for unprovoked assault and criminal force, doubling the maximum fine from ₹500 to ₹1,000. Renumbered from IPC Section 352.",
-    "tags": ["assault punishment", "criminal force", "fine revision"],
+    "tags": [
+      "assault punishment",
+      "criminal force",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 131; IPC Section 352"
+    "source": "BNS Section 131; IPC Section 352",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 3,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Imprisonment up to 3 months, or fine up to ₹1,000, or both."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-132",
-    "bns": ["132"],
-    "ipc": ["353"],
+    "bns": [
+      "132"
+    ],
+    "ipc": [
+      "353"
+    ],
     "title": "Assault or criminal force to deter public servant from discharge of his duty",
     "chapter": "VI",
     "change": "renumbered",
@@ -523,14 +1650,40 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "explanation": "Protects public servants against physical intimidation or obstruction during execution of their lawful duties. Renumbered from IPC Section 353.",
-    "tags": ["public servant", "assault on officer", "deterring duty"],
+    "tags": [
+      "public servant",
+      "assault on officer",
+      "deterring duty"
+    ],
     "verified": false,
-    "source": "BNS Section 132; IPC Section 353"
+    "source": "BNS Section 132; IPC Section 353",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 2 years, or with fine, or with both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-133",
-    "bns": ["133"],
-    "ipc": ["355"],
+    "bns": [
+      "133"
+    ],
+    "ipc": [
+      "355"
+    ],
     "title": "Assault or criminal force with intent to dishonour person, otherwise than on grave provocation",
     "chapter": "VI",
     "change": "renumbered",
@@ -539,14 +1692,40 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "explanation": "Punishes acts like spitting, shoe-garlanding, or slapping intended specifically to humiliate and dishonour a person in public. Renumbered from IPC Section 355.",
-    "tags": ["dishonour", "public humiliation", "assault to humiliate"],
+    "tags": [
+      "dishonour",
+      "public humiliation",
+      "assault to humiliate"
+    ],
     "verified": false,
-    "source": "BNS Section 133; IPC Section 355"
+    "source": "BNS Section 133; IPC Section 355",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 2 years, or with fine, or with both."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-134",
-    "bns": ["134"],
-    "ipc": ["356"],
+    "bns": [
+      "134"
+    ],
+    "ipc": [
+      "356"
+    ],
     "title": "Assault or criminal force in attempt to commit theft of property carried by a person",
     "chapter": "VI",
     "change": "renumbered",
@@ -555,14 +1734,40 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "explanation": "Penalizes physical assault committed during attempted purse-snatching, chain-snatching, or bag theft. Renumbered from IPC Section 356.",
-    "tags": ["theft attempt", "snatching", "force in theft"],
+    "tags": [
+      "theft attempt",
+      "snatching",
+      "force in theft"
+    ],
     "verified": false,
-    "source": "BNS Section 134; IPC Section 356"
+    "source": "BNS Section 134; IPC Section 356",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 2 years, or with fine, or with both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-135",
-    "bns": ["135"],
-    "ipc": ["357"],
+    "bns": [
+      "135"
+    ],
+    "ipc": [
+      "357"
+    ],
     "title": "Assault or criminal force in attempt wrongfully to confine a person",
     "chapter": "VI",
     "change": "renumbered",
@@ -571,14 +1776,40 @@
     "punishment_old": "Imprisonment up to 1 year, or fine up to ₹1,000, or both.",
     "punishment_new": "Imprisonment up to 1 year, or fine up to ₹5,000, or both.",
     "explanation": "Penalizes deploying physical force while attempting to corner or trap a person into wrongful confinement, raising the maximum fine from ₹1,000 to ₹5,000. Renumbered from IPC Section 357.",
-    "tags": ["confinement attempt", "criminal force", "fine revision"],
+    "tags": [
+      "confinement attempt",
+      "criminal force",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 135; IPC Section 357"
+    "source": "BNS Section 135; IPC Section 357",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 12,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Imprisonment up to 1 year, or fine up to ₹5,000, or both."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-136",
-    "bns": ["136"],
-    "ipc": ["358"],
+    "bns": [
+      "136"
+    ],
+    "ipc": [
+      "358"
+    ],
     "title": "Assault or criminal force on grave provocation",
     "chapter": "VI",
     "change": "renumbered",
@@ -587,14 +1818,43 @@
     "punishment_old": "Simple imprisonment up to 1 month, or fine up to ₹200, or both.",
     "punishment_new": "Simple imprisonment up to 1 month, or fine up to ₹1,000, or both.",
     "explanation": "Mitigates punishment where assault is triggered by sudden provocation without premeditation, increasing the maximum fine from ₹200 to ₹1,000. Renumbered from IPC Section 358.",
-    "tags": ["provocation", "mitigated assault", "fine revision"],
+    "tags": [
+      "provocation",
+      "mitigated assault",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 136; IPC Section 358"
+    "source": "BNS Section 136; IPC Section 358",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 1,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "simple",
+      "ipc_comparison": "increased",
+      "text": "Simple imprisonment up to 1 month, or fine up to ₹1,000, or both."
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-137",
-    "bns": ["137"],
-    "ipc": ["359", "360", "361", "363"],
+    "bns": [
+      "137"
+    ],
+    "ipc": [
+      "359",
+      "360",
+      "361",
+      "363"
+    ],
     "title": "Kidnapping",
     "chapter": "VI",
     "change": "merged",
@@ -603,14 +1863,41 @@
     "punishment_old": "Imprisonment of either description up to 7 years, and fine (IPC Section 363).",
     "punishment_new": "Imprisonment of either description up to 7 years, and fine (BNS Section 137(2)).",
     "explanation": "Unifies the definition of kidnapping from India (IPC 360), kidnapping from lawful guardianship (IPC 361), and punishment (IPC 363) into a single cohesive section, replacing former gendered age thresholds with uniform child protection under eighteen years.",
-    "tags": ["kidnapping", "lawful guardianship", "child under 18", "consolidation"],
+    "tags": [
+      "kidnapping",
+      "lawful guardianship",
+      "child under 18",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 137; IPC Sections 359-361, 363"
+    "source": "BNS Section 137; IPC Sections 359-361, 363",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 7 years, and fine (BNS Section 137(2))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-138",
-    "bns": ["138"],
-    "ipc": ["362"],
+    "bns": [
+      "138"
+    ],
+    "ipc": [
+      "362"
+    ],
     "title": "Abduction",
     "chapter": "VI",
     "change": "renumbered",
@@ -619,14 +1906,36 @@
     "punishment_old": "Substantive auxiliary definition; punished under aggravated sections (IPC 364-367).",
     "punishment_new": "Substantive auxiliary definition; punished under aggravated sections (BNS 140).",
     "explanation": "Defines abduction as compelling by force or inducing by deceit any person to move from any place. Unlike kidnapping, abduction is not an offence per se unless accompanied by an unlawful intent. Renumbered from IPC Section 362.",
-    "tags": ["abduction", "compulsion by force", "deceitful inducement", "auxiliary offence"],
+    "tags": [
+      "abduction",
+      "compulsion by force",
+      "deceitful inducement",
+      "auxiliary offence"
+    ],
     "verified": false,
-    "source": "BNS Section 138; IPC Section 362"
+    "source": "BNS Section 138; IPC Section 362",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Substantive definition",
+      "text": "Substantive auxiliary definition; punished under aggravated sections (BNS 140)."
+    },
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-139",
-    "bns": ["139"],
-    "ipc": ["363A"],
+    "bns": [
+      "139"
+    ],
+    "ipc": [
+      "363A"
+    ],
     "title": "Kidnapping or maiming a child for purposes of begging",
     "chapter": "VI",
     "change": "modified",
@@ -635,14 +1944,68 @@
     "punishment_old": "Kidnapping for begging: up to 10 years and fine; Maiming for begging: imprisonment for life and fine (IPC 363A).",
     "punishment_new": "Kidnapping for begging (139(1)): rigorous imprisonment not less than 7 years up to 10 years, and fine; Maiming for begging (139(2)): rigorous imprisonment for remainder of natural life, and fine.",
     "explanation": "Significantly strengthens protections against begging cartels by establishing a mandatory minimum sentence of 7 years for kidnapping a child for begging, and upgrading the penalty for maiming a child to imprisonment for the remainder of natural life.",
-    "tags": ["begging cartel", "maiming child", "natural life", "mandatory minimum", "child protection"],
+    "tags": [
+      "begging cartel",
+      "maiming child",
+      "natural life",
+      "mandatory minimum",
+      "child protection"
+    ],
     "verified": false,
-    "source": "BNS Section 139; IPC Section 363A"
+    "source": "BNS Section 139; IPC Section 363A",
+    "punishment": {
+      "imprisonment_min_months": 84,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "139(1) Kidnapping for begging",
+          "imprisonment_min_months": 84,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment 7 to 10 years, and fine"
+        },
+        {
+          "label": "139(2) Maiming for begging",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment for remainder of natural life, and fine"
+        }
+      ],
+      "text": "Kidnapping for begging (139(1)): rigorous imprisonment not less than 7 years up to 10 years, and fine; Maiming for begging (139(2)): rigorous imprisonment for remainder of natural life, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by (Magistrate vs Sessions) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-140",
-    "bns": ["140"],
-    "ipc": ["364", "364A", "365", "367"],
+    "bns": [
+      "140"
+    ],
+    "ipc": [
+      "364",
+      "364A",
+      "365",
+      "367"
+    ],
     "title": "Kidnapping or abducting in order to murder or for ransom, etc.",
     "chapter": "VI",
     "change": "merged",
@@ -651,14 +2014,42 @@
     "punishment_old": "Murder (IPC 364): life or 10 yrs; Ransom (IPC 364A): death or life; Secret confinement (IPC 365): 7 yrs.",
     "punishment_new": "In order to murder (140(1)): life or rigorous imprisonment up to 10 years, and fine; For ransom/compulsion (140(2)): death or imprisonment for life, and fine; Secret confinement (140(3)): imprisonment up to 7 years and fine.",
     "explanation": "Consolidates all aggravated kidnapping and abduction crimes (for murder, ransom, and secret detention) into a structured section with distinct sub-clauses, preserving capital punishment for kidnapping for ransom.",
-    "tags": ["kidnapping for ransom", "kidnapping to murder", "capital punishment", "major consolidation"],
+    "tags": [
+      "kidnapping for ransom",
+      "kidnapping to murder",
+      "capital punishment",
+      "major consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 140; IPC Sections 364, 364A, 365, 367"
+    "source": "BNS Section 140; IPC Sections 364, 364A, 365, 367",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "In order to murder (140(1)): life or rigorous imprisonment up to 10 years, and fine; For ransom/compulsion (140(2)): death or imprisonment for life, and fine; Secret confinement (140(3)): imprisonment up to 7 years and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify 140(3) triable_by in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-141",
-    "bns": ["141"],
-    "ipc": ["366B"],
+    "bns": [
+      "141"
+    ],
+    "ipc": [
+      "366B"
+    ],
     "title": "Importation of girl or boy from foreign country",
     "chapter": "VI",
     "change": "modified",
@@ -667,14 +2058,41 @@
     "punishment_old": "Imprisonment up to 10 years and fine (applicable only to girls under 21).",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine (gender-neutral: any girl or boy under 18).",
     "explanation": "Transforms the cross-border sex trafficking provision to be fully gender-neutral by explicitly including boys, while standardizing the age threshold to under eighteen years. Modified from IPC Section 366B.",
-    "tags": ["cross-border trafficking", "gender neutral", "minor protection", "anti-trafficking"],
+    "tags": [
+      "cross-border trafficking",
+      "gender neutral",
+      "minor protection",
+      "anti-trafficking"
+    ],
     "verified": false,
-    "source": "BNS Section 141; IPC Section 366B"
+    "source": "BNS Section 141; IPC Section 366B",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 10 years, and fine (gender-neutral: any girl or boy under 18)."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-142",
-    "bns": ["142"],
-    "ipc": ["368"],
+    "bns": [
+      "142"
+    ],
+    "ipc": [
+      "368"
+    ],
     "title": "Wrongfully concealing or keeping in confinement, kidnapped or abducted person",
     "chapter": "VI",
     "change": "renumbered",
@@ -683,14 +2101,42 @@
     "punishment_old": "Punished as if the concealer had directly executed the kidnapping or abduction.",
     "punishment_new": "Punished as if the concealer had directly executed the kidnapping or abduction.",
     "explanation": "Extends principal criminal liability to safehouse keepers and conspirators who conceal or harbour kidnapped victims after the abduction. Renumbered from IPC Section 368.",
-    "tags": ["harbouring abducted", "safehouse", "constructive liability"],
+    "tags": [
+      "harbouring abducted",
+      "safehouse",
+      "constructive liability"
+    ],
     "verified": false,
-    "source": "BNS Section 142; IPC Section 368"
+    "source": "BNS Section 142; IPC Section 368",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "unspecified",
+      "ipc_comparison": "same",
+      "note": "Punished as underlying kidnapping/abduction",
+      "text": "Punished as if the concealer had directly executed the kidnapping or abduction."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-143",
-    "bns": ["143"],
-    "ipc": ["370"],
+    "bns": [
+      "143"
+    ],
+    "ipc": [
+      "370"
+    ],
     "title": "Trafficking of person",
     "chapter": "VI",
     "change": "modified",
@@ -699,14 +2145,74 @@
     "punishment_old": "Single person: 7 to 10 years; Minor: 10 to 14 years; Multiple minors: 14 years to life (IPC 370).",
     "punishment_new": "Single person: 7 to 10 years; Multiple persons: 10 years to life; Child trafficking: min 10 years up to life; Repeat child trafficking: remainder of natural life or death (BNS 143(5)).",
     "explanation": "Comprehensive anti-human trafficking statute with significantly escalated sentencing. Crucially, Section 143(5) introduces life imprisonment for natural life or capital punishment for syndicates or individuals trafficking children on multiple occasions.",
-    "tags": ["human trafficking", "child trafficking", "capital punishment", "natural life", "anti-slavery"],
+    "tags": [
+      "human trafficking",
+      "child trafficking",
+      "capital punishment",
+      "natural life",
+      "anti-slavery"
+    ],
     "verified": false,
-    "source": "BNS Section 143; IPC Section 370"
+    "source": "BNS Section 143; IPC Section 370",
+    "punishment": {
+      "imprisonment_min_months": 84,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "143(2) Single person trafficking",
+          "imprisonment_min_months": 84,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment 7 to 10 years, and fine"
+        },
+        {
+          "label": "143(3) Multiple persons",
+          "imprisonment_min_months": 120,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment 10 years to life, and fine"
+        },
+        {
+          "label": "143(4)-(5) Child trafficking / repeat",
+          "imprisonment_min_months": 120,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Min 10 years up to life/death, and fine"
+        }
+      ],
+      "text": "Single person: 7 to 10 years; Multiple persons: 10 years to life; Child trafficking: min 10 years up to life; Repeat child trafficking: remainder of natural life or death (BNS 143(5))."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-144",
-    "bns": ["144"],
-    "ipc": ["370A"],
+    "bns": [
+      "144"
+    ],
+    "ipc": [
+      "370A"
+    ],
     "title": "Exploitation of a trafficked person",
     "chapter": "VI",
     "change": "renumbered",
@@ -715,14 +2221,41 @@
     "punishment_old": "Trafficked child: 7 to 10 years and fine; Trafficked adult: 5 to 7 years and fine (IPC Section 370A).",
     "punishment_new": "Trafficked child (144(1)): rigorous imprisonment 7 to 10 years and fine; Trafficked adult (144(2)): rigorous imprisonment 5 to 7 years and fine.",
     "explanation": "Penalizes clients, employers, and beneficiaries who exploit persons knowing they have been trafficked, maintaining higher minimum sentences when children are exploited. Renumbered from IPC Section 370A.",
-    "tags": ["exploitation", "trafficked person", "beneficiary liability", "child protection"],
+    "tags": [
+      "exploitation",
+      "trafficked person",
+      "beneficiary liability",
+      "child protection"
+    ],
     "verified": false,
-    "source": "BNS Section 144; IPC Section 370A"
+    "source": "BNS Section 144; IPC Section 370A",
+    "punishment": {
+      "imprisonment_min_months": 60,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "Trafficked child (144(1)): rigorous imprisonment 7 to 10 years and fine; Trafficked adult (144(2)): rigorous imprisonment 5 to 7 years and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-145",
-    "bns": ["145"],
-    "ipc": ["371"],
+    "bns": [
+      "145"
+    ],
+    "ipc": [
+      "371"
+    ],
     "title": "Habitual dealing in slaves",
     "chapter": "VI",
     "change": "renumbered",
@@ -731,14 +2264,41 @@
     "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
     "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
     "explanation": "Criminalizes habitual involvement in the slave trade, slave trafficking, or dealing in human chattel. Renumbered from IPC Section 371.",
-    "tags": ["slavery", "slave trade", "human chattel", "life imprisonment"],
+    "tags": [
+      "slavery",
+      "slave trade",
+      "human chattel",
+      "life imprisonment"
+    ],
     "verified": false,
-    "source": "BNS Section 145; IPC Section 371"
+    "source": "BNS Section 145; IPC Section 371",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment for life, or imprisonment up to 10 years, and fine."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-146",
-    "bns": ["146"],
-    "ipc": ["374"],
+    "bns": [
+      "146"
+    ],
+    "ipc": [
+      "374"
+    ],
     "title": "Unlawful compulsory labour",
     "chapter": "VI",
     "change": "renumbered",
@@ -747,8 +2307,31 @@
     "punishment_old": "Imprisonment of either description up to 1 year, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 1 year, or with fine, or with both.",
     "explanation": "Penalizes forced labour, begar, and involuntary compulsory service in furtherance of Article 23 constitutional guarantees. Marks the concluding section of Chapter VI. Renumbered from IPC Section 374.",
-    "tags": ["forced labour", "compulsory labour", "begar", "article 23"],
+    "tags": [
+      "forced labour",
+      "compulsory labour",
+      "begar",
+      "article 23"
+    ],
     "verified": false,
-    "source": "BNS Section 146; IPC Section 374"
+    "source": "BNS Section 146; IPC Section 374",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 12,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment of either description up to 1 year, or with fine, or with both."
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   }
 ]

@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-206",
-    "bns": ["206"],
-    "ipc": ["172"],
+    "bns": [
+      "206"
+    ],
+    "ipc": [
+      "172"
+    ],
     "title": "Absconding to avoid service of summons or other proceeding",
     "chapter": "XIII",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "General: up to 1 month or fine ₹500; Court of justice: up to 6 months or fine ₹1,000 (IPC Section 172).",
     "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 206).",
     "explanation": "Penalizes evading or absconding from official summons and judicial notices, increasing statutory fine limits tenfold. Renumbered from IPC Section 172.",
-    "tags": ["absconding", "summons evasion", "judicial notice", "fine revision"],
+    "tags": [
+      "absconding",
+      "summons evasion",
+      "judicial notice",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 206; IPC Section 172"
+    "source": "BNS Section 206; IPC Section 172",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-207",
-    "bns": ["207"],
-    "ipc": ["173"],
+    "bns": [
+      "207"
+    ],
+    "ipc": [
+      "173"
+    ],
     "title": "Preventing service of summons or other proceeding, or preventing publication thereof",
     "chapter": "XIII",
     "change": "renumbered",
@@ -27,14 +43,26 @@
     "punishment_old": "General: up to 1 month or fine ₹500; Court of justice: up to 6 months or fine ₹1,000 (IPC Section 173).",
     "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 207).",
     "explanation": "Criminalizes tearing down, refusing delivery, or physically obstructing process servers delivering judicial notices. Renumbered from IPC Section 173.",
-    "tags": ["preventing service", "process server", "affixing notice", "fine revision"],
+    "tags": [
+      "preventing service",
+      "process server",
+      "affixing notice",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 207; IPC Section 173"
+    "source": "BNS Section 207; IPC Section 173",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-208",
-    "bns": ["208"],
-    "ipc": ["174"],
+    "bns": [
+      "208"
+    ],
+    "ipc": [
+      "174"
+    ],
     "title": "Non-attendance in obedience to an order from public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -43,14 +71,26 @@
     "punishment_old": "General: up to 1 month or fine ₹500; Court: up to 6 months or fine ₹1,000 (IPC Section 174).",
     "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 208).",
     "explanation": "Penalizes failing to appear before investigative officers, tax authorities, or courts pursuant to lawful summons. Renumbered from IPC Section 174.",
-    "tags": ["non-attendance", "disobeying summons", "court appearance", "fine revision"],
+    "tags": [
+      "non-attendance",
+      "disobeying summons",
+      "court appearance",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 208; IPC Section 174"
+    "source": "BNS Section 208; IPC Section 174",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-209",
-    "bns": ["209"],
-    "ipc": ["174A"],
+    "bns": [
+      "209"
+    ],
+    "ipc": [
+      "174A"
+    ],
     "title": "Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita, 2023",
     "chapter": "XIII",
     "change": "renumbered",
@@ -59,14 +99,26 @@
     "punishment_old": "Basic proclamation: up to 3 years or fine or both; Proclaimed offender: up to 7 years and fine (IPC Section 174A).",
     "punishment_new": "Basic proclamation: imprisonment up to 3 years, or fine, or both; Proclaimed offender: imprisonment up to 7 years, and fine (BNS Section 209).",
     "explanation": "Punishes absconding proclaimed offenders who evade court appearances, referencing Section 84 of the newly enacted Bharatiya Nagarik Suraksha Sanhita (BNSS). Renumbered from IPC Section 174A.",
-    "tags": ["proclaimed offender", "bnss section 84", "proclamation evasion", "absconder"],
+    "tags": [
+      "proclaimed offender",
+      "bnss section 84",
+      "proclamation evasion",
+      "absconder"
+    ],
     "verified": false,
-    "source": "BNS Section 209; IPC Section 174A"
+    "source": "BNS Section 209; IPC Section 174A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-210",
-    "bns": ["210"],
-    "ipc": ["175"],
+    "bns": [
+      "210"
+    ],
+    "ipc": [
+      "175"
+    ],
     "title": "Omission to produce document or electronic record to public servant by person legally bound to produce it",
     "chapter": "XIII",
     "change": "renumbered",
@@ -75,14 +127,26 @@
     "punishment_old": "General: up to 1 month or fine ₹500; Court: up to 6 months or fine ₹1,000 (IPC Section 175).",
     "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 210).",
     "explanation": "Penalizes withholding documents or electronic records from authorized public servants and courts, raising the fine limit tenfold. Renumbered from IPC Section 175.",
-    "tags": ["withholding document", "electronic record", "production of record", "fine revision"],
+    "tags": [
+      "withholding document",
+      "electronic record",
+      "production of record",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 210; IPC Section 175"
+    "source": "BNS Section 210; IPC Section 175",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-211",
-    "bns": ["211"],
-    "ipc": ["176"],
+    "bns": [
+      "211"
+    ],
+    "ipc": [
+      "176"
+    ],
     "title": "Omission to give notice or information to public servant by person legally bound to give it",
     "chapter": "XIII",
     "change": "renumbered",
@@ -91,14 +155,26 @@
     "punishment_old": "General: up to 1 month or fine ₹500; Offence info: up to 6 months or fine ₹1,000 (IPC Section 176).",
     "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Offence reporting: up to 6 months or fine up to ₹10,000, or both (BNS Section 211).",
     "explanation": "Penalizes failure to notify authorities where a statutory duty to inform exists (e.g. reporting serious felonies). Renumbered from IPC Section 176.",
-    "tags": ["failure to report", "mandatory reporting", "omission of notice", "fine revision"],
+    "tags": [
+      "failure to report",
+      "mandatory reporting",
+      "omission of notice",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 211; IPC Section 176"
+    "source": "BNS Section 211; IPC Section 176",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-212",
-    "bns": ["212"],
-    "ipc": ["177"],
+    "bns": [
+      "212"
+    ],
+    "ipc": [
+      "177"
+    ],
     "title": "Furnishing false information",
     "chapter": "XIII",
     "change": "renumbered",
@@ -107,14 +183,25 @@
     "punishment_old": "General: up to 6 months or fine ₹1,000; Offence related: up to 2 years or fine or both (IPC Section 177).",
     "punishment_new": "General: up to 6 months or fine up to ₹5,000, or both; Offence related: imprisonment up to two years, or fine, or both (BNS Section 212).",
     "explanation": "Penalizes providing deceptive or fabricated information to government officers when under a legal duty to furnish facts. Renumbered from IPC Section 177.",
-    "tags": ["false information", "misleading officer", "duty to report"],
+    "tags": [
+      "false information",
+      "misleading officer",
+      "duty to report"
+    ],
     "verified": false,
-    "source": "BNS Section 212; IPC Section 177"
+    "source": "BNS Section 212; IPC Section 177",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-213",
-    "bns": ["213"],
-    "ipc": ["178"],
+    "bns": [
+      "213"
+    ],
+    "ipc": [
+      "178"
+    ],
     "title": "Refusing oath or affirmation when duly required by public servant to make it",
     "chapter": "XIII",
     "change": "renumbered",
@@ -123,14 +210,26 @@
     "punishment_old": "Simple imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 178).",
     "punishment_new": "Simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 213).",
     "explanation": "Penalizes witnesses or deponents who refuse to take an oath or affirmation before judicial or quasi-judicial tribunals. Renumbered from IPC Section 178.",
-    "tags": ["refusing oath", "judicial testimony", "contempt of court", "fine revision"],
+    "tags": [
+      "refusing oath",
+      "judicial testimony",
+      "contempt of court",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 213; IPC Section 178"
+    "source": "BNS Section 213; IPC Section 178",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-214",
-    "bns": ["214"],
-    "ipc": ["179"],
+    "bns": [
+      "214"
+    ],
+    "ipc": [
+      "179"
+    ],
     "title": "Refusing to answer public servant authorised to question",
     "chapter": "XIII",
     "change": "renumbered",
@@ -139,14 +238,26 @@
     "punishment_old": "Simple imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 179).",
     "punishment_new": "Simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 214).",
     "explanation": "Penalizes recalcitrant witnesses who refuse to answer lawful inquiries during administrative or judicial investigations (subject to Article 20(3) self-incrimination safeguards). Renumbered from IPC Section 179.",
-    "tags": ["refusing to answer", "investigation refusal", "witness examination", "fine revision"],
+    "tags": [
+      "refusing to answer",
+      "investigation refusal",
+      "witness examination",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 214; IPC Section 179"
+    "source": "BNS Section 214; IPC Section 179",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-215",
-    "bns": ["215"],
-    "ipc": ["180"],
+    "bns": [
+      "215"
+    ],
+    "ipc": [
+      "180"
+    ],
     "title": "Refusing to sign statement",
     "chapter": "XIII",
     "change": "renumbered",
@@ -155,14 +266,25 @@
     "punishment_old": "Simple imprisonment up to 3 months, or fine up to ₹500, or both (IPC Section 180).",
     "punishment_new": "Simple imprisonment for a term which may extend to three months, or with fine which may extend to two thousand rupees, or with both (BNS Section 215).",
     "explanation": "Penalizes refusing to sign depositions or recorded formal statements where the law mandates execution. Renumbered from IPC Section 180.",
-    "tags": ["signing statement", "deposition signature", "procedural compliance"],
+    "tags": [
+      "signing statement",
+      "deposition signature",
+      "procedural compliance"
+    ],
     "verified": false,
-    "source": "BNS Section 215; IPC Section 180"
+    "source": "BNS Section 215; IPC Section 180",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-216",
-    "bns": ["216"],
-    "ipc": ["181"],
+    "bns": [
+      "216"
+    ],
+    "ipc": [
+      "181"
+    ],
     "title": "False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation",
     "chapter": "XIII",
     "change": "renumbered",
@@ -171,14 +293,26 @@
     "punishment_old": "Imprisonment of either description up to 3 years, and fine (IPC Section 181).",
     "punishment_new": "Imprisonment of either description up to three years, and shall also be liable to fine (BNS Section 216).",
     "explanation": "Penalizes perjury and swearing false affidavits before public functionaries authorized to administer oaths. Renumbered from IPC Section 181.",
-    "tags": ["false oath", "perjury", "false affidavit", "judicial sanctity"],
+    "tags": [
+      "false oath",
+      "perjury",
+      "false affidavit",
+      "judicial sanctity"
+    ],
     "verified": false,
-    "source": "BNS Section 216; IPC Section 181"
+    "source": "BNS Section 216; IPC Section 181",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-217",
-    "bns": ["217"],
-    "ipc": ["182"],
+    "bns": [
+      "217"
+    ],
+    "ipc": [
+      "182"
+    ],
     "title": "False information, with intent to cause public servant to use his lawful power to injury of another person",
     "chapter": "XIII",
     "change": "renumbered",
@@ -187,14 +321,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 182).",
     "punishment_new": "Imprisonment of either description up to six months, or with fine which may extend to ten thousand rupees, or with both (BNS Section 217).",
     "explanation": "Penalizes filing fabricated police complaints or malicious reports designed to weaponize law enforcement against innocent rivals, raising the fine tenfold. Renumbered from IPC Section 182.",
-    "tags": ["false complaint", "malicious prosecution", "weaponizing police", "fine revision"],
+    "tags": [
+      "false complaint",
+      "malicious prosecution",
+      "weaponizing police",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 217; IPC Section 182"
+    "source": "BNS Section 217; IPC Section 182",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-218",
-    "bns": ["218"],
-    "ipc": ["183"],
+    "bns": [
+      "218"
+    ],
+    "ipc": [
+      "183"
+    ],
     "title": "Resistance to taking of property by lawful authority of a public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -203,14 +349,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 183).",
     "punishment_new": "Imprisonment of either description up to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 218).",
     "explanation": "Penalizes resisting bailiffs or tax collectors carrying out lawful court attachments or property seizures. Renumbered from IPC Section 183.",
-    "tags": ["resisting attachment", "court bailiff", "property seizure", "fine revision"],
+    "tags": [
+      "resisting attachment",
+      "court bailiff",
+      "property seizure",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 218; IPC Section 183"
+    "source": "BNS Section 218; IPC Section 183",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-219",
-    "bns": ["219"],
-    "ipc": ["184"],
+    "bns": [
+      "219"
+    ],
+    "ipc": [
+      "184"
+    ],
     "title": "Obstructing sale of property offered for sale by authority of public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -219,14 +377,25 @@
     "punishment_old": "Imprisonment up to 1 month, or fine up to ₹500, or both (IPC Section 184).",
     "punishment_new": "Imprisonment of either description up to one month, or with fine which may extend to five thousand rupees, or with both (BNS Section 219).",
     "explanation": "Protects public revenue and judicial recovery auctions against disruptions and physical obstruction. Renumbered from IPC Section 184.",
-    "tags": ["obstructing auction", "revenue sale", "public auction"],
+    "tags": [
+      "obstructing auction",
+      "revenue sale",
+      "public auction"
+    ],
     "verified": false,
-    "source": "BNS Section 219; IPC Section 184"
+    "source": "BNS Section 219; IPC Section 184",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-220",
-    "bns": ["220"],
-    "ipc": ["185"],
+    "bns": [
+      "220"
+    ],
+    "ipc": [
+      "185"
+    ],
     "title": "Illegal purchase or bid for property offered for sale by authority of public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -235,14 +404,25 @@
     "punishment_old": "Imprisonment up to 1 month, or fine up to ₹200, or both (IPC Section 185).",
     "punishment_new": "Imprisonment of either description up to one month, or with fine which may extend to two thousand rupees, or with both (BNS Section 220).",
     "explanation": "Penalizes sham bidding and cartel rigging at court auctions by parties legally barred or having no intention to pay. Renumbered from IPC Section 185.",
-    "tags": ["auction rigging", "sham bid", "public auction fraud"],
+    "tags": [
+      "auction rigging",
+      "sham bid",
+      "public auction fraud"
+    ],
     "verified": false,
-    "source": "BNS Section 220; IPC Section 185"
+    "source": "BNS Section 220; IPC Section 185",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-221",
-    "bns": ["221"],
-    "ipc": ["186"],
+    "bns": [
+      "221"
+    ],
+    "ipc": [
+      "186"
+    ],
     "title": "Obstructing public servant in discharge of public functions",
     "chapter": "XIII",
     "change": "renumbered",
@@ -251,14 +431,26 @@
     "punishment_old": "Imprisonment up to 3 months, or fine up to ₹500, or both (IPC Section 186).",
     "punishment_new": "Imprisonment of either description up to three months, or with fine which may extend to five thousand rupees, or with both (BNS Section 221).",
     "explanation": "Core statutory shield penalizing physical or administrative obstruction of civil servants performing lawful duties, raising the maximum fine from ₹500 to ₹5,000. Renumbered from IPC Section 186.",
-    "tags": ["obstructing officer", "discharge of duty", "civil servant protection", "fine revision"],
+    "tags": [
+      "obstructing officer",
+      "discharge of duty",
+      "civil servant protection",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 221; IPC Section 186"
+    "source": "BNS Section 221; IPC Section 186",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-222",
-    "bns": ["222"],
-    "ipc": ["187"],
+    "bns": [
+      "222"
+    ],
+    "ipc": [
+      "187"
+    ],
     "title": "Omission to assist public servant when bound by law to give assistance",
     "chapter": "XIII",
     "change": "renumbered",
@@ -267,14 +459,26 @@
     "punishment_old": "General: up to 1 month or fine ₹200; Process/riot: up to 6 months or fine ₹500 (IPC Section 187).",
     "punishment_new": "General: up to 1 month or fine up to ₹2,500, or both; Legal process / riot suppression: up to 6 months or fine up to ₹5,000, or both (BNS Section 222).",
     "explanation": "Enforces civic duty to assist police and public officers in apprehending criminals or quelling riots when legally called upon. Renumbered from IPC Section 187.",
-    "tags": ["duty to assist", "assisting police", "riot assistance", "fine revision"],
+    "tags": [
+      "duty to assist",
+      "assisting police",
+      "riot assistance",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 222; IPC Section 187"
+    "source": "BNS Section 222; IPC Section 187",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-223",
-    "bns": ["223"],
-    "ipc": ["188"],
+    "bns": [
+      "223"
+    ],
+    "ipc": [
+      "188"
+    ],
     "title": "Disobedience to order duly promulgated by public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -283,14 +487,27 @@
     "punishment_old": "General: up to 1 month or fine ₹200; Endangering life/riot: up to 6 months or fine ₹1,000 (IPC Section 188).",
     "punishment_new": "General: simple imprisonment up to 1 month, or fine up to ₹2,500, or both; Endangering life/health/riot: imprisonment up to 6 months, or fine up to ₹5,000, or both (BNS Section 223).",
     "explanation": "Penalizes violating curfew, prohibitory assembly orders, or public health directives promulgated by district magistrates, raising statutory fine ceilings. Renumbered from IPC Section 188.",
-    "tags": ["curfew violation", "prohibitory order", "section 144", "public health order", "fine revision"],
+    "tags": [
+      "curfew violation",
+      "prohibitory order",
+      "section 144",
+      "public health order",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 223; IPC Section 188"
+    "source": "BNS Section 223; IPC Section 188",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-224",
-    "bns": ["224"],
-    "ipc": ["189"],
+    "bns": [
+      "224"
+    ],
+    "ipc": [
+      "189"
+    ],
     "title": "Threat of injury to public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -299,14 +516,25 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both (IPC Section 189).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 224).",
     "explanation": "Protects public officials against blackmail, physical threats, or harassment aimed at derailing official enforcement actions. Renumbered from IPC Section 189.",
-    "tags": ["threat to officer", "intimidation of official", "coercing public servant"],
+    "tags": [
+      "threat to officer",
+      "intimidation of official",
+      "coercing public servant"
+    ],
     "verified": false,
-    "source": "BNS Section 224; IPC Section 189"
+    "source": "BNS Section 224; IPC Section 189",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-225",
-    "bns": ["225"],
-    "ipc": ["190"],
+    "bns": [
+      "225"
+    ],
+    "ipc": [
+      "190"
+    ],
     "title": "Threat of injury to induce person to refrain from applying for protection to public servant",
     "chapter": "XIII",
     "change": "renumbered",
@@ -315,14 +543,25 @@
     "punishment_old": "Imprisonment of either description up to 1 year, or with fine, or with both (IPC Section 190).",
     "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both (BNS Section 225).",
     "explanation": "Guarantees citizen access to justice and administrative remedy by penalizing intimidation designed to prevent victims from approaching police or magistrates. Renumbered from IPC Section 190.",
-    "tags": ["witness intimidation", "access to justice", "preventing complaint"],
+    "tags": [
+      "witness intimidation",
+      "access to justice",
+      "preventing complaint"
+    ],
     "verified": false,
-    "source": "BNS Section 225; IPC Section 190"
+    "source": "BNS Section 225; IPC Section 190",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-226",
-    "bns": ["226"],
-    "ipc": ["None"],
+    "bns": [
+      "226"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Attempt to commit suicide to compel or restrain exercise of lawful power",
     "chapter": "XIII",
     "change": "new",
@@ -331,8 +570,18 @@
     "punishment_old": "Not specifically codified in IPC.",
     "punishment_new": "Simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service (BNS Section 226).",
     "explanation": "A major statutory innovation in the BNS. While ordinary suicide attempts are not penalized, Section 226 specifically criminalizes suicide attempts deployed as public blackmail (such as self-immolation or hunger strikes) to coerce or prevent public servants from executing lawful duties, including community service as an alternative sanction.",
-    "tags": ["new offence", "suicide attempt", "public servant coercion", "community service", "self-immolation", "landmark reform"],
+    "tags": [
+      "new offence",
+      "suicide attempt",
+      "public servant coercion",
+      "community service",
+      "self-immolation",
+      "landmark reform"
+    ],
     "verified": false,
-    "source": "BNS Section 226 (New Provision)"
+    "source": "BNS Section 226 (New Provision)",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

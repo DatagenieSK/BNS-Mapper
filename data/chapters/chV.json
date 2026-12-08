@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-63",
-    "bns": ["63"],
-    "ipc": ["375"],
+    "bns": [
+      "63"
+    ],
+    "ipc": [
+      "375"
+    ],
     "title": "Rape",
     "chapter": "V",
     "change": "modified",
@@ -11,14 +15,27 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 376.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 64.",
     "explanation": "Defines the offence of rape, retaining the expansive four-clause definition introduced post-2013 while placing Offences Against Women and Children prominently at the front of the code in Chapter V. The age of consent is maintained at 18 years.",
-    "tags": ["rape", "sexual offences", "women protection", "consent", "chapter v priority"],
+    "tags": [
+      "rape",
+      "sexual offences",
+      "women protection",
+      "consent",
+      "chapter v priority"
+    ],
     "verified": false,
-    "source": "BNS Section 63; IPC Section 375"
+    "source": "BNS Section 63; IPC Section 375",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-64",
-    "bns": ["64"],
-    "ipc": ["376"],
+    "bns": [
+      "64"
+    ],
+    "ipc": [
+      "376"
+    ],
     "title": "Punishment for rape",
     "chapter": "V",
     "change": "modified",
@@ -27,14 +44,27 @@
     "punishment_old": "Rigorous imprisonment not less than 10 years up to life, and fine; aggravated rape min 10 years to natural life.",
     "punishment_new": "Rigorous imprisonment not less than 10 years up to life, and fine; aggravated rape min 10 years to natural life; fine directed to victim's medical expenses and rehabilitation.",
     "explanation": "Provides mandatory baseline sentencing for rape and aggravated custodial rape. Specifically mandates that fines collected shall be just and reasonable to cover the victim's medical expenses and rehabilitation.",
-    "tags": ["rape punishment", "aggravated rape", "victim compensation", "mandatory minimum"],
+    "tags": [
+      "rape punishment",
+      "aggravated rape",
+      "victim compensation",
+      "mandatory minimum"
+    ],
     "verified": false,
-    "source": "BNS Section 64; IPC Section 376"
+    "source": "BNS Section 64; IPC Section 376",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-65",
-    "bns": ["65"],
-    "ipc": ["376", "376AB"],
+    "bns": [
+      "65"
+    ],
+    "ipc": [
+      "376",
+      "376AB"
+    ],
     "title": "Punishment for rape in certain cases",
     "chapter": "V",
     "change": "merged",
@@ -43,14 +73,27 @@
     "punishment_old": "Under 16: min 20 years to natural life; Under 12: min 20 years to natural life or death.",
     "punishment_new": "Under 16 (65(1)): min 20 years to natural life and fine; Under 12 (65(2)): min 20 years to natural life or death, with fine payable to victim.",
     "explanation": "Consolidates special child rape provisions (former IPC 376(3) and 376AB) into a single structured section with two severity tiers. Retains capital punishment for rape of girls under twelve years of age.",
-    "tags": ["child rape", "minor victim", "pocso alignment", "capital punishment", "mandatory minimum"],
+    "tags": [
+      "child rape",
+      "minor victim",
+      "pocso alignment",
+      "capital punishment",
+      "mandatory minimum"
+    ],
     "verified": false,
-    "source": "BNS Section 65; IPC Sections 376(3), 376AB"
+    "source": "BNS Section 65; IPC Sections 376(3), 376AB",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-66",
-    "bns": ["66"],
-    "ipc": ["376A"],
+    "bns": [
+      "66"
+    ],
+    "ipc": [
+      "376A"
+    ],
     "title": "Punishment for causing death or resulting in persistent vegetative state of victim",
     "chapter": "V",
     "change": "renumbered",
@@ -59,14 +102,26 @@
     "punishment_old": "Rigorous imprisonment not less than 20 years up to natural life, or with death.",
     "punishment_new": "Rigorous imprisonment not less than 20 years up to natural life, or with death.",
     "explanation": "Mandates life imprisonment (remainder of natural life) or the death penalty where rape results in death or a persistent vegetative state. Renumbered from IPC Section 376A without diluting penalty.",
-    "tags": ["fatal injury", "vegetative state", "capital punishment", "aggravated offence"],
+    "tags": [
+      "fatal injury",
+      "vegetative state",
+      "capital punishment",
+      "aggravated offence"
+    ],
     "verified": false,
-    "source": "BNS Section 66; IPC Section 376A"
+    "source": "BNS Section 66; IPC Section 376A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-67",
-    "bns": ["67"],
-    "ipc": ["376B"],
+    "bns": [
+      "67"
+    ],
+    "ipc": [
+      "376B"
+    ],
     "title": "Sexual intercourse by husband upon his wife during separation",
     "chapter": "V",
     "change": "renumbered",
@@ -75,14 +130,25 @@
     "punishment_old": "Imprisonment not less than 2 years but which may extend to 7 years, and fine.",
     "punishment_new": "Imprisonment not less than 2 years but which may extend to 7 years, and fine.",
     "explanation": "Punishes non-consensual sexual intercourse by a husband upon his separated wife during a decree of separation or customary separation. Renumbered from IPC Section 376B.",
-    "tags": ["marital separation", "non-consensual intercourse", "spousal protection"],
+    "tags": [
+      "marital separation",
+      "non-consensual intercourse",
+      "spousal protection"
+    ],
     "verified": false,
-    "source": "BNS Section 67; IPC Section 376B"
+    "source": "BNS Section 67; IPC Section 376B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-68",
-    "bns": ["68"],
-    "ipc": ["376C"],
+    "bns": [
+      "68"
+    ],
+    "ipc": [
+      "376C"
+    ],
     "title": "Sexual intercourse by a person in authority",
     "chapter": "V",
     "change": "modified",
@@ -91,14 +157,26 @@
     "punishment_old": "Rigorous imprisonment not less than 5 years but which may extend to 10 years, and fine.",
     "punishment_new": "Rigorous imprisonment not less than 5 years but which may extend to 10 years, and fine.",
     "explanation": "Penalizes custodial and fiduciary sexual exploitation where consent is vitiated through official power, hierarchical domination, or institutional oversight. Renumbered from IPC Section 376C with clarified language.",
-    "tags": ["custodial abuse", "fiduciary duty", "abuse of power", "authority"],
+    "tags": [
+      "custodial abuse",
+      "fiduciary duty",
+      "abuse of power",
+      "authority"
+    ],
     "verified": false,
-    "source": "BNS Section 68; IPC Section 376C"
+    "source": "BNS Section 68; IPC Section 376C",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-69",
-    "bns": ["69"],
-    "ipc": ["None"],
+    "bns": [
+      "69"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Sexual intercourse by employing deceitful means, etc.",
     "chapter": "V",
     "change": "new",
@@ -107,14 +185,29 @@
     "punishment_old": "Not codified as a distinct penal offence; litigated under rape (IPC 375/376) or cheating (IPC 417).",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "A major statutory innovation in the BNS addressing false promises of marriage and deceitful identity manipulation. It separates consensual relationships founded on bad-faith promises or disguised religious/personal identity from traditional violent rape, prescribing a targeted maximum penalty of ten years.",
-    "tags": ["new offence", "deceitful means", "promise of marriage", "suppression of identity", "landmark change"],
+    "tags": [
+      "new offence",
+      "deceitful means",
+      "promise of marriage",
+      "suppression of identity",
+      "landmark change"
+    ],
     "verified": false,
-    "source": "BNS Section 69 (New Provision)"
+    "source": "BNS Section 69 (New Provision)",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-70",
-    "bns": ["70"],
-    "ipc": ["376D", "376DA", "376DB"],
+    "bns": [
+      "70"
+    ],
+    "ipc": [
+      "376D",
+      "376DA",
+      "376DB"
+    ],
     "title": "Gang rape",
     "chapter": "V",
     "change": "merged",
@@ -123,14 +216,28 @@
     "punishment_old": "General: min 20 years to natural life; Under 16: natural life; Under 12: natural life or death.",
     "punishment_new": "General (70(1)): min 20 years to natural life and fine; Minor under 18 (70(2)): imprisonment for remainder of natural life and fine, or death.",
     "explanation": "Merges disparate IPC gang rape provisions into two cohesive tiers. Significantly, Section 70(2) expands capital punishment / natural life imprisonment to cover the gang rape of any minor female under eighteen years of age (raising the threshold from 12/16 under former IPC sections).",
-    "tags": ["gang rape", "minor victim", "under 18 threshold", "capital punishment", "joint liability", "major reform"],
+    "tags": [
+      "gang rape",
+      "minor victim",
+      "under 18 threshold",
+      "capital punishment",
+      "joint liability",
+      "major reform"
+    ],
     "verified": false,
-    "source": "BNS Section 70; IPC Sections 376D, 376DA, 376DB"
+    "source": "BNS Section 70; IPC Sections 376D, 376DA, 376DB",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-71",
-    "bns": ["71"],
-    "ipc": ["376E"],
+    "bns": [
+      "71"
+    ],
+    "ipc": [
+      "376E"
+    ],
     "title": "Punishment for repeat offenders",
     "chapter": "V",
     "change": "renumbered",
@@ -139,14 +246,26 @@
     "punishment_old": "Imprisonment for remainder of natural life, or death.",
     "punishment_new": "Imprisonment for remainder of natural life, or death.",
     "explanation": "Imposes mandatory life imprisonment (natural life) or capital punishment for habitual or recidivist offenders convicted of multiple severe sexual offences. Renumbered from IPC Section 376E.",
-    "tags": ["repeat offender", "recidivism", "natural life", "capital punishment"],
+    "tags": [
+      "repeat offender",
+      "recidivism",
+      "natural life",
+      "capital punishment"
+    ],
     "verified": false,
-    "source": "BNS Section 71; IPC Section 376E"
+    "source": "BNS Section 71; IPC Section 376E",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-72",
-    "bns": ["72"],
-    "ipc": ["228A"],
+    "bns": [
+      "72"
+    ],
+    "ipc": [
+      "228A"
+    ],
     "title": "Disclosure of identity of victim of certain offences, etc.",
     "chapter": "V",
     "change": "renumbered",
@@ -155,14 +274,26 @@
     "punishment_old": "Imprisonment of either description up to 2 years and fine.",
     "punishment_new": "Imprisonment of either description up to 2 years and fine.",
     "explanation": "Strictly prohibits disclosing the identity of victims of sexual crimes, shielding privacy and protecting dignity. Renumbered from IPC Section 228A and moved into Chapter V.",
-    "tags": ["victim privacy", "identity protection", "media restraint", "confidentiality"],
+    "tags": [
+      "victim privacy",
+      "identity protection",
+      "media restraint",
+      "confidentiality"
+    ],
     "verified": false,
-    "source": "BNS Section 72; IPC Section 228A"
+    "source": "BNS Section 72; IPC Section 228A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-73",
-    "bns": ["73"],
-    "ipc": ["228A"],
+    "bns": [
+      "73"
+    ],
+    "ipc": [
+      "228A"
+    ],
     "title": "Printing or publishing any matter relating to court proceedings without permission",
     "chapter": "V",
     "change": "split",
@@ -171,14 +302,26 @@
     "punishment_old": "Imprisonment up to 2 years and fine under IPC Section 228A(3).",
     "punishment_new": "Imprisonment of either description up to 2 years and fine.",
     "explanation": "Carved out from IPC Section 228A(3) into a dedicated standalone section penalizing unauthorized publication of in-camera or sensitive court proceedings relating to sexual assault cases.",
-    "tags": ["in-camera proceedings", "court reporting", "judicial contempt", "victim privacy"],
+    "tags": [
+      "in-camera proceedings",
+      "court reporting",
+      "judicial contempt",
+      "victim privacy"
+    ],
     "verified": false,
-    "source": "BNS Section 73; IPC Section 228A(3)"
+    "source": "BNS Section 73; IPC Section 228A(3)",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-74",
-    "bns": ["74"],
-    "ipc": ["354"],
+    "bns": [
+      "74"
+    ],
+    "ipc": [
+      "354"
+    ],
     "title": "Assault or use of criminal force to woman with intent to outrage her modesty",
     "chapter": "V",
     "change": "renumbered",
@@ -187,14 +330,25 @@
     "punishment_old": "Imprisonment not less than 1 year up to 5 years, and fine.",
     "punishment_new": "Imprisonment not less than 1 year up to 5 years, and fine.",
     "explanation": "Penalizes physical assault or criminal force targeted against a woman with intent to outrage her modesty. Renumbered from IPC Section 354.",
-    "tags": ["outraging modesty", "criminal force", "assault on woman"],
+    "tags": [
+      "outraging modesty",
+      "criminal force",
+      "assault on woman"
+    ],
     "verified": false,
-    "source": "BNS Section 74; IPC Section 354"
+    "source": "BNS Section 74; IPC Section 354",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-75",
-    "bns": ["75"],
-    "ipc": ["354A"],
+    "bns": [
+      "75"
+    ],
+    "ipc": [
+      "354A"
+    ],
     "title": "Sexual harassment",
     "chapter": "V",
     "change": "renumbered",
@@ -203,14 +357,26 @@
     "punishment_old": "Physical contact / demand / pornography: rigorous imprisonment up to 3 years or fine or both; sexually coloured remarks: imprisonment up to 1 year or fine or both.",
     "punishment_new": "Physical contact / demand / pornography: rigorous imprisonment up to 3 years or fine or both; sexually coloured remarks: imprisonment up to 1 year or fine or both.",
     "explanation": "Defines and punishes the four statutory forms of sexual harassment. Retains the two sentencing categories from IPC Section 354A.",
-    "tags": ["sexual harassment", "unwelcome advances", "workplace safety", "verbal harassment"],
+    "tags": [
+      "sexual harassment",
+      "unwelcome advances",
+      "workplace safety",
+      "verbal harassment"
+    ],
     "verified": false,
-    "source": "BNS Section 75; IPC Section 354A"
+    "source": "BNS Section 75; IPC Section 354A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-76",
-    "bns": ["76"],
-    "ipc": ["354B"],
+    "bns": [
+      "76"
+    ],
+    "ipc": [
+      "354B"
+    ],
     "title": "Assault or use of criminal force to woman with intent to disrobe",
     "chapter": "V",
     "change": "renumbered",
@@ -219,14 +385,26 @@
     "punishment_old": "Imprisonment not less than 3 years but which may extend to 7 years, and fine.",
     "punishment_new": "Imprisonment not less than 3 years but which may extend to 7 years, and fine.",
     "explanation": "Criminalizes acts of stripping, disrobing, or compelling a woman to be naked in public or private. Renumbered from IPC Section 354B.",
-    "tags": ["disrobing", "compelling nakedness", "grave assault", "modesty"],
+    "tags": [
+      "disrobing",
+      "compelling nakedness",
+      "grave assault",
+      "modesty"
+    ],
     "verified": false,
-    "source": "BNS Section 76; IPC Section 354B"
+    "source": "BNS Section 76; IPC Section 354B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-77",
-    "bns": ["77"],
-    "ipc": ["354C"],
+    "bns": [
+      "77"
+    ],
+    "ipc": [
+      "354C"
+    ],
     "title": "Voyeurism",
     "chapter": "V",
     "change": "renumbered",
@@ -235,14 +413,26 @@
     "punishment_old": "First conviction: imprisonment 1 to 3 years and fine; second or subsequent conviction: imprisonment 3 to 7 years and fine.",
     "punishment_new": "First conviction: imprisonment 1 to 3 years and fine; second or subsequent conviction: imprisonment 3 to 7 years and fine.",
     "explanation": "Penalizes surreptitious recording, surveillance, or digital distribution of intimate private acts where privacy is reasonably expected. Renumbered from IPC Section 354C.",
-    "tags": ["voyeurism", "privacy violation", "digital surveillance", "intimate images"],
+    "tags": [
+      "voyeurism",
+      "privacy violation",
+      "digital surveillance",
+      "intimate images"
+    ],
     "verified": false,
-    "source": "BNS Section 77; IPC Section 354C"
+    "source": "BNS Section 77; IPC Section 354C",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-78",
-    "bns": ["78"],
-    "ipc": ["354D"],
+    "bns": [
+      "78"
+    ],
+    "ipc": [
+      "354D"
+    ],
     "title": "Stalking",
     "chapter": "V",
     "change": "renumbered",
@@ -251,14 +441,26 @@
     "punishment_old": "First conviction: imprisonment up to 3 years and fine; second or subsequent conviction: imprisonment up to 5 years and fine.",
     "punishment_new": "First conviction: imprisonment up to 3 years and fine; second or subsequent conviction: imprisonment up to 5 years and fine.",
     "explanation": "Covers physical following as well as cyberstalking and online surveillance of a woman despite expressed disinterest. Renumbered from IPC Section 354D.",
-    "tags": ["stalking", "cyberstalking", "electronic monitoring", "harassment"],
+    "tags": [
+      "stalking",
+      "cyberstalking",
+      "electronic monitoring",
+      "harassment"
+    ],
     "verified": false,
-    "source": "BNS Section 78; IPC Section 354D"
+    "source": "BNS Section 78; IPC Section 354D",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-79",
-    "bns": ["79"],
-    "ipc": ["509"],
+    "bns": [
+      "79"
+    ],
+    "ipc": [
+      "509"
+    ],
     "title": "Word, gesture or act intended to insult the modesty of a woman",
     "chapter": "V",
     "change": "renumbered",
@@ -267,14 +469,26 @@
     "punishment_old": "Simple imprisonment for a term which may extend to 3 years, and with fine.",
     "punishment_new": "Simple imprisonment for a term which may extend to 3 years, and with fine.",
     "explanation": "Penalizes verbal abuse, obscene gestures, lewd gestures, and intrusions upon privacy intended to insult female modesty. Renumbered from IPC Section 509 and moved into Chapter V.",
-    "tags": ["insulting modesty", "verbal harassment", "obscene gestures", "privacy intrusion"],
+    "tags": [
+      "insulting modesty",
+      "verbal harassment",
+      "obscene gestures",
+      "privacy intrusion"
+    ],
     "verified": false,
-    "source": "BNS Section 79; IPC Section 509"
+    "source": "BNS Section 79; IPC Section 509",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-80",
-    "bns": ["80"],
-    "ipc": ["304B"],
+    "bns": [
+      "80"
+    ],
+    "ipc": [
+      "304B"
+    ],
     "title": "Dowry death",
     "chapter": "V",
     "change": "renumbered",
@@ -283,14 +497,26 @@
     "punishment_old": "Imprisonment for a term which shall not be less than 7 years but which may extend to imprisonment for life.",
     "punishment_new": "Imprisonment for a term which shall not be less than 7 years but which may extend to imprisonment for life.",
     "explanation": "Maintains the 7-year statutory window and cruelty presumption for dowry deaths. Renumbered from IPC Section 304B directly into Chapter V under marriage-related offences.",
-    "tags": ["dowry death", "marriage offences", "seven years presumption", "mandatory minimum"],
+    "tags": [
+      "dowry death",
+      "marriage offences",
+      "seven years presumption",
+      "mandatory minimum"
+    ],
     "verified": false,
-    "source": "BNS Section 80; IPC Section 304B"
+    "source": "BNS Section 80; IPC Section 304B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-81",
-    "bns": ["81"],
-    "ipc": ["493"],
+    "bns": [
+      "81"
+    ],
+    "ipc": [
+      "493"
+    ],
     "title": "Cohabitation caused by a man deceitfully inducing a belief of lawful marriage",
     "chapter": "V",
     "change": "renumbered",
@@ -299,14 +525,26 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Penalizes deceitfully misleading a woman into believing she is legally married so as to induce cohabitation or sexual relations. Renumbered from IPC Section 493.",
-    "tags": ["mock marriage", "fraudulent inducement", "cohabitation deceit"],
+    "tags": [
+      "mock marriage",
+      "fraudulent inducement",
+      "cohabitation deceit"
+    ],
     "verified": false,
-    "source": "BNS Section 81; IPC Section 493"
+    "source": "BNS Section 81; IPC Section 493",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-82",
-    "bns": ["82"],
-    "ipc": ["494", "495"],
+    "bns": [
+      "82"
+    ],
+    "ipc": [
+      "494",
+      "495"
+    ],
     "title": "Marrying again during lifetime of husband or wife",
     "chapter": "V",
     "change": "merged",
@@ -315,14 +553,26 @@
     "punishment_old": "Standard bigamy (IPC 494): up to 7 years and fine; with concealment (IPC 495): up to 10 years and fine.",
     "punishment_new": "Standard bigamy (82(1)): imprisonment up to 7 years and fine; with concealment (82(2)): imprisonment up to 10 years and fine.",
     "explanation": "Merges IPC Sections 494 and 495 into a single cohesive bigamy section with two subsections distinguishing open bigamous remarriage from fraudulent bigamy involving concealment.",
-    "tags": ["bigamy", "void marriage", "concealment of marriage", "monogamy"],
+    "tags": [
+      "bigamy",
+      "void marriage",
+      "concealment of marriage",
+      "monogamy"
+    ],
     "verified": false,
-    "source": "BNS Section 82; IPC Sections 494, 495"
+    "source": "BNS Section 82; IPC Sections 494, 495",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-83",
-    "bns": ["83"],
-    "ipc": ["496"],
+    "bns": [
+      "83"
+    ],
+    "ipc": [
+      "496"
+    ],
     "title": "Marriage ceremony fraudulently gone through without lawful marriage",
     "chapter": "V",
     "change": "renumbered",
@@ -331,14 +581,25 @@
     "punishment_old": "Imprisonment of either description up to 7 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 7 years, and fine.",
     "explanation": "Penalizes mock, bogus, or legally invalid marriage ceremonies performed dishonestly with fraudulent intent. Renumbered from IPC Section 496.",
-    "tags": ["fraudulent marriage", "mock ceremony", "matrimonial fraud"],
+    "tags": [
+      "fraudulent marriage",
+      "mock ceremony",
+      "matrimonial fraud"
+    ],
     "verified": false,
-    "source": "BNS Section 83; IPC Section 496"
+    "source": "BNS Section 83; IPC Section 496",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-84",
-    "bns": ["84"],
-    "ipc": ["498"],
+    "bns": [
+      "84"
+    ],
+    "ipc": [
+      "498"
+    ],
     "title": "Enticing or taking away or detaining with criminal intent a married woman",
     "chapter": "V",
     "change": "renumbered",
@@ -347,14 +608,25 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "explanation": "Penalizes enticing, abducting, or detaining a married woman for the purpose of illicit intercourse. Renumbered from IPC Section 498.",
-    "tags": ["enticement", "detaining married woman", "illicit intercourse"],
+    "tags": [
+      "enticement",
+      "detaining married woman",
+      "illicit intercourse"
+    ],
     "verified": false,
-    "source": "BNS Section 84; IPC Section 498"
+    "source": "BNS Section 84; IPC Section 498",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-85",
-    "bns": ["85"],
-    "ipc": ["498A"],
+    "bns": [
+      "85"
+    ],
+    "ipc": [
+      "498A"
+    ],
     "title": "Husband or relative of husband of a woman subjecting her to cruelty",
     "chapter": "V",
     "change": "split",
@@ -363,14 +635,26 @@
     "punishment_old": "Imprisonment for a term which may extend to 3 years and fine.",
     "punishment_new": "Imprisonment for a term which may extend to 3 years and fine.",
     "explanation": "Preserves the criminal sanction against matrimonial cruelty by a husband or his relatives. In the BNS, the substantive offence is codified in Section 85, while the definition of cruelty is split into dedicated Section 86.",
-    "tags": ["matrimonial cruelty", "domestic abuse", "498a equivalent", "dowry harassment"],
+    "tags": [
+      "matrimonial cruelty",
+      "domestic abuse",
+      "498a equivalent",
+      "dowry harassment"
+    ],
     "verified": false,
-    "source": "BNS Section 85; IPC Section 498A"
+    "source": "BNS Section 85; IPC Section 498A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-86",
-    "bns": ["86"],
-    "ipc": ["498A"],
+    "bns": [
+      "86"
+    ],
+    "ipc": [
+      "498A"
+    ],
     "title": "Cruelty defined",
     "chapter": "V",
     "change": "split",
@@ -379,14 +663,26 @@
     "punishment_old": "Definition clause forming part of IPC Section 498A.",
     "punishment_new": "Definitional provision governing Section 85.",
     "explanation": "Elevates the Explanation clause of former IPC Section 498A into a dedicated statutory section defining both physical/mental cruelty and unlawful dowry coercion.",
-    "tags": ["cruelty definition", "mental cruelty", "harassment", "statutory definition"],
+    "tags": [
+      "cruelty definition",
+      "mental cruelty",
+      "harassment",
+      "statutory definition"
+    ],
     "verified": false,
-    "source": "BNS Section 86; IPC Section 498A Explanation"
+    "source": "BNS Section 86; IPC Section 498A Explanation",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-87",
-    "bns": ["87"],
-    "ipc": ["366"],
+    "bns": [
+      "87"
+    ],
+    "ipc": [
+      "366"
+    ],
     "title": "Kidnapping, abducting or inducing woman to compel her marriage, etc.",
     "chapter": "V",
     "change": "renumbered",
@@ -395,14 +691,26 @@
     "punishment_old": "Imprisonment of either description up to 10 years and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years and fine.",
     "explanation": "Penalizes kidnapping or abduction executed to coerce a woman into involuntary marriage or forced sexual intercourse. Renumbered from IPC Section 366.",
-    "tags": ["kidnapping", "abduction", "forced marriage", "coerced marriage"],
+    "tags": [
+      "kidnapping",
+      "abduction",
+      "forced marriage",
+      "coerced marriage"
+    ],
     "verified": false,
-    "source": "BNS Section 87; IPC Section 366"
+    "source": "BNS Section 87; IPC Section 366",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-88",
-    "bns": ["88"],
-    "ipc": ["312"],
+    "bns": [
+      "88"
+    ],
+    "ipc": [
+      "312"
+    ],
     "title": "Causing miscarriage",
     "chapter": "V",
     "change": "renumbered",
@@ -411,14 +719,26 @@
     "punishment_old": "Imprisonment up to 3 years or fine or both; if woman is quick with child, up to 7 years and fine.",
     "punishment_new": "Imprisonment up to 3 years or fine or both; if woman is quick with child, up to 7 years and fine.",
     "explanation": "Criminalizes non-therapeutic miscarriage not performed in good faith to save the mother's life. Renumbered from IPC Section 312.",
-    "tags": ["miscarriage", "foetal protection", "quick with child", "medical exception"],
+    "tags": [
+      "miscarriage",
+      "foetal protection",
+      "quick with child",
+      "medical exception"
+    ],
     "verified": false,
-    "source": "BNS Section 88; IPC Section 312"
+    "source": "BNS Section 88; IPC Section 312",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-89",
-    "bns": ["89"],
-    "ipc": ["313"],
+    "bns": [
+      "89"
+    ],
+    "ipc": [
+      "313"
+    ],
     "title": "Causing miscarriage without woman's consent",
     "chapter": "V",
     "change": "renumbered",
@@ -427,14 +747,25 @@
     "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
     "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
     "explanation": "Penalizes forcing or administering an abortion upon a woman without her free consent, subjecting the offender to life imprisonment. Renumbered from IPC Section 313.",
-    "tags": ["forced miscarriage", "without consent", "life imprisonment"],
+    "tags": [
+      "forced miscarriage",
+      "without consent",
+      "life imprisonment"
+    ],
     "verified": false,
-    "source": "BNS Section 89; IPC Section 313"
+    "source": "BNS Section 89; IPC Section 313",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-90",
-    "bns": ["90"],
-    "ipc": ["314"],
+    "bns": [
+      "90"
+    ],
+    "ipc": [
+      "314"
+    ],
     "title": "Death caused by act done with intent to cause miscarriage",
     "chapter": "V",
     "change": "renumbered",
@@ -443,14 +774,25 @@
     "punishment_old": "With consent: imprisonment up to 10 years and fine; without consent: imprisonment for life, or up to 10 years and fine.",
     "punishment_new": "With consent: imprisonment up to 10 years and fine; without consent: imprisonment for life, or up to 10 years and fine.",
     "explanation": "Imposes severe punishment when an illegal abortion causes the death of the pregnant mother, with life imprisonment mandated if performed without her consent. Renumbered from IPC Section 314.",
-    "tags": ["maternal death", "fatal miscarriage", "unconsented abortion"],
+    "tags": [
+      "maternal death",
+      "fatal miscarriage",
+      "unconsented abortion"
+    ],
     "verified": false,
-    "source": "BNS Section 90; IPC Section 314"
+    "source": "BNS Section 90; IPC Section 314",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-91",
-    "bns": ["91"],
-    "ipc": ["315"],
+    "bns": [
+      "91"
+    ],
+    "ipc": [
+      "315"
+    ],
     "title": "Act done with intent to prevent child being born alive or to cause it to die after birth",
     "chapter": "V",
     "change": "renumbered",
@@ -459,14 +801,26 @@
     "punishment_old": "Imprisonment of either description up to 10 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 10 years, or with fine, or with both.",
     "explanation": "Protects unborn infants from acts intended to prevent live birth or cause neonatal death, with exceptions strictly limited to bona fide maternal lifesaving interventions. Renumbered from IPC Section 315.",
-    "tags": ["child destruction", "infanticide prevention", "born alive", "foetal protection"],
+    "tags": [
+      "child destruction",
+      "infanticide prevention",
+      "born alive",
+      "foetal protection"
+    ],
     "verified": false,
-    "source": "BNS Section 91; IPC Section 315"
+    "source": "BNS Section 91; IPC Section 315",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-92",
-    "bns": ["92"],
-    "ipc": ["316"],
+    "bns": [
+      "92"
+    ],
+    "ipc": [
+      "316"
+    ],
     "title": "Causing death of quick unborn child by act amounting to culpable homicide",
     "chapter": "V",
     "change": "renumbered",
@@ -475,14 +829,25 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Punishes acts that would amount to culpable homicide if the mother died, where the act instead terminates the life of a quick unborn foetus. Renumbered from IPC Section 316.",
-    "tags": ["quick unborn child", "culpable homicide", "foeticide"],
+    "tags": [
+      "quick unborn child",
+      "culpable homicide",
+      "foeticide"
+    ],
     "verified": false,
-    "source": "BNS Section 92; IPC Section 316"
+    "source": "BNS Section 92; IPC Section 316",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-93",
-    "bns": ["93"],
-    "ipc": ["317"],
+    "bns": [
+      "93"
+    ],
+    "ipc": [
+      "317"
+    ],
     "title": "Exposure and abandonment of child under twelve years by parent or person having care of it",
     "chapter": "V",
     "change": "renumbered",
@@ -491,14 +856,26 @@
     "punishment_old": "Imprisonment of either description up to 7 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 7 years, or with fine, or with both.",
     "explanation": "Penalizes parents or guardians who desert or expose children under twelve years of age with intent to abandon them completely. Renumbered from IPC Section 317.",
-    "tags": ["child abandonment", "parental duty", "endangering child", "child protection"],
+    "tags": [
+      "child abandonment",
+      "parental duty",
+      "endangering child",
+      "child protection"
+    ],
     "verified": false,
-    "source": "BNS Section 93; IPC Section 317"
+    "source": "BNS Section 93; IPC Section 317",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-94",
-    "bns": ["94"],
-    "ipc": ["318"],
+    "bns": [
+      "94"
+    ],
+    "ipc": [
+      "318"
+    ],
     "title": "Concealment of birth by secret disposal of dead body",
     "chapter": "V",
     "change": "renumbered",
@@ -507,14 +884,25 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
     "explanation": "Penalizes secret disposal or burial of a deceased infant's body with the intent to hide its birth. Renumbered from IPC Section 318.",
-    "tags": ["concealment of birth", "secret burial", "neonatal disposal"],
+    "tags": [
+      "concealment of birth",
+      "secret burial",
+      "neonatal disposal"
+    ],
     "verified": false,
-    "source": "BNS Section 94; IPC Section 318"
+    "source": "BNS Section 94; IPC Section 318",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-95",
-    "bns": ["95"],
-    "ipc": ["None"],
+    "bns": [
+      "95"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Hiring, employing or engaging a child to commit an offence",
     "chapter": "V",
     "change": "new",
@@ -523,14 +911,27 @@
     "punishment_old": "Not specifically codified in IPC as a standalone offence.",
     "punishment_new": "Rigorous/simple imprisonment not less than 3 years but up to 10 years and fine; plus punishment for the substantive offence as if committed by the adult himself.",
     "explanation": "A pioneering child protection provision introduced in the BNS directly criminalizing adults who hire, engage, or exploit children to execute crimes or engage in sexual exploitation/child pornography. The adult faces severe minimum sentences and double liability as the principal offender.",
-    "tags": ["new offence", "child exploitation", "child labour in crime", "child pornography", "landmark change"],
+    "tags": [
+      "new offence",
+      "child exploitation",
+      "child labour in crime",
+      "child pornography",
+      "landmark change"
+    ],
     "verified": false,
-    "source": "BNS Section 95 (New Provision)"
+    "source": "BNS Section 95 (New Provision)",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-96",
-    "bns": ["96"],
-    "ipc": ["366A"],
+    "bns": [
+      "96"
+    ],
+    "ipc": [
+      "366A"
+    ],
     "title": "Procuration of child",
     "chapter": "V",
     "change": "modified",
@@ -539,14 +940,26 @@
     "punishment_old": "Imprisonment up to 10 years and fine.",
     "punishment_new": "Imprisonment up to 10 years and fine.",
     "explanation": "Modifies former IPC Section 366A by replacing gender-restricted 'minor girl' with the gender-neutral term 'child' (under eighteen years of age), providing universal protection to all minors against sexual procuration.",
-    "tags": ["procuration", "child protection", "gender neutral", "anti-trafficking"],
+    "tags": [
+      "procuration",
+      "child protection",
+      "gender neutral",
+      "anti-trafficking"
+    ],
     "verified": false,
-    "source": "BNS Section 96; IPC Section 366A"
+    "source": "BNS Section 96; IPC Section 366A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-97",
-    "bns": ["97"],
-    "ipc": ["366B"],
+    "bns": [
+      "97"
+    ],
+    "ipc": [
+      "366B"
+    ],
     "title": "Importation of child from foreign country",
     "chapter": "V",
     "change": "modified",
@@ -555,14 +968,26 @@
     "punishment_old": "Imprisonment up to 10 years and fine (applied to girl under 21).",
     "punishment_new": "Imprisonment up to 10 years and fine (standardized to child under 18 years).",
     "explanation": "Standardizes the age threshold to 'child' (under eighteen years of age) and extends gender-neutral coverage against international trafficking for sexual exploitation. Modified from IPC Section 366B.",
-    "tags": ["cross-border trafficking", "child import", "anti-trafficking", "gender neutral"],
+    "tags": [
+      "cross-border trafficking",
+      "child import",
+      "anti-trafficking",
+      "gender neutral"
+    ],
     "verified": false,
-    "source": "BNS Section 97; IPC Section 366B"
+    "source": "BNS Section 97; IPC Section 366B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-98",
-    "bns": ["98"],
-    "ipc": ["372"],
+    "bns": [
+      "98"
+    ],
+    "ipc": [
+      "372"
+    ],
     "title": "Selling child for purposes of prostitution, etc.",
     "chapter": "V",
     "change": "modified",
@@ -571,14 +996,26 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Penalizes selling or hiring children for prostitution or immoral exploitation, with statutory presumptions regarding possession. Modified from IPC Section 372 using unified 'child' nomenclature.",
-    "tags": ["child selling", "prostitution trafficking", "anti-trafficking", "child protection"],
+    "tags": [
+      "child selling",
+      "prostitution trafficking",
+      "anti-trafficking",
+      "child protection"
+    ],
     "verified": false,
-    "source": "BNS Section 98; IPC Section 372"
+    "source": "BNS Section 98; IPC Section 372",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-99",
-    "bns": ["99"],
-    "ipc": ["373"],
+    "bns": [
+      "99"
+    ],
+    "ipc": [
+      "373"
+    ],
     "title": "Buying child for purposes of prostitution, etc.",
     "chapter": "V",
     "change": "modified",
@@ -587,8 +1024,16 @@
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
     "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
     "explanation": "Penalizes purchasing, hiring, or taking custody of any child for prostitution or unlawful sexual exploitation, maintaining strict presumptions against brothel keepers. Modified from IPC Section 373.",
-    "tags": ["child buying", "prostitution demand", "anti-trafficking", "child custody"],
+    "tags": [
+      "child buying",
+      "prostitution demand",
+      "anti-trafficking",
+      "child custody"
+    ],
     "verified": false,
-    "source": "BNS Section 99; IPC Section 373"
+    "source": "BNS Section 99; IPC Section 373",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

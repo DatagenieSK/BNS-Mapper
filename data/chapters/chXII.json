@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-198",
-    "bns": ["198"],
-    "ipc": ["166"],
+    "bns": [
+      "198"
+    ],
+    "ipc": [
+      "166"
+    ],
     "title": "Public servant disobeying law, with intent to cause injury to any person",
     "chapter": "XII",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "Simple imprisonment up to 1 year, or with fine, or with both (IPC Section 166).",
     "punishment_new": "Simple imprisonment up to one year, or with fine, or with both (BNS Section 198).",
     "explanation": "Holds public servants criminally accountable for deliberate statutory disobedience calculated to cause injury to citizens. Renumbered from IPC Section 166.",
-    "tags": ["public servant", "disobeying law", "official misconduct", "causing injury"],
+    "tags": [
+      "public servant",
+      "disobeying law",
+      "official misconduct",
+      "causing injury"
+    ],
     "verified": false,
-    "source": "BNS Section 198; IPC Section 166"
+    "source": "BNS Section 198; IPC Section 166",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-199",
-    "bns": ["199"],
-    "ipc": ["166A"],
+    "bns": [
+      "199"
+    ],
+    "ipc": [
+      "166A"
+    ],
     "title": "Public servant disobeying direction under law",
     "chapter": "XII",
     "change": "renumbered",
@@ -27,14 +43,26 @@
     "punishment_old": "Rigorous imprisonment not less than 6 months up to 2 years, and fine (IPC Section 166A).",
     "punishment_new": "Rigorous imprisonment for a term not less than six months but which may extend to two years, and fine (BNS Section 199).",
     "explanation": "Strict compliance mandate for police officers penalizing refusal to register FIRs in sexual crimes or harassing vulnerable witnesses during investigations. Renumbered from IPC Section 166A.",
-    "tags": ["refusal to register fir", "police misconduct", "mandatory fir", "investigation breach"],
+    "tags": [
+      "refusal to register fir",
+      "police misconduct",
+      "mandatory fir",
+      "investigation breach"
+    ],
     "verified": false,
-    "source": "BNS Section 199; IPC Section 166A"
+    "source": "BNS Section 199; IPC Section 166A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-200",
-    "bns": ["200"],
-    "ipc": ["166B"],
+    "bns": [
+      "200"
+    ],
+    "ipc": [
+      "166B"
+    ],
     "title": "Punishment for non-treatment of victim",
     "chapter": "XII",
     "change": "renumbered",
@@ -43,14 +71,26 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both (IPC Section 166B).",
     "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both (BNS Section 200).",
     "explanation": "Mandates immediate free emergency medical treatment for rape and acid attack victims across all private and government hospitals, penalizing hospital non-compliance. Renumbered from IPC Section 166B.",
-    "tags": ["hospital duty", "medical emergency", "free first aid", "victim treatment"],
+    "tags": [
+      "hospital duty",
+      "medical emergency",
+      "free first aid",
+      "victim treatment"
+    ],
     "verified": false,
-    "source": "BNS Section 200; IPC Section 166B"
+    "source": "BNS Section 200; IPC Section 166B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-201",
-    "bns": ["201"],
-    "ipc": ["167"],
+    "bns": [
+      "201"
+    ],
+    "ipc": [
+      "167"
+    ],
     "title": "Public servant framing an incorrect document with intent to cause injury",
     "chapter": "XII",
     "change": "renumbered",
@@ -59,14 +99,26 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 167).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 201).",
     "explanation": "Penalizes falsification or manipulative translation of official government documents or electronic records by civil servants to cause citizen detriment. Renumbered from IPC Section 167.",
-    "tags": ["false record", "document falsification", "public servant fraud", "electronic record"],
+    "tags": [
+      "false record",
+      "document falsification",
+      "public servant fraud",
+      "electronic record"
+    ],
     "verified": false,
-    "source": "BNS Section 201; IPC Section 167"
+    "source": "BNS Section 201; IPC Section 167",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-202",
-    "bns": ["202"],
-    "ipc": ["168"],
+    "bns": [
+      "202"
+    ],
+    "ipc": [
+      "168"
+    ],
     "title": "Public servant unlawfully engaging in trade",
     "chapter": "XII",
     "change": "renumbered",
@@ -75,14 +127,26 @@
     "punishment_old": "Simple imprisonment up to 1 year, or fine, or both (IPC Section 168).",
     "punishment_new": "Simple imprisonment for a term which may extend to one year, or with fine, or with both (BNS Section 202).",
     "explanation": "Prevents conflict of interest by penalizing government servants who operate private commercial businesses in violation of service conditions. Renumbered from IPC Section 168.",
-    "tags": ["conflict of interest", "unlawful trade", "service rules", "public servant"],
+    "tags": [
+      "conflict of interest",
+      "unlawful trade",
+      "service rules",
+      "public servant"
+    ],
     "verified": false,
-    "source": "BNS Section 202; IPC Section 168"
+    "source": "BNS Section 202; IPC Section 168",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-203",
-    "bns": ["203"],
-    "ipc": ["169"],
+    "bns": [
+      "203"
+    ],
+    "ipc": [
+      "169"
+    ],
     "title": "Public servant unlawfully buying or bidding for property",
     "chapter": "XII",
     "change": "renumbered",
@@ -91,14 +155,25 @@
     "punishment_old": "Simple imprisonment up to 2 years, or fine, or both, and property confiscated (IPC Section 169).",
     "punishment_new": "Simple imprisonment up to two years, or with fine, or with both, and property confiscated (BNS Section 203).",
     "explanation": "Prohibits public officials from purchasing or bidding for state-auctioned or distressed property under their official control, mandating forfeiture of purchased assets. Renumbered from IPC Section 169.",
-    "tags": ["public auction", "bidding fraud", "confiscation of property"],
+    "tags": [
+      "public auction",
+      "bidding fraud",
+      "confiscation of property"
+    ],
     "verified": false,
-    "source": "BNS Section 203; IPC Section 169"
+    "source": "BNS Section 203; IPC Section 169",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-204",
-    "bns": ["204"],
-    "ipc": ["170"],
+    "bns": [
+      "204"
+    ],
+    "ipc": [
+      "170"
+    ],
     "title": "Personating a public servant",
     "chapter": "XII",
     "change": "renumbered",
@@ -107,14 +182,26 @@
     "punishment_old": "Imprisonment of either description up to 2 years, or fine, or both (IPC Section 170).",
     "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 204).",
     "explanation": "Penalizes impersonating police, tax, or administrative officers and attempting to exercise official authority. Renumbered from IPC Section 170.",
-    "tags": ["impersonating officer", "fake official", "personation", "colour of office"],
+    "tags": [
+      "impersonating officer",
+      "fake official",
+      "personation",
+      "colour of office"
+    ],
     "verified": false,
-    "source": "BNS Section 204; IPC Section 170"
+    "source": "BNS Section 204; IPC Section 170",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-205",
-    "bns": ["205"],
-    "ipc": ["171"],
+    "bns": [
+      "205"
+    ],
+    "ipc": [
+      "171"
+    ],
     "title": "Wearing garb or carrying token used by public servant with fraudulent intent",
     "chapter": "XII",
     "change": "renumbered",
@@ -123,8 +210,16 @@
     "punishment_old": "Imprisonment up to 3 months, or fine up to ₹200, or both (IPC Section 171).",
     "punishment_new": "Imprisonment of either description up to three months, or with fine which may extend to five thousand rupees, or with both (BNS Section 205).",
     "explanation": "Penalizes civilians sporting official police, military, or civil badges, caps, or uniforms to deceive the public, increasing the maximum fine twenty-five-fold from ₹200 to ₹5,000. Renumbered from IPC Section 171.",
-    "tags": ["fake uniform", "official badge", "fraudulent token", "fine revision"],
+    "tags": [
+      "fake uniform",
+      "official badge",
+      "fraudulent token",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 205; IPC Section 171"
+    "source": "BNS Section 205; IPC Section 171",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

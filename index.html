@@ -29,6 +29,11 @@
   <link rel="apple-touch-icon" href="./assets/favicon.svg" />
   <link rel="manifest" href="./manifest.json" />
 
+  <!-- Google Fonts: Noto Sans Devanagari & Noto Sans Bengali with font-display: swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" />
+
   <!-- Stylesheets -->
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/main.css" />
@@ -110,7 +115,7 @@
       <line x1="12" y1="9" x2="12" y2="13"/>
       <line x1="12" y1="17" x2="12.01" y2="17"/>
     </svg>
-    <span>Sample data &mdash; verify against the official gazette before relying on it for legal proceedings.</span>
+    <span data-i18n="disclaimer_banner">Sample data &mdash; verify against the official gazette before relying on it for legal proceedings.</span>
   </aside>
 
   <!-- Site Header -->
@@ -168,17 +173,25 @@
 
       <!-- Desktop Navigation -->
       <nav class="header-nav" aria-label="Main Navigation">
-        <a href="#/" class="nav-link active" data-route-link>Search</a>
-        <a href="#/chapters" class="nav-link" data-route-link>Chapters</a>
-        <a href="#/whats-new" class="nav-link" data-route-link>What's New</a>
-        <a href="#/coverage" class="nav-link" data-route-link>Coverage</a>
-        <a href="#/quiz" class="nav-link" data-route-link>Quiz Mode</a>
-        <a href="#/compare" class="nav-link" data-route-link>Compare</a>
-        <a href="#/bookmarks" class="nav-link" data-route-link>My Sections</a>
+        <a href="#/" class="nav-link active" data-route-link data-i18n="nav_search">Search</a>
+        <a href="#/chapters" class="nav-link" data-route-link data-i18n="nav_chapters">Chapters</a>
+        <a href="#/punishments" class="nav-link" data-route-link data-i18n="nav_punishments">Punishments</a>
+        <a href="#/cases" class="nav-link" data-route-link data-i18n="nav_cases">Cases</a>
+        <a href="#/glossary" class="nav-link" data-route-link data-i18n="nav_glossary">Glossary</a>
+        <a href="#/whats-new" class="nav-link" data-route-link data-i18n="nav_whats_new">What's New</a>
+        <a href="#/coverage" class="nav-link" data-route-link data-i18n="nav_coverage">Coverage</a>
+        <a href="#/quiz" class="nav-link" data-route-link data-i18n="nav_quiz">Quiz Mode</a>
+        <a href="#/compare" class="nav-link" data-route-link data-i18n="nav_compare">Compare</a>
+        <a href="#/bookmarks" class="nav-link" data-route-link data-i18n="nav_bookmarks">My Sections</a>
       </nav>
 
       <!-- Header Action Controls -->
       <div class="header-actions">
+        <select id="ui-lang-select" class="ui-lang-select" aria-label="Interface language">
+          <option value="en">EN</option>
+          <option value="hi">हिन्दी</option>
+          <option value="bn">বাংলা</option>
+        </select>
         <!-- Command Palette Trigger Button -->
         <button
           type="button"
@@ -265,6 +278,12 @@
         <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
       </svg>
       <span>Chapters</span>
+    </a>
+    <a href="#/punishments" class="bottom-nav-item" data-route-link aria-label="Punishment Explorer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 3v18M3 7l9-4 9 4M5 12h14"/>
+      </svg>
+      <span>Penalties</span>
     </a>
     <a href="#/quiz" class="bottom-nav-item" data-route-link aria-label="Practice Quiz">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">

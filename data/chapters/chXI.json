@@ -1,8 +1,16 @@
 [
   {
     "id": "bns-189",
-    "bns": ["189"],
-    "ipc": ["141", "142", "143", "144", "145"],
+    "bns": [
+      "189"
+    ],
+    "ipc": [
+      "141",
+      "142",
+      "143",
+      "144",
+      "145"
+    ],
     "title": "Unlawful assembly",
     "chapter": "XI",
     "change": "merged",
@@ -11,14 +19,27 @@
     "punishment_old": "Basic membership (IPC 143): up to 6 months or fine; Armed (IPC 144): up to 2 years or fine; Continuing after command (IPC 145): up to 2 years or fine.",
     "punishment_new": "Basic membership (189(2)): imprisonment up to 6 months, or fine, or both; Armed with deadly weapon (189(3)): imprisonment up to 2 years, or fine, or both; Continuing after command (189(4)): imprisonment up to 2 years, or fine, or both.",
     "explanation": "Consolidates five consecutive IPC sections (141 through 145) covering the definition, membership, armed participation, and failure to disperse of an unlawful assembly into a single structured section with four subsections.",
-    "tags": ["unlawful assembly", "common object", "five or more persons", "deadly weapons", "consolidation"],
+    "tags": [
+      "unlawful assembly",
+      "common object",
+      "five or more persons",
+      "deadly weapons",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 189; IPC Sections 141-145"
+    "source": "BNS Section 189; IPC Sections 141-145",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-190",
-    "bns": ["190"],
-    "ipc": ["149"],
+    "bns": [
+      "190"
+    ],
+    "ipc": [
+      "149"
+    ],
     "title": "Every member of unlawful assembly guilty of offence committed in prosecution of common object",
     "chapter": "XI",
     "change": "renumbered",
@@ -27,14 +48,28 @@
     "punishment_old": "Constructive liability: punished with the penalty prescribed for the specific offence committed (IPC Section 149).",
     "punishment_new": "Constructive liability: punished with the penalty prescribed for the specific offence committed (BNS Section 190).",
     "explanation": "Retains the foundational doctrine of constructive or vicarious liability for members of an unlawful assembly. Renumbered from IPC Section 149 without substantive change.",
-    "tags": ["constructive liability", "common object", "group liability", "vicarious guilt"],
+    "tags": [
+      "constructive liability",
+      "common object",
+      "group liability",
+      "vicarious guilt"
+    ],
     "verified": false,
-    "source": "BNS Section 190; IPC Section 149"
+    "source": "BNS Section 190; IPC Section 149",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-191",
-    "bns": ["191"],
-    "ipc": ["146", "147", "148"],
+    "bns": [
+      "191"
+    ],
+    "ipc": [
+      "146",
+      "147",
+      "148"
+    ],
     "title": "Rioting",
     "chapter": "XI",
     "change": "merged",
@@ -43,14 +78,27 @@
     "punishment_old": "Basic rioting (IPC 147): up to 2 years or fine; Armed rioting (IPC 148): up to 3 years or fine.",
     "punishment_new": "Basic rioting (191(2)): imprisonment up to 2 years, or fine, or both; Armed with deadly weapon (191(3)): imprisonment up to 5 years, or fine, or both.",
     "explanation": "Consolidates definition (IPC 146), punishment (IPC 147), and armed rioting (IPC 148) into a unified section, while significantly elevating the maximum penalty for armed rioting from 3 to 5 years imprisonment.",
-    "tags": ["rioting", "deadly weapons", "public violence", "increased sentence", "consolidation"],
+    "tags": [
+      "rioting",
+      "deadly weapons",
+      "public violence",
+      "increased sentence",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 191; IPC Sections 146-148"
+    "source": "BNS Section 191; IPC Sections 146-148",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-192",
-    "bns": ["192"],
-    "ipc": ["153"],
+    "bns": [
+      "192"
+    ],
+    "ipc": [
+      "153"
+    ],
     "title": "Wantonly giving provocation with intent to cause riot",
     "chapter": "XI",
     "change": "renumbered",
@@ -59,14 +107,27 @@
     "punishment_old": "If riot committed: imprisonment up to 1 year, or fine, or both; if not committed: up to 6 months, or fine, or both (IPC Section 153).",
     "punishment_new": "If riot committed: imprisonment up to one year, or fine, or both; if not committed: up to six months, or fine, or both (BNS Section 192).",
     "explanation": "Penalizes wanton provocations aimed at inciting street riots or public disorder, with graduated sentencing depending on whether rioting materializes. Renumbered from IPC Section 153.",
-    "tags": ["inciting riot", "wanton provocation", "public disorder"],
+    "tags": [
+      "inciting riot",
+      "wanton provocation",
+      "public disorder"
+    ],
     "verified": false,
-    "source": "BNS Section 192; IPC Section 153"
+    "source": "BNS Section 192; IPC Section 153",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-193",
-    "bns": ["193"],
-    "ipc": ["154", "155", "156"],
+    "bns": [
+      "193"
+    ],
+    "ipc": [
+      "154",
+      "155",
+      "156"
+    ],
     "title": "Liability of owner, occupier, etc., of land on which an unlawful assembly or riot takes place",
     "chapter": "XI",
     "change": "merged",
@@ -75,14 +136,27 @@
     "punishment_old": "Dispersed fines up to ₹1,000 across IPC Sections 154, 155, 156.",
     "punishment_new": "Fine which may extend to five thousand rupees across subsections (BNS Section 193).",
     "explanation": "Consolidates IPC Sections 154, 155, and 156 into a single section governing property owner duties during riots and mob assemblies, increasing the maximum fine to ₹5,000.",
-    "tags": ["landowner liability", "riot on property", "duty to prevent", "fine revision"],
+    "tags": [
+      "landowner liability",
+      "riot on property",
+      "duty to prevent",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 193; IPC Sections 154-156"
+    "source": "BNS Section 193; IPC Sections 154-156",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-194",
-    "bns": ["194"],
-    "ipc": ["159", "160"],
+    "bns": [
+      "194"
+    ],
+    "ipc": [
+      "159",
+      "160"
+    ],
     "title": "Affray",
     "chapter": "XI",
     "change": "merged",
@@ -91,14 +165,27 @@
     "punishment_old": "Imprisonment up to 1 month, or fine up to ₹100, or both (IPC Section 160).",
     "punishment_new": "Imprisonment of either description up to one month, or with fine which may extend to one thousand rupees, or with both (BNS Section 194(2)).",
     "explanation": "Merges definition (IPC 159) and punishment (IPC 160) into one cohesive section while multiplying the maximum fine limit tenfold from ₹100 to ₹1,000.",
-    "tags": ["affray", "public brawl", "breach of peace", "fine revision", "consolidation"],
+    "tags": [
+      "affray",
+      "public brawl",
+      "breach of peace",
+      "fine revision",
+      "consolidation"
+    ],
     "verified": false,
-    "source": "BNS Section 194; IPC Sections 159, 160"
+    "source": "BNS Section 194; IPC Sections 159, 160",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-195",
-    "bns": ["195"],
-    "ipc": ["152"],
+    "bns": [
+      "195"
+    ],
+    "ipc": [
+      "152"
+    ],
     "title": "Assaulting or obstructing public servant when suppressing riot, etc.",
     "chapter": "XI",
     "change": "renumbered",
@@ -107,14 +194,25 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 152).",
     "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 195).",
     "explanation": "Protects law enforcement personnel engaged in dispersing violent mobs, suppressing riots, or quelling public affrays. Renumbered from IPC Section 152.",
-    "tags": ["riot suppression", "assaulting police", "public servant protection"],
+    "tags": [
+      "riot suppression",
+      "assaulting police",
+      "public servant protection"
+    ],
     "verified": false,
-    "source": "BNS Section 195; IPC Section 152"
+    "source": "BNS Section 195; IPC Section 152",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-196",
-    "bns": ["196"],
-    "ipc": ["153A"],
+    "bns": [
+      "196"
+    ],
+    "ipc": [
+      "153A"
+    ],
     "title": "Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony",
     "chapter": "XI",
     "change": "renumbered",
@@ -123,14 +221,26 @@
     "punishment_old": "General: up to 3 years or fine or both; Place of worship: up to 5 years and fine (IPC Section 153A).",
     "punishment_new": "General (196(1)): imprisonment up to 3 years, or fine, or both; Place of worship (196(2)): imprisonment up to 5 years, and fine.",
     "explanation": "Key statutory provision penalizing hate speech and communal incitement, updated to explicitly encompass digital and electronic communications. Renumbered from IPC Section 153A.",
-    "tags": ["hate speech", "communal harmony", "electronic communication", "place of worship"],
+    "tags": [
+      "hate speech",
+      "communal harmony",
+      "electronic communication",
+      "place of worship"
+    ],
     "verified": false,
-    "source": "BNS Section 196; IPC Section 153A"
+    "source": "BNS Section 196; IPC Section 153A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-197",
-    "bns": ["197"],
-    "ipc": ["153B"],
+    "bns": [
+      "197"
+    ],
+    "ipc": [
+      "153B"
+    ],
     "title": "Imputations, assertions prejudicial to national integration",
     "chapter": "XI",
     "change": "renumbered",
@@ -139,8 +249,16 @@
     "punishment_old": "General: up to 3 years or fine or both; Place of worship: up to 5 years and fine (IPC Section 153B).",
     "punishment_new": "General (197(1)): imprisonment up to 3 years, or fine, or both; Place of worship (197(2)): imprisonment up to 5 years, and fine.",
     "explanation": "Penalizes questioning the patriotic loyalty or constitutional rights of any class of citizens, incorporating electronic mediums. Renumbered from IPC Section 153B.",
-    "tags": ["national integration", "prejudicial assertions", "communal harmony", "electronic communication"],
+    "tags": [
+      "national integration",
+      "prejudicial assertions",
+      "communal harmony",
+      "electronic communication"
+    ],
     "verified": false,
-    "source": "BNS Section 197; IPC Section 153B"
+    "source": "BNS Section 197; IPC Section 153B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

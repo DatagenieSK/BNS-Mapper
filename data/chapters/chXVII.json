@@ -1,8 +1,13 @@
 [
   {
     "id": "bns-303",
-    "bns": ["303"],
-    "ipc": ["378", "379"],
+    "bns": [
+      "303"
+    ],
+    "ipc": [
+      "378",
+      "379"
+    ],
     "title": "Theft",
     "chapter": "XVII",
     "change": "modified",
@@ -11,14 +16,65 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
     "punishment_new": "Imprisonment up to 3 years, or fine, or both; first-time theft under Rs. 5,000 upon return of property: community service",
     "explanation": "BNS Section 303 consolidates IPC Section 378 (definition) and Section 379 (punishment). Significantly, it introduces community service as an alternative reformative penalty for first-time offenders who steal property valued under Rs. 5,000 upon restitution.",
-    "tags": ["theft", "petty theft", "community service", "property offence", "restitution"],
+    "tags": [
+      "theft",
+      "petty theft",
+      "community service",
+      "property offence",
+      "restitution"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 36,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "decreased",
+      "variants": [
+        {
+          "label": "303(2) General theft",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 36,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 3 years, or fine, or both"
+        },
+        {
+          "label": "303(2) Proviso: First-time < Rs. 5,000",
+          "imprisonment_min_months": 0,
+          "imprisonment_max_months": 0,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "none",
+          "rigorous": "unspecified",
+          "text": "Community service upon return/restitution of property"
+        }
+      ],
+      "text": "Imprisonment up to 3 years, or fine, or both; first-time theft under Rs. 5,000 upon return of property: community service"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable/compoundable for repeat theft under 303(2) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-304",
-    "bns": ["304"],
-    "ipc": ["None"],
+    "bns": [
+      "304"
+    ],
+    "ipc": [
+      "None"
+    ],
     "title": "Snatching",
     "chapter": "XVII",
     "change": "new",
@@ -27,14 +83,43 @@
     "punishment_old": "None (prosecuted as theft: up to 3 years)",
     "punishment_new": "Imprisonment up to 3 years, and fine",
     "explanation": "BNS Section 304 introduces snatching as an independent codified criminal offence for the first time in Indian penal jurisprudence. It covers sudden, quick, or forcible grabbing of phones, chains, or bags, bridging the gap between simple theft and violent robbery.",
-    "tags": ["snatching", "new offence", "chain snatching", "forcible grab", "street crime"],
+    "tags": [
+      "snatching",
+      "new offence",
+      "chain snatching",
+      "forcible grab",
+      "street crime"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 36,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "new",
+      "text": "Imprisonment up to 3 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable/triable_by in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-305",
-    "bns": ["305"],
-    "ipc": ["380"],
+    "bns": [
+      "305"
+    ],
+    "ipc": [
+      "380"
+    ],
     "title": "Theft in dwelling house, or means of transportation or place of worship, etc.",
     "chapter": "XVII",
     "change": "modified",
@@ -43,14 +128,41 @@
     "punishment_old": "Imprisonment up to 7 years, and fine",
     "punishment_new": "Imprisonment up to 7 years, and fine",
     "explanation": "BNS Section 305 replaces IPC Section 380, explicitly widening the scope to include theft inside any 'means of transport' (trains, buses, aircraft) and 'place of worship' alongside residential buildings, tents, and vessels.",
-    "tags": ["aggravated theft", "dwelling house", "public transport", "place of worship"],
+    "tags": [
+      "aggravated theft",
+      "dwelling house",
+      "public transport",
+      "place of worship"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 7 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-306",
-    "bns": ["306"],
-    "ipc": ["381"],
+    "bns": [
+      "306"
+    ],
+    "ipc": [
+      "381"
+    ],
     "title": "Theft by clerk or servant of property in possession of master",
     "chapter": "XVII",
     "change": "renumbered",
@@ -59,14 +171,41 @@
     "punishment_old": "Imprisonment up to 7 years, and fine",
     "punishment_new": "Imprisonment up to 7 years, and fine",
     "explanation": "BNS Section 306 corresponds directly to IPC Section 381 punishing aggravated theft committed in breach of domestic or workplace fiduciary trust. It carries rigorous imprisonment up to 7 years and fine.",
-    "tags": ["servant theft", "clerk theft", "workplace theft", "fiduciary breach"],
+    "tags": [
+      "servant theft",
+      "clerk theft",
+      "workplace theft",
+      "fiduciary breach"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 7 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-307",
-    "bns": ["307"],
-    "ipc": ["382"],
+    "bns": [
+      "307"
+    ],
+    "ipc": [
+      "382"
+    ],
     "title": "Theft after preparation made for causing death, hurt or restraint in order to committing of theft",
     "chapter": "XVII",
     "change": "renumbered",
@@ -75,14 +214,47 @@
     "punishment_old": "Rigorous imprisonment up to 10 years, and fine",
     "punishment_new": "Rigorous imprisonment up to 10 years, and fine",
     "explanation": "BNS Section 307 replaces IPC Section 382 penalizing theft accompanied by lethal or violent preparations. An offender carrying weapons or stun implements while committing theft incurs severe liability up to 10 years rigorous imprisonment.",
-    "tags": ["armed theft", "theft preparation", "violent theft", "restraint"],
+    "tags": [
+      "armed theft",
+      "theft preparation",
+      "violent theft",
+      "restraint"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "Rigorous imprisonment up to 10 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-308",
-    "bns": ["308"],
-    "ipc": ["383", "384", "385", "386", "387", "388", "389"],
+    "bns": [
+      "308"
+    ],
+    "ipc": [
+      "383",
+      "384",
+      "385",
+      "386",
+      "387",
+      "388",
+      "389"
+    ],
     "title": "Extortion",
     "chapter": "XVII",
     "change": "merged",
@@ -91,14 +263,68 @@
     "punishment_old": "Basic: up to 3 years; aggravated (fear of death/grievous hurt): up to 10 years or imprisonment for life",
     "punishment_new": "Basic: up to 7 years, or fine, or both; aggravated: up to 10 years or life imprisonment and fine",
     "explanation": "BNS Section 308 consolidates IPC Sections 383 through 389 into a unified extortion framework. The basic penalty for extortion has been elevated from 3 years to up to 7 years, while preserving higher sentencing tiers for threats of death or heinous accusations.",
-    "tags": ["extortion", "blackmail", "fear of injury", "coercion", "property offence"],
+    "tags": [
+      "extortion",
+      "blackmail",
+      "fear of injury",
+      "coercion",
+      "property offence"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "308(2) Basic extortion",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, or fine, or both"
+        },
+        {
+          "label": "308(5)-(7) Aggravated extortion",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Up to 10 years or life imprisonment, and fine"
+        }
+      ],
+      "text": "Basic: up to 7 years, or fine, or both; aggravated: up to 10 years or life imprisonment and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by across 308 sub-sections in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-309",
-    "bns": ["309"],
-    "ipc": ["390", "392", "393", "394"],
+    "bns": [
+      "309"
+    ],
+    "ipc": [
+      "390",
+      "392",
+      "393",
+      "394"
+    ],
     "title": "Robbery",
     "chapter": "XVII",
     "change": "merged",
@@ -107,14 +333,75 @@
     "punishment_old": "Rigorous imprisonment up to 10 years (highway: 14 years); voluntarily causing hurt: life or RI up to 10 years",
     "punishment_new": "Rigorous imprisonment up to 10 years and fine (highway sunset-to-sunrise: up to 14 years); causing hurt: up to life or 10 years",
     "explanation": "BNS Section 309 merges IPC Section 390 (definition of robbery) with penal clauses 392, 393, and 394. Robbery arises when theft or extortion involves causing or attempting death, hurt, or wrongful restraint.",
-    "tags": ["robbery", "armed robbery", "highway robbery", "violent crime"],
+    "tags": [
+      "robbery",
+      "armed robbery",
+      "highway robbery",
+      "violent crime"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 168,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "309(4) Robbery",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment up to 10 years, and fine"
+        },
+        {
+          "label": "309(4) Highway between sunset & sunrise",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 168,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Rigorous imprisonment up to 14 years, and fine"
+        },
+        {
+          "label": "309(6) Causing hurt in robbery",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Imprisonment for life, or RI up to 10 years, and fine"
+        }
+      ],
+      "text": "Rigorous imprisonment up to 10 years and fine (highway sunset-to-sunrise: up to 14 years); causing hurt: up to life or 10 years"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-310",
-    "bns": ["310"],
-    "ipc": ["391", "395", "396"],
+    "bns": [
+      "310"
+    ],
+    "ipc": [
+      "391",
+      "395",
+      "396"
+    ],
     "title": "Dacoity",
     "chapter": "XVII",
     "change": "merged",
@@ -123,14 +410,63 @@
     "punishment_old": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death, life, or RI up to 10 years",
     "punishment_new": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death or imprisonment for life, and fine",
     "explanation": "BNS Section 310 unifies IPC Sections 391, 395, and 396 into a cohesive dacoity provision. Committing robbery jointly by five or more persons constitutes dacoity, and where any member commits murder in commission thereof, every participant is liable to capital punishment or life imprisonment.",
-    "tags": ["dacoity", "gang robbery", "dacoity with murder", "organized crime"],
+    "tags": [
+      "dacoity",
+      "gang robbery",
+      "dacoity with murder",
+      "organized crime"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": true,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "310(2) Dacoity",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Imprisonment for life, or RI up to 10 years, and fine"
+        },
+        {
+          "label": "310(3) Dacoity with murder",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": null,
+          "life_imprisonment": true,
+          "death": true,
+          "fine": "with_fine",
+          "rigorous": "rigorous",
+          "text": "Death, or imprisonment for life, or RI >= 10 years, and fine"
+        }
+      ],
+      "text": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death or imprisonment for life, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-311",
-    "bns": ["311"],
-    "ipc": ["397"],
+    "bns": [
+      "311"
+    ],
+    "ipc": [
+      "397"
+    ],
     "title": "Robbery or dacoity, with attempt to cause death or grievous hurt",
     "chapter": "XVII",
     "change": "renumbered",
@@ -139,14 +475,41 @@
     "punishment_old": "Rigorous imprisonment not less than 7 years",
     "punishment_new": "Rigorous imprisonment not less than 7 years",
     "explanation": "BNS Section 311 corresponds to IPC Section 397 prescribing a non-discretionary mandatory minimum sentence of 7 years rigorous imprisonment. It applies individually to any offender who uses a lethal weapon or inflicts grievous bodily trauma during robbery or dacoity.",
-    "tags": ["mandatory minimum", "deadly weapon", "grievous hurt", "aggravated robbery"],
+    "tags": [
+      "mandatory minimum",
+      "deadly weapon",
+      "grievous hurt",
+      "aggravated robbery"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": 84,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "Rigorous imprisonment not less than 7 years"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-312",
-    "bns": ["312"],
-    "ipc": ["398"],
+    "bns": [
+      "312"
+    ],
+    "ipc": [
+      "398"
+    ],
     "title": "Attempt to commit robbery or dacoity when armed with deadly weapon",
     "chapter": "XVII",
     "change": "renumbered",
@@ -155,14 +518,42 @@
     "punishment_old": "Rigorous imprisonment not less than 7 years",
     "punishment_new": "Rigorous imprisonment not less than 7 years",
     "explanation": "BNS Section 312 replaces IPC Section 398 penalizing armed robbery attempts with a mandatory minimum sentence of 7 years rigorous imprisonment. Mere possession and brandishing of deadly arms during an attempt triggers this strict liability.",
-    "tags": ["armed attempt", "deadly weapon", "mandatory sentence", "robbery attempt"],
+    "tags": [
+      "armed attempt",
+      "deadly weapon",
+      "mandatory sentence",
+      "robbery attempt"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": 84,
+      "imprisonment_max_months": null,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "none",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "Rigorous imprisonment not less than 7 years"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-313",
-    "bns": ["313"],
-    "ipc": ["399", "402"],
+    "bns": [
+      "313"
+    ],
+    "ipc": [
+      "399",
+      "402"
+    ],
     "title": "Making preparation to commit dacoity or assembling for purpose of committing dacoity",
     "chapter": "XVII",
     "change": "merged",
@@ -171,14 +562,42 @@
     "punishment_old": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine",
     "punishment_new": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine",
     "explanation": "BNS Section 313 merges IPC Section 399 and Section 402, punishing inchoate preparatory actions for dacoity. Unlike ordinary offences where mere preparation is not penal, preparation to commit dacoity attracts up to 10 years rigorous imprisonment.",
-    "tags": ["dacoity preparation", "unlawful assembly", "gang assembly", "inchoate crime"],
+    "tags": [
+      "dacoity preparation",
+      "unlawful assembly",
+      "gang assembly",
+      "inchoate crime"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "rigorous",
+      "ipc_comparison": "same",
+      "text": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-314",
-    "bns": ["314"],
-    "ipc": ["403", "404"],
+    "bns": [
+      "314"
+    ],
+    "ipc": [
+      "403",
+      "404"
+    ],
     "title": "Dishonest misappropriation of property",
     "chapter": "XVII",
     "change": "merged",
@@ -187,14 +606,43 @@
     "punishment_old": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (clerk/servant: up to 7 years)",
     "punishment_new": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (employee/servant: up to 7 years) and fine",
     "explanation": "BNS Section 314 merges IPC Sections 403 and 404 into a unified section. Dishonest conversion of property innocent in origin into one's own use is penalized, with stricter penalties when targeting assets left by deceased individuals.",
-    "tags": ["misappropriation", "conversion of property", "deceased property", "dishonesty"],
+    "tags": [
+      "misappropriation",
+      "conversion of property",
+      "deceased property",
+      "dishonesty"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (employee/servant: up to 7 years) and fine"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify compoundable/cognizable for deceased property clauses"
+    },
+    "related": null
   },
   {
     "id": "bns-315",
-    "bns": ["315"],
-    "ipc": ["405", "406"],
+    "bns": [
+      "315"
+    ],
+    "ipc": [
+      "405",
+      "406"
+    ],
     "title": "Criminal breach of trust",
     "chapter": "XVII",
     "change": "modified",
@@ -203,14 +651,43 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
     "punishment_new": "Imprisonment up to 5 years, or fine, or both",
     "explanation": "BNS Section 315 merges IPC Sections 405 and 406. It substantially enhances the maximum term of imprisonment for general criminal breach of trust from 3 years under the IPC to 5 years under the BNS.",
-    "tags": ["criminal breach of trust", "entrustment", "fiduciary duty", "enhanced punishment"],
+    "tags": [
+      "criminal breach of trust",
+      "entrustment",
+      "fiduciary duty",
+      "enhanced punishment"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 60,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Imprisonment up to 5 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "yes",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-316",
-    "bns": ["316"],
-    "ipc": ["407", "408", "409"],
+    "bns": [
+      "316"
+    ],
+    "ipc": [
+      "407",
+      "408",
+      "409"
+    ],
     "title": "Criminal breach of trust by carrier, wharfinger, clerk, servant, public servant or banker",
     "chapter": "XVII",
     "change": "merged",
@@ -219,14 +696,68 @@
     "punishment_old": "Carrier/servant: up to 7 years and fine; public servant/banker: life or up to 10 years and fine",
     "punishment_new": "Carrier/employee: up to 7 years and fine; public servant/banker/agent: imprisonment for life or up to 10 years and fine",
     "explanation": "BNS Section 316 merges IPC Sections 407, 408, and 409 into a single omnibus provision for aggravated breach of trust. Public servants and bankers face life imprisonment or up to 10 years rigorous imprisonment for misusing entrusted public or client funds.",
-    "tags": ["breach of trust", "public servant", "banker", "carrier", "aggravated trust breach"],
+    "tags": [
+      "breach of trust",
+      "public servant",
+      "banker",
+      "carrier",
+      "aggravated trust breach"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "variants": [
+        {
+          "label": "316(3)-(4) Carrier/clerk/servant",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, and fine"
+        },
+        {
+          "label": "316(5) Public servant/banker/agent",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 120,
+          "life_imprisonment": true,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment for life, or up to 10 years, and fine"
+        }
+      ],
+      "text": "Carrier/employee: up to 7 years and fine; public servant/banker/agent: imprisonment for life or up to 10 years and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-317",
-    "bns": ["317"],
-    "ipc": ["410", "411", "412", "413", "414"],
+    "bns": [
+      "317"
+    ],
+    "ipc": [
+      "410",
+      "411",
+      "412",
+      "413",
+      "414"
+    ],
     "title": "Stolen property, dishonestly receiving or assisting in concealment of stolen property",
     "chapter": "XVII",
     "change": "merged",
@@ -235,14 +766,46 @@
     "punishment_old": "Simple receiving: up to 3 years; dacoity property: life or up to 10 years; habitual: life or up to 10 years",
     "punishment_new": "Simple receiving: up to 3 years, or fine, or both; dacoity: life or up to 10 years; habitual receiver: life or up to 10 years and fine",
     "explanation": "BNS Section 317 integrates IPC Sections 410 to 414 into an exhaustive stolen property framework. Knowingly receiving stolen property carries up to 3 years imprisonment, rising to life imprisonment for dealing in dacoity plunder or operating as a habitual fence.",
-    "tags": ["stolen property", "receiving stolen goods", "fence", "dacoity loot", "habitual receiver"],
+    "tags": [
+      "stolen property",
+      "receiving stolen goods",
+      "fence",
+      "dacoity loot",
+      "habitual receiver"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Simple receiving: up to 3 years, or fine, or both; dacoity: life or up to 10 years; habitual receiver: life or up to 10 years and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": null,
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify compoundable & triable_by across 317(2)-(5)"
+    },
+    "related": null
   },
   {
     "id": "bns-318",
-    "bns": ["318"],
-    "ipc": ["415", "417", "418", "420"],
+    "bns": [
+      "318"
+    ],
+    "ipc": [
+      "415",
+      "417",
+      "418",
+      "420"
+    ],
     "title": "Cheating",
     "chapter": "XVII",
     "change": "merged",
@@ -251,14 +814,66 @@
     "punishment_old": "Simple cheating: up to 1 year; cheating with knowledge: up to 3 years; Section 420: up to 7 years and fine",
     "punishment_new": "Simple cheating: up to 3 years, or fine, or both; cheating with inducement/delivery of property: up to 7 years and fine",
     "explanation": "BNS Section 318 comprehensively consolidates IPC Section 415 (definition), Section 417 (punishment), and the iconic Section 420 (cheating and dishonestly inducing delivery of property). Offenses historically known under 'IPC 420' are now codified under BNS Section 318(4).",
-    "tags": ["cheating", "fraud", "section 420 shift", "dishonest inducement", "commercial fraud"],
+    "tags": [
+      "cheating",
+      "fraud",
+      "section 420 shift",
+      "dishonest inducement",
+      "commercial fraud"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "variants": [
+        {
+          "label": "318(2) Simple cheating",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 36,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 3 years, or fine, or both"
+        },
+        {
+          "label": "318(4) Cheating & inducing delivery of property",
+          "imprisonment_min_months": null,
+          "imprisonment_max_months": 84,
+          "life_imprisonment": false,
+          "death": false,
+          "fine": "with_fine",
+          "rigorous": "either",
+          "text": "Imprisonment up to 7 years, and fine"
+        }
+      ],
+      "text": "Simple cheating: up to 3 years, or fine, or both; cheating with inducement/delivery of property: up to 7 years and fine"
+    },
+    "classification": {
+      "cognizable": null,
+      "bailable": null,
+      "compoundable": "with_permission",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify cognizable/bailable split between 318(2) and 318(4)"
+    },
+    "related": null
   },
   {
     "id": "bns-319",
-    "bns": ["319"],
-    "ipc": ["416", "419"],
+    "bns": [
+      "319"
+    ],
+    "ipc": [
+      "416",
+      "419"
+    ],
     "title": "Cheating by personation",
     "chapter": "XVII",
     "change": "modified",
@@ -267,14 +882,41 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
     "punishment_new": "Imprisonment up to 5 years, or fine, or both",
     "explanation": "BNS Section 319 merges IPC Sections 416 and 419, enhancing the maximum sentence for impersonation fraud from 3 years to 5 years. It covers pretending to be another living or deceased person, or representing a fictitious identity in financial and civil transactions.",
-    "tags": ["personation", "identity fraud", "impersonation", "enhanced penalty"],
+    "tags": [
+      "personation",
+      "identity fraud",
+      "impersonation",
+      "enhanced penalty"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 60,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Imprisonment up to 5 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-320",
-    "bns": ["320"],
-    "ipc": ["421"],
+    "bns": [
+      "320"
+    ],
+    "ipc": [
+      "421"
+    ],
     "title": "Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors",
     "chapter": "XVII",
     "change": "renumbered",
@@ -283,14 +925,41 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 320 corresponds to IPC Section 421 penalizing bankruptcy fraud and asset dissipation intended to defeat creditor rights. Fraudulent conveyance of debtor assets attracts up to 2 years imprisonment or fine.",
-    "tags": ["creditor fraud", "fraudulent conveyance", "bankruptcy fraud", "insolvency"],
+    "tags": [
+      "creditor fraud",
+      "fraudulent conveyance",
+      "bankruptcy fraud",
+      "insolvency"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-321",
-    "bns": ["321"],
-    "ipc": ["422"],
+    "bns": [
+      "321"
+    ],
+    "ipc": [
+      "422"
+    ],
     "title": "Dishonestly or fraudulently preventing debt being made available for creditors",
     "chapter": "XVII",
     "change": "renumbered",
@@ -299,14 +968,41 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 321 replaces IPC Section 422 penalizing dishonest compromises or sham discharges designed to prevent debts due to an insolvent from reaching legitimate creditors.",
-    "tags": ["debt suppression", "creditor protection", "fraudulent discharge", "financial crime"],
+    "tags": [
+      "debt suppression",
+      "creditor protection",
+      "fraudulent discharge",
+      "financial crime"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-322",
-    "bns": ["322"],
-    "ipc": ["423"],
+    "bns": [
+      "322"
+    ],
+    "ipc": [
+      "423"
+    ],
     "title": "Dishonest or fraudulent execution of deed of transfer containing false statement of consideration",
     "chapter": "XVII",
     "change": "renumbered",
@@ -315,14 +1011,41 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 322 replaces IPC Section 423 penalizing fraudulent transfer deeds containing fabricated consideration amounts or fictitious beneficiaries. It penalizes undervaluation or benami sham recitals intended to defraud creditors or authorities.",
-    "tags": ["fraudulent deed", "false consideration", "sham transfer", "benami transaction"],
+    "tags": [
+      "fraudulent deed",
+      "false consideration",
+      "sham transfer",
+      "benami transaction"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-323",
-    "bns": ["323"],
-    "ipc": ["424"],
+    "bns": [
+      "323"
+    ],
+    "ipc": [
+      "424"
+    ],
     "title": "Dishonest or fraudulent removal or concealment of property",
     "chapter": "XVII",
     "change": "renumbered",
@@ -331,14 +1054,43 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 323 replaces IPC Section 424 as a general safeguard against clandestine asset stripping and covert property disposal designed to evade civil decrees or creditor claims.",
-    "tags": ["asset concealment", "clandestine disposal", "execution evasion", "fraudulent removal"],
+    "tags": [
+      "asset concealment",
+      "clandestine disposal",
+      "execution evasion",
+      "fraudulent removal"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-324",
-    "bns": ["324"],
-    "ipc": ["425", "426", "427"],
+    "bns": [
+      "324"
+    ],
+    "ipc": [
+      "425",
+      "426",
+      "427"
+    ],
     "title": "Mischief",
     "chapter": "XVII",
     "change": "merged",
@@ -347,14 +1099,42 @@
     "punishment_old": "Basic: up to 3 months, or fine, or both; damage Rs. 50+: up to 2 years, or fine, or both",
     "punishment_new": "Basic: up to 6 months, or fine, or both; damage Rs. 20,000 to Rs. 1,00,000: up to 1 year; damage exceeding Rs. 1,00,000: up to 2 years, or fine, or both",
     "explanation": "BNS Section 324 merges IPC Sections 425, 426, and 427 while modernizing archaic damage thresholds. The baseline punishment is increased to 6 months, and modern valuation tiers of Rs. 20,000 and Rs. 1,00,000 replace the colonial 50-rupee clause.",
-    "tags": ["mischief", "property damage", "vandalism", "threshold update"],
+    "tags": [
+      "mischief",
+      "property damage",
+      "vandalism",
+      "threshold update"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Basic: up to 6 months, or fine, or both; damage Rs. 20,000 to Rs. 1,00,000: up to 1 year; damage exceeding Rs. 1,00,000: up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": false,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-325",
-    "bns": ["325"],
-    "ipc": ["428", "429"],
+    "bns": [
+      "325"
+    ],
+    "ipc": [
+      "428",
+      "429"
+    ],
     "title": "Mischief by killing or maiming animal",
     "chapter": "XVII",
     "change": "merged",
@@ -363,14 +1143,45 @@
     "punishment_old": "Lesser animal: up to 2 years; cattle/valuable: up to 5 years, or fine, or both",
     "punishment_new": "Imprisonment up to 5 years, or fine, or both",
     "explanation": "BNS Section 325 merges IPC Sections 428 and 429 into a unified animal protection offence. It eliminates colonial livestock valuation distinctions and prescribes uniform imprisonment extending up to 5 years or fine for killing or maiming any animal.",
-    "tags": ["animal cruelty", "killing animal", "livestock protection", "veterinary mischief"],
+    "tags": [
+      "animal cruelty",
+      "killing animal",
+      "livestock protection",
+      "veterinary mischief"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 60,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 5 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-326",
-    "bns": ["326"],
-    "ipc": ["430", "431", "432", "433", "434"],
+    "bns": [
+      "326"
+    ],
+    "ipc": [
+      "430",
+      "431",
+      "432",
+      "433",
+      "434"
+    ],
     "title": "Mischief by injury to public work, bridge, river, road, water supply or navigation",
     "chapter": "XVII",
     "change": "merged",
@@ -379,14 +1190,46 @@
     "punishment_old": "5 years to 7 years depending on specific infrastructure clause",
     "punishment_new": "Imprisonment up to 5 years, or fine, or both; aggravated public work damage: up to 7 years",
     "explanation": "BNS Section 326 merges IPC Sections 430 through 434 into a unified public infrastructure protection provision. Sabotaging canals, roads, bridges, flood embankments, or public utility supplies carries strict imprisonment up to 5 or 7 years.",
-    "tags": ["infrastructure mischief", "public works", "bridges", "water supply", "canal damage"],
+    "tags": [
+      "infrastructure mischief",
+      "public works",
+      "bridges",
+      "water supply",
+      "canal damage"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 84,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 5 years, or fine, or both; aggravated public work damage: up to 7 years"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": null,
+      "compoundable": "no",
+      "triable_by": "magistrate",
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify bailable status across 326 sub-clauses"
+    },
+    "related": null
   },
   {
     "id": "bns-327",
-    "bns": ["327"],
-    "ipc": ["435", "436", "437", "438"],
+    "bns": [
+      "327"
+    ],
+    "ipc": [
+      "435",
+      "436",
+      "437",
+      "438"
+    ],
     "title": "Mischief by fire or explosive substance with intent to cause damage or destroy house, vessel, etc.",
     "chapter": "XVII",
     "change": "merged",
@@ -395,14 +1238,42 @@
     "punishment_old": "General property: up to 7 years; dwelling/worship/vessel: life or up to 10 years, and fine",
     "punishment_new": "General property: up to 7 years and fine; dwelling house/place of worship/vessel: imprisonment for life or up to 10 years and fine",
     "explanation": "BNS Section 327 integrates IPC Sections 435 through 438 governing arson and explosive sabotage. Arson against human dwellings, places of worship, or ships carries imprisonment for life or up to 10 years rigorous imprisonment.",
-    "tags": ["arson", "explosive mischief", "dwelling house", "fire destruction"],
+    "tags": [
+      "arson",
+      "explosive mischief",
+      "dwelling house",
+      "fire destruction"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "General property: up to 7 years and fine; dwelling house/place of worship/vessel: imprisonment for life or up to 10 years and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-328",
-    "bns": ["328"],
-    "ipc": ["439", "440"],
+    "bns": [
+      "328"
+    ],
+    "ipc": [
+      "439",
+      "440"
+    ],
     "title": "Mischief with intent to destroy or make unsafe rail, aircraft or vessel, or committing mischief having made preparation for hurt",
     "chapter": "XVII",
     "change": "merged",
@@ -411,14 +1282,44 @@
     "punishment_old": "Section 439: up to 10 years and fine; Section 440: up to 5 years and fine",
     "punishment_new": "Imprisonment up to 10 years, and fine",
     "explanation": "BNS Section 328 merges IPC Sections 439 and 440. It penalizes hazardous transport sabotage, grounding or stranding vessels/aircraft to loot cargo, and property mischief executed with armed preparation to cause bodily hurt or restraint.",
-    "tags": ["transport sabotage", "cargo looting", "armed mischief", "vessel wrecking"],
+    "tags": [
+      "transport sabotage",
+      "cargo looting",
+      "armed mischief",
+      "vessel wrecking"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 10 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-329",
-    "bns": ["329"],
-    "ipc": ["441", "442", "447", "448"],
+    "bns": [
+      "329"
+    ],
+    "ipc": [
+      "441",
+      "442",
+      "447",
+      "448"
+    ],
     "title": "Criminal trespass and house-trespass",
     "chapter": "XVII",
     "change": "merged",
@@ -427,14 +1328,43 @@
     "punishment_old": "Criminal trespass: up to 3 months, or fine up to Rs. 500, or both; house-trespass: up to 1 year, or fine up to Rs. 1,000, or both",
     "punishment_new": "Criminal trespass: up to 3 months, or fine up to Rs. 5,000, or both; house-trespass: up to 1 year, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 329 merges IPC Sections 441, 442, 447, and 448 into a consolidated baseline trespass provision. Entering property with intent to commit an offence or annoy occupants carries up to 3 months imprisonment, elevated to 1 year for entering human dwellings.",
-    "tags": ["criminal trespass", "house trespass", "unlawful entry", "property intrusion"],
+    "tags": [
+      "criminal trespass",
+      "house trespass",
+      "unlawful entry",
+      "property intrusion"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 12,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "increased",
+      "text": "Criminal trespass: up to 3 months, or fine up to Rs. 5,000, or both; house-trespass: up to 1 year, or fine up to Rs. 5,000, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": true,
+      "compoundable": "yes",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-330",
-    "bns": ["330"],
-    "ipc": ["443", "445", "453"],
+    "bns": [
+      "330"
+    ],
+    "ipc": [
+      "443",
+      "445",
+      "453"
+    ],
     "title": "Lurking house-trespass and house-breaking",
     "chapter": "XVII",
     "change": "merged",
@@ -443,14 +1373,49 @@
     "punishment_old": "Imprisonment up to 2 years, and fine",
     "punishment_new": "Imprisonment up to 2 years, and fine",
     "explanation": "BNS Section 330 merges IPC Sections 443, 445, and 453. It defines clandestine concealment inside dwellings (lurking house-trespass) and forcible entry through windows, locks, or scaling walls (house-breaking), punishable with up to 2 years imprisonment.",
-    "tags": ["lurking trespass", "house breaking", "forcible entry", "burglary"],
+    "tags": [
+      "lurking trespass",
+      "house breaking",
+      "forcible entry",
+      "burglary"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-331",
-    "bns": ["331"],
-    "ipc": ["449", "450", "451", "452", "454", "455", "456", "457", "458"],
+    "bns": [
+      "331"
+    ],
+    "ipc": [
+      "449",
+      "450",
+      "451",
+      "452",
+      "454",
+      "455",
+      "456",
+      "457",
+      "458"
+    ],
     "title": "House-trespass or house-breaking in order to commit offence or by night",
     "chapter": "XVII",
     "change": "merged",
@@ -459,14 +1424,43 @@
     "punishment_old": "Graded from 2 years up to imprisonment for life depending on night-time, weapons, and offence intended",
     "punishment_new": "Graded from 2 years up to imprisonment for life, and fine, depending on intended offence and night commission",
     "explanation": "BNS Section 331 consolidates the extensive 9-section complex of IPC Sections 449 through 458 into a single rationalized hierarchy. House-breaking by night or with intent to commit capital crimes attracts the most severe penalties, up to life imprisonment.",
-    "tags": ["night burglary", "house breaking by night", "aggravated trespass", "burglary hierarchy"],
+    "tags": [
+      "night burglary",
+      "house breaking by night",
+      "aggravated trespass",
+      "burglary hierarchy"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": 24,
+      "imprisonment_max_months": null,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Graded from 2 years up to imprisonment for life, and fine, depending on intended offence and night commission"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": null,
+      "source": "BNSS First Schedule",
+      "note": "TODO: Verify triable_by across 331(1)-(8) in BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-332",
-    "bns": ["332"],
-    "ipc": ["459", "460"],
+    "bns": [
+      "332"
+    ],
+    "ipc": [
+      "459",
+      "460"
+    ],
     "title": "Grievous hurt or death caused whilst committing lurking house-trespass or house-breaking",
     "chapter": "XVII",
     "change": "merged",
@@ -475,14 +1469,41 @@
     "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine",
     "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine",
     "explanation": "BNS Section 332 merges IPC Sections 459 and 460. Every individual participating in a nighttime house-breaking raid is held jointly liable to life imprisonment or 10 years rigorous imprisonment if any co-intruder causes death or grievous hurt.",
-    "tags": ["violent burglary", "constructive liability", "grievous hurt in trespass", "night raid"],
+    "tags": [
+      "violent burglary",
+      "constructive liability",
+      "grievous hurt in trespass",
+      "night raid"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment for life, or imprisonment up to 10 years, and fine"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "sessions",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-333",
-    "bns": ["333"],
-    "ipc": ["461"],
+    "bns": [
+      "333"
+    ],
+    "ipc": [
+      "461"
+    ],
     "title": "Dishonestly breaking open receptacle containing property",
     "chapter": "XVII",
     "change": "renumbered",
@@ -491,14 +1512,41 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 333 replaces IPC Section 461 penalizing opening locked safes, trunks, or security boxes without authorization. Forcibly tampering with closed storage containers carries imprisonment up to 2 years or fine.",
-    "tags": ["safe breaking", "locked receptacle", "lock tampering", "property custody"],
+    "tags": [
+      "safe breaking",
+      "locked receptacle",
+      "lock tampering",
+      "property custody"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 24,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 2 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   },
   {
     "id": "bns-334",
-    "bns": ["334"],
-    "ipc": ["462"],
+    "bns": [
+      "334"
+    ],
+    "ipc": [
+      "462"
+    ],
     "title": "Punishment for same offence when committed by person entrusted with custody",
     "chapter": "XVII",
     "change": "renumbered",
@@ -507,8 +1555,31 @@
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
     "punishment_new": "Imprisonment up to 3 years, or fine, or both",
     "explanation": "BNS Section 334 replaces IPC Section 462 punishing custodians, guards, or bank locker attendants who break open sealed containers entrusted to their charge. The breach of trusted custody incurs up to 3 years imprisonment.",
-    "tags": ["custody breach", "locker custodian", "entrusted safe", "safekeeping breach"],
+    "tags": [
+      "custody breach",
+      "locker custodian",
+      "entrusted safe",
+      "safekeeping breach"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 36,
+      "life_imprisonment": false,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "ipc_comparison": "same",
+      "text": "Imprisonment up to 3 years, or fine, or both"
+    },
+    "classification": {
+      "cognizable": true,
+      "bailable": false,
+      "compoundable": "no",
+      "triable_by": "any_magistrate",
+      "source": "BNSS First Schedule"
+    },
+    "related": null
   }
 ]

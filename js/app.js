@@ -9,11 +9,17 @@ import { searchEngine } from './search.js';
 import { quizEngine } from './quiz.js';
 import { Router } from './router.js';
 import { ui } from './ui.js';
+import { relationsManager } from './relations.js';
+import { punishmentsExplorer } from './punishments.js';
+import { casesManager } from './cases.js';
+import { glossaryManager } from './glossary.js';
+import { i18n } from './i18n.js';
 
 let appRouter = null;
 
 async function bootstrap() {
   storage.initTheme();
+  await i18n.init();
 
   const container = document.getElementById('app');
   ui.init(container);
@@ -50,14 +56,20 @@ async function bootstrap() {
   let ipcSections = [];
   let chaptersIndex = [];
   let bnssSections = [], bsaSections = [], quizScenarios = [], omittedIpc = [];
+  let confirmedRelations = [], suggestedRelations = [];
+  let casesData = [], glossaryData = [];
 
   try {
-    const [chaptersRes, bnssRes, bsaRes, scenRes, omittedRes] = await Promise.all([
+    const [chaptersRes, bnssRes, bsaRes, scenRes, omittedRes, relRes, sugRelRes, casesRes, glossaryRes] = await Promise.all([
       fetch('./data/chapters.json'),
       fetch('./data/bnss_sections.json').catch(() => ({ ok: false })),
       fetch('./data/bsa_sections.json').catch(() => ({ ok: false })),
       fetch('./data/quiz_scenarios.json').catch(() => ({ ok: false })),
-      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false }))
+      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false })),
+      fetch('./data/relations.json').catch(() => ({ ok: false })),
+      fetch('./data/suggested_relations.json').catch(() => ({ ok: false })),
+      fetch('./data/cases.json').catch(() => ({ ok: false })),
+      fetch('./data/glossary.json').catch(() => ({ ok: false }))
     ]);
 
     if (chaptersRes.ok) {
@@ -124,6 +136,10 @@ async function bootstrap() {
     if (bnssRes.ok) bnssSections = await bnssRes.json();
     if (bsaRes.ok) bsaSections = await bsaRes.json();
     if (scenRes.ok) quizScenarios = await scenRes.json();
+    if (relRes.ok) confirmedRelations = await relRes.json();
+    if (sugRelRes.ok) suggestedRelations = await sugRelRes.json();
+    if (casesRes.ok) casesData = await casesRes.json();
+    if (glossaryRes.ok) glossaryData = await glossaryRes.json();
   } catch (err) {
     console.error('Failed to load law data:', err);
     container.innerHTML = `
@@ -144,11 +160,18 @@ async function bootstrap() {
   const currentDirection = storage.getDirection();
   const currentStatute = storage.getActiveStatute();
   searchEngine.init(ipcSections, bnssSections, bsaSections, currentDirection, currentStatute);
-  quizEngine.init(searchEngine.getAllSectionsCombined(), quizScenarios);
+  casesManager.init(casesData);
+  glossaryManager.init(glossaryData);
+  quizEngine.init(searchEngine.getAllSectionsCombined(), quizScenarios, casesData);
+  relationsManager.init(confirmedRelations, suggestedRelations, searchEngine.getAllSectionsCombined());
+  punishmentsExplorer.setChaptersIndex(chaptersIndex);
 
   // Setup Router with deep-linking, query synchronization & View Transitions
   appRouter = new Router();
   ui.setRouter(appRouter);
+  punishmentsExplorer.setRouter(appRouter);
+  casesManager.setRouter(appRouter);
+  glossaryManager.setRouter(appRouter);
 
   appRouter
     .addRoute('#/', (params, query) => {
@@ -187,6 +210,15 @@ async function bootstrap() {
     .addRoute('#/chapters/:chapter', (params, query) => {
       ui.renderChapterDetailView(params.chapter, query);
     })
+    .addRoute('#/punishments', (params, query) => {
+      ui.renderPunishmentsView(query);
+    })
+    .addRoute('#/cases', (params, query) => {
+      ui.renderCasesView(query);
+    })
+    .addRoute('#/glossary', (params, query) => {
+      ui.renderGlossaryView(query);
+    })
     .addRoute('#/bookmarks', (params, query) => {
       ui.renderBookmarksView(query);
     })
@@ -215,6 +247,18 @@ async function bootstrap() {
   bindGlobalControls();
   ui.initCommandPalette();
   ui.initShortcutsModal();
+
+  const langSelect = document.getElementById('ui-lang-select');
+  if (langSelect) {
+    langSelect.value = i18n.getLang();
+    langSelect.addEventListener('change', () => {
+      i18n.setLang(langSelect.value);
+    });
+  }
+
+  window.addEventListener('language-changed', () => {
+    appRouter.handleRouting();
+  });
 
   appRouter.handleRouting();
 

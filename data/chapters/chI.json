@@ -1,8 +1,16 @@
 [
   {
     "id": "bns-1",
-    "bns": ["1"],
-    "ipc": ["1", "2", "3", "4", "5"],
+    "bns": [
+      "1"
+    ],
+    "ipc": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
     "title": "Short Title, Commencement and Application",
     "chapter": "I",
     "change": "merged",
@@ -11,14 +19,47 @@
     "punishment_old": "General jurisdictional application rules.",
     "punishment_new": "General jurisdictional application rules, explicitly covering cyber attacks on Indian computer resources.",
     "explanation": "Section 1 consolidates IPC Sections 1 to 5 into a single comprehensive title and territorial jurisdiction clause. It expressly codifies extraterritorial jurisdiction over cyber offences targeting Indian computer resources.",
-    "tags": ["jurisdiction", "commencement", "extraterritorial", "cyber offences", "application"],
+    "tags": [
+      "jurisdiction",
+      "commencement",
+      "extraterritorial",
+      "cyber offences",
+      "application"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 1"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 1",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-2",
-    "bns": ["2"],
-    "ipc": ["6", "7", "8", "9", "10", "11", "12", "14", "17", "18", "19", "21", "22", "23", "24", "25", "26", "28", "29", "29A", "30"],
+    "bns": [
+      "2"
+    ],
+    "ipc": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "14",
+      "17",
+      "18",
+      "19",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "28",
+      "29",
+      "29A",
+      "30"
+    ],
     "title": "Definitions",
     "chapter": "I",
     "change": "merged",
@@ -27,14 +68,33 @@
     "punishment_old": "Definitional clauses.",
     "punishment_new": "Consolidated single interpretation section.",
     "explanation": "BNS Section 2 unifies dozens of previously scattered IPC definition sections into a single alphabetical section. It modernizes terms like 'document' and 'electronic record' and defines 'child' consistently.",
-    "tags": ["definitions", "interpretation", "public servant", "document", "electronic record"],
+    "tags": [
+      "definitions",
+      "interpretation",
+      "public servant",
+      "document",
+      "electronic record"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 2"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 2",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-3",
-    "bns": ["3"],
-    "ipc": ["32", "33", "34", "35", "36", "37", "38"],
+    "bns": [
+      "3"
+    ],
+    "ipc": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
     "title": "General Explanations and Common Intention",
     "chapter": "I",
     "change": "merged",
@@ -43,8 +103,17 @@
     "punishment_old": "Joint constructive criminal liability (IPC 34).",
     "punishment_new": "Constructive joint criminal liability retained under sub-section 3(5).",
     "explanation": "The famed common intention principle of IPC Section 34 is now placed in Section 3(5). Subsections (1) to (9) integrate principles of joint liability, omissions, and cooperative criminal acts.",
-    "tags": ["common intention", "joint liability", "group liability", "omission", "constructive liability"],
+    "tags": [
+      "common intention",
+      "joint liability",
+      "group liability",
+      "omission",
+      "constructive liability"
+    ],
     "verified": false,
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 3"
+    "source": "Bharatiya Nyaya Sanhita, 2023, Section 3",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

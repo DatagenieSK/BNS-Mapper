@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-169",
-    "bns": ["169"],
-    "ipc": ["171A"],
+    "bns": [
+      "169"
+    ],
+    "ipc": [
+      "171A"
+    ],
     "title": "Candidate, electoral right defined",
     "chapter": "IX",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "Definitional provision (IPC Section 171A).",
     "punishment_new": "Definitional provision (BNS Section 169).",
     "explanation": "Provides statutory definitions for candidate and electoral right governing all election-related penal offences. Renumbered from IPC Section 171A.",
-    "tags": ["candidate", "electoral right", "election definition", "voting rights"],
+    "tags": [
+      "candidate",
+      "electoral right",
+      "election definition",
+      "voting rights"
+    ],
     "verified": false,
-    "source": "BNS Section 169; IPC Section 171A"
+    "source": "BNS Section 169; IPC Section 171A",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-170",
-    "bns": ["170"],
-    "ipc": ["171B"],
+    "bns": [
+      "170"
+    ],
+    "ipc": [
+      "171B"
+    ],
     "title": "Bribery",
     "chapter": "IX",
     "change": "renumbered",
@@ -27,14 +43,26 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171E.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 173.",
     "explanation": "Prohibits monetary or material inducements aimed at swaying voter franchise or candidate nominations. Renumbered from IPC Section 171B.",
-    "tags": ["electoral bribery", "gratification", "public policy exception", "vote buying"],
+    "tags": [
+      "electoral bribery",
+      "gratification",
+      "public policy exception",
+      "vote buying"
+    ],
     "verified": false,
-    "source": "BNS Section 170; IPC Section 171B"
+    "source": "BNS Section 170; IPC Section 171B",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-171",
-    "bns": ["171"],
-    "ipc": ["171C"],
+    "bns": [
+      "171"
+    ],
+    "ipc": [
+      "171C"
+    ],
     "title": "Undue influence at elections",
     "chapter": "IX",
     "change": "renumbered",
@@ -43,14 +71,26 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171F.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 174.",
     "explanation": "Guarantees free voter choice by criminalizing voter coercion, intimidation, social boycotts, or invoking divine displeasure. Renumbered from IPC Section 171C.",
-    "tags": ["undue influence", "voter coercion", "spiritual threat", "free franchise"],
+    "tags": [
+      "undue influence",
+      "voter coercion",
+      "spiritual threat",
+      "free franchise"
+    ],
     "verified": false,
-    "source": "BNS Section 171; IPC Section 171C"
+    "source": "BNS Section 171; IPC Section 171C",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-172",
-    "bns": ["172"],
-    "ipc": ["171D"],
+    "bns": [
+      "172"
+    ],
+    "ipc": [
+      "171D"
+    ],
     "title": "Personation at elections",
     "chapter": "IX",
     "change": "renumbered",
@@ -59,14 +99,26 @@
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171F.",
     "punishment_new": "Substantive definition; punishment prescribed under BNS Section 174.",
     "explanation": "Criminalizes bogus voting, impersonating deceased or absent voters, and multiple voting. Renumbered from IPC Section 171D.",
-    "tags": ["voter personation", "bogus voting", "electoral fraud", "identity fraud"],
+    "tags": [
+      "voter personation",
+      "bogus voting",
+      "electoral fraud",
+      "identity fraud"
+    ],
     "verified": false,
-    "source": "BNS Section 172; IPC Section 171D"
+    "source": "BNS Section 172; IPC Section 171D",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-173",
-    "bns": ["173"],
-    "ipc": ["171E"],
+    "bns": [
+      "173"
+    ],
+    "ipc": [
+      "171E"
+    ],
     "title": "Punishment for bribery",
     "chapter": "IX",
     "change": "renumbered",
@@ -75,14 +127,25 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both; treating: fine only (IPC Section 171E).",
     "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both; treating: fine only (BNS Section 173).",
     "explanation": "Prescribes sentencing for electoral bribery, differentiating direct bribery from petty bribery by treating (hospitality/food). Renumbered from IPC Section 171E.",
-    "tags": ["bribery punishment", "treating", "electoral corruption"],
+    "tags": [
+      "bribery punishment",
+      "treating",
+      "electoral corruption"
+    ],
     "verified": false,
-    "source": "BNS Section 173; IPC Section 171E"
+    "source": "BNS Section 173; IPC Section 171E",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-174",
-    "bns": ["174"],
-    "ipc": ["171F"],
+    "bns": [
+      "174"
+    ],
+    "ipc": [
+      "171F"
+    ],
     "title": "Punishment for undue influence or personation at an election",
     "chapter": "IX",
     "change": "renumbered",
@@ -91,14 +154,25 @@
     "punishment_old": "Imprisonment up to 1 year, or fine, or both (IPC Section 171F).",
     "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both (BNS Section 174).",
     "explanation": "Punishes electoral intimidation and fraudulent voter impersonation with up to one year imprisonment or fine. Renumbered from IPC Section 171F.",
-    "tags": ["undue influence penalty", "personation penalty", "electoral integrity"],
+    "tags": [
+      "undue influence penalty",
+      "personation penalty",
+      "electoral integrity"
+    ],
     "verified": false,
-    "source": "BNS Section 174; IPC Section 171F"
+    "source": "BNS Section 174; IPC Section 171F",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-175",
-    "bns": ["175"],
-    "ipc": ["171G"],
+    "bns": [
+      "175"
+    ],
+    "ipc": [
+      "171G"
+    ],
     "title": "False statement in connection with an election",
     "chapter": "IX",
     "change": "renumbered",
@@ -107,14 +181,26 @@
     "punishment_old": "Fine (IPC Section 171G).",
     "punishment_new": "Fine (BNS Section 175).",
     "explanation": "Penalizes malicious character assassination, smears, and fabricated factual assertions directed against candidates to manipulate election outcomes. Renumbered from IPC Section 171G.",
-    "tags": ["false statement", "campaign smear", "candidate character", "election defamation"],
+    "tags": [
+      "false statement",
+      "campaign smear",
+      "candidate character",
+      "election defamation"
+    ],
     "verified": false,
-    "source": "BNS Section 175; IPC Section 171G"
+    "source": "BNS Section 175; IPC Section 171G",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-176",
-    "bns": ["176"],
-    "ipc": ["171H"],
+    "bns": [
+      "176"
+    ],
+    "ipc": [
+      "171H"
+    ],
     "title": "Illegal payments in connection with an election",
     "chapter": "IX",
     "change": "renumbered",
@@ -123,14 +209,25 @@
     "punishment_old": "Fine up to ₹500 (IPC Section 171H).",
     "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 176).",
     "explanation": "Enforces election spending transparency by penalizing unauthorized third-party political financing, increasing the maximum fine tenfold from ₹500 to ₹5,000. Renumbered from IPC Section 171H.",
-    "tags": ["unauthorized expenses", "campaign finance", "fine revision"],
+    "tags": [
+      "unauthorized expenses",
+      "campaign finance",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 176; IPC Section 171H"
+    "source": "BNS Section 176; IPC Section 171H",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-177",
-    "bns": ["177"],
-    "ipc": ["171I"],
+    "bns": [
+      "177"
+    ],
+    "ipc": [
+      "171I"
+    ],
     "title": "Failure to keep election accounts",
     "chapter": "IX",
     "change": "renumbered",
@@ -139,8 +236,16 @@
     "punishment_old": "Fine up to ₹500 (IPC Section 171I).",
     "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 177).",
     "explanation": "Penalizes candidates and agents who fail to maintain statutory campaign accounting logs, raising the maximum fine from ₹500 to ₹5,000. Renumbered from IPC Section 171I.",
-    "tags": ["election accounts", "audit failure", "campaign audit", "fine revision"],
+    "tags": [
+      "election accounts",
+      "audit failure",
+      "campaign audit",
+      "fine revision"
+    ],
     "verified": false,
-    "source": "BNS Section 177; IPC Section 171I"
+    "source": "BNS Section 177; IPC Section 171I",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

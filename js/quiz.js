@@ -4,17 +4,20 @@
  */
 
 import { storage } from './storage.js';
+import { glossaryManager } from './glossary.js';
 
 export const quizEngine = {
   sections: [],
   scenarios: [],
+  cases: [],
   activeSession: null,
   flashcardIndex: 0,
   flashcardPool: [],
 
-  init(sections, scenarios) {
+  init(sections, scenarios, cases = []) {
     this.sections = sections || [];
     this.scenarios = scenarios || [];
+    this.cases = cases || [];
   },
 
   formatSectionArray(arr, fallback = '') {
@@ -29,6 +32,38 @@ export const quizEngine = {
   // 1. Question Generators
   // -------------------------------------------------------------------
   generateQuiz({ mode = 'mixed', chapter = 'all', difficulty = 'medium', questionCount = 8 } = {}) {
+    if (mode === 'glossary_meaning' || mode === 'glossary_reverse') {
+      const gQuestions = glossaryManager.generateQuizQuestions(mode, questionCount);
+      this.activeSession = {
+        mode,
+        chapter: 'Glossary',
+        difficulty,
+        questions: gQuestions,
+        currentIndex: 0,
+        score: 0,
+        answers: [],
+        timer: null,
+        timerInterval: null
+      };
+      return this.activeSession;
+    }
+
+    if (mode === 'cases') {
+      const cQuestions = this.generateCaseQuestions(questionCount, chapter);
+      this.activeSession = {
+        mode,
+        chapter,
+        difficulty,
+        questions: cQuestions,
+        currentIndex: 0,
+        score: 0,
+        answers: [],
+        timer: null,
+        timerInterval: null
+      };
+      return this.activeSession;
+    }
+
     let pool = this.sections.filter(s => {
       const hasIpc = Array.isArray(s.ipc) ? s.ipc.length > 0 && s.ipc[0] !== 'None' : (s.ipc && s.ipc !== 'None');
       const hasBns = Array.isArray(s.bns) ? s.bns.length > 0 && s.bns[0] !== 'Omitted' && s.bns[0] !== 'No direct BNS equivalent' : (s.bns && s.bns !== 'Omitted');
@@ -75,6 +110,12 @@ export const quizEngine = {
         sectionId: sc.section
       });
       if (sc.section) usedSections.add(sc.section);
+    }
+
+    // 1b. Include 1-2 Landmark Case questions in mixed mode if available
+    if (mode === 'mixed' && this.cases && this.cases.length >= 4) {
+      const caseQs = this.generateCaseQuestions(Math.min(2, questionCount - questions.length), chapter);
+      questions.push(...caseQs);
     }
 
     // 2. Auto-generate Section & True/False Questions across all chapters
@@ -153,6 +194,60 @@ export const quizEngine = {
     };
 
     return this.activeSession;
+  },
+
+  generateCaseQuestions(count = 8, chapter = 'all') {
+    if (!this.cases || this.cases.length < 4) return [];
+    let pool = this.cases.slice();
+    if (chapter !== 'all') {
+      const secIds = new Set(this.sections.filter(s => s.chapter === chapter).map(s => s.id));
+      const chCases = pool.filter(c => (c.maps_to || []).some(id => secIds.has(id)));
+      if (chCases.length >= 2) pool = chCases;
+    }
+
+    const picked = pool.sort(() => 0.5 - Math.random()).slice(0, count);
+    return picked.map((c, idx) => {
+      const askPrinciple = idx % 2 === 0;
+      const targetSecId = (c.maps_to && c.maps_to[0]) || '';
+      const targetSec = this.sections.find(s => s.id === targetSecId);
+
+      if (askPrinciple) {
+        const wrongPrinciples = this.cases
+          .filter(x => x.id !== c.id && x.principle !== c.principle)
+          .sort(() => 0.5 - Math.random())
+          .slice(0, 3)
+          .map(x => x.principle);
+        const opts = [c.principle, ...wrongPrinciples].sort(() => 0.5 - Math.random());
+        return {
+          type: 'case_principle',
+          chapter: targetSec ? targetSec.chapter : 'Cases',
+          prompt: `Which legal principle was laid down in ${c.name} (${c.year})?`,
+          options: opts,
+          correctIndex: opts.indexOf(c.principle),
+          explanation: `${c.name} (decided under ${c.decided_under}): ${c.holding}`,
+          sectionId: targetSecId
+        };
+      } else {
+        const correctLabel = targetSec
+          ? `BNS § ${this.formatSectionArray(targetSec.bns)} (${targetSec.title})`
+          : c.decided_under;
+        const wrongSecs = this.sections
+          .filter(s => s.id !== targetSecId && Array.isArray(s.bns) && s.bns[0] !== 'No direct BNS equivalent')
+          .sort(() => 0.5 - Math.random())
+          .slice(0, 3)
+          .map(s => `BNS § ${this.formatSectionArray(s.bns)} (${s.title})`);
+        const opts = [correctLabel, ...wrongSecs].sort(() => 0.5 - Math.random());
+        return {
+          type: 'case_section',
+          chapter: targetSec ? targetSec.chapter : 'Cases',
+          prompt: `Which BNS section corresponds to the landmark judgment ${c.name} (decided under ${c.decided_under})?`,
+          options: opts,
+          correctIndex: opts.indexOf(correctLabel),
+          explanation: `${c.name}: ${c.holding}`,
+          sectionId: targetSecId
+        };
+      }
+    });
   },
 
   getPlausibleBnsOptions(targetSec, pool, difficulty) {

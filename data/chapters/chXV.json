@@ -1,8 +1,12 @@
 [
   {
     "id": "bns-270",
-    "bns": ["270"],
-    "ipc": ["268"],
+    "bns": [
+      "270"
+    ],
+    "ipc": [
+      "268"
+    ],
     "title": "Public nuisance",
     "chapter": "XV",
     "change": "renumbered",
@@ -11,14 +15,26 @@
     "punishment_old": "Defined only; punishment provided in Section 290 (fine up to Rs. 200)",
     "punishment_new": "Defined provision; general punishment provided in Section 297 (fine up to Rs. 1,000)",
     "explanation": "BNS Section 270 replaces IPC Section 268 defining public nuisance without substantial alteration of core elements. It covers acts or omissions causing common injury, danger, or annoyance to the public. General punishment is linked to Section 297.",
-    "tags": ["public nuisance", "public health", "annoyance", "sanitation"],
+    "tags": [
+      "public nuisance",
+      "public health",
+      "annoyance",
+      "sanitation"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-271",
-    "bns": ["271"],
-    "ipc": ["269"],
+    "bns": [
+      "271"
+    ],
+    "ipc": [
+      "269"
+    ],
     "title": "Negligent act likely to spread infection of disease dangerous to life",
     "chapter": "XV",
     "change": "modified",
@@ -27,14 +43,27 @@
     "punishment_old": "Imprisonment up to 6 months, or fine, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine, or both",
     "explanation": "BNS Section 271 replaces IPC Section 269 for negligent transmission of life-threatening infectious disease. The provision modernizes epidemic control enforcement while retaining the six-month penalty ceiling. Fines have been revised to contemporary standards.",
-    "tags": ["epidemic", "infection", "disease", "public health", "quarantine"],
+    "tags": [
+      "epidemic",
+      "infection",
+      "disease",
+      "public health",
+      "quarantine"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-272",
-    "bns": ["272"],
-    "ipc": ["270"],
+    "bns": [
+      "272"
+    ],
+    "ipc": [
+      "270"
+    ],
     "title": "Malignant act likely to spread infection of disease dangerous to life",
     "chapter": "XV",
     "change": "renumbered",
@@ -43,14 +72,27 @@
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
     "punishment_new": "Imprisonment up to 2 years, or fine, or both",
     "explanation": "BNS Section 272 corresponds to IPC Section 270 covering deliberate and malicious propagation of dangerous disease. The mens rea requires malice rather than mere negligence, attracting heavier imprisonment up to 2 years.",
-    "tags": ["malignant act", "infection", "public health", "biosecurity", "epidemic"],
+    "tags": [
+      "malignant act",
+      "infection",
+      "public health",
+      "biosecurity",
+      "epidemic"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-273",
-    "bns": ["273"],
-    "ipc": ["271"],
+    "bns": [
+      "273"
+    ],
+    "ipc": [
+      "271"
+    ],
     "title": "Disobedience to quarantine rule",
     "chapter": "XV",
     "change": "renumbered",
@@ -59,14 +101,27 @@
     "punishment_old": "Imprisonment up to 6 months, or fine, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine, or both",
     "explanation": "BNS Section 273 replaces IPC Section 271 punishing breach of official quarantine and isolation orders. The provision penalizes willful disregard of epidemic containment protocols established by public authorities.",
-    "tags": ["quarantine", "isolation", "epidemic", "public health", "containment"],
+    "tags": [
+      "quarantine",
+      "isolation",
+      "epidemic",
+      "public health",
+      "containment"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-274",
-    "bns": ["274"],
-    "ipc": ["272"],
+    "bns": [
+      "274"
+    ],
+    "ipc": [
+      "272"
+    ],
     "title": "Adulteration of food or drink intended for sale",
     "chapter": "XV",
     "change": "modified",
@@ -75,14 +130,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 274 penalizes making food or drink noxious by adulteration for commercial sale, replacing IPC Section 272. The monetary fine ceiling has been elevated to reflect modern economic standards.",
-    "tags": ["food adulteration", "public health", "consumer safety", "toxic food"],
+    "tags": [
+      "food adulteration",
+      "public health",
+      "consumer safety",
+      "toxic food"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-275",
-    "bns": ["275"],
-    "ipc": ["273"],
+    "bns": [
+      "275"
+    ],
+    "ipc": [
+      "273"
+    ],
     "title": "Sale of noxious food or drink",
     "chapter": "XV",
     "change": "modified",
@@ -91,14 +158,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 275 replaces IPC Section 273 punishing vendors who market noxious or spoiled food and beverage. It enforces food safety standards alongside consumer protection statutes.",
-    "tags": ["noxious food", "contaminated drink", "food safety", "public health"],
+    "tags": [
+      "noxious food",
+      "contaminated drink",
+      "food safety",
+      "public health"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-276",
-    "bns": ["276"],
-    "ipc": ["274"],
+    "bns": [
+      "276"
+    ],
+    "ipc": [
+      "274"
+    ],
     "title": "Adulteration of drugs",
     "chapter": "XV",
     "change": "modified",
@@ -107,14 +186,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 276 replaces IPC Section 274 for adulterating medicinal drugs and pharmaceutical preparations. The maximum term of imprisonment has been enhanced to 1 year to deter counterfeit and spurious pharmaceuticals.",
-    "tags": ["drug adulteration", "pharmaceuticals", "counterfeit medicine", "public health"],
+    "tags": [
+      "drug adulteration",
+      "pharmaceuticals",
+      "counterfeit medicine",
+      "public health"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-277",
-    "bns": ["277"],
-    "ipc": ["275"],
+    "bns": [
+      "277"
+    ],
+    "ipc": [
+      "275"
+    ],
     "title": "Sale of adulterated drugs",
     "chapter": "XV",
     "change": "modified",
@@ -123,14 +214,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 277 replaces IPC Section 275 penalizing the commercial dispensing or sale of adulterated medicines. The enhanced punishment of up to 1 year imprisonment reinforces stricter medicine distribution controls.",
-    "tags": ["spurious drugs", "pharmacy", "medical supply", "public health"],
+    "tags": [
+      "spurious drugs",
+      "pharmacy",
+      "medical supply",
+      "public health"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-278",
-    "bns": ["278"],
-    "ipc": ["276"],
+    "bns": [
+      "278"
+    ],
+    "ipc": [
+      "276"
+    ],
     "title": "Sale of drug as a different drug or preparation",
     "chapter": "XV",
     "change": "modified",
@@ -139,14 +242,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 278 replaces IPC Section 276 for fraudulent substitution of medicines upon sale. Knowingly substituting one drug for another poses grave patient danger and now carries up to 1 year imprisonment.",
-    "tags": ["drug substitution", "medical fraud", "patient safety", "pharmacy"],
+    "tags": [
+      "drug substitution",
+      "medical fraud",
+      "patient safety",
+      "pharmacy"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-279",
-    "bns": ["279"],
-    "ipc": ["277"],
+    "bns": [
+      "279"
+    ],
+    "ipc": [
+      "277"
+    ],
     "title": "Fouling water of public spring or reservoir",
     "chapter": "XV",
     "change": "modified",
@@ -155,14 +270,26 @@
     "punishment_old": "Imprisonment up to 3 months, or fine up to Rs. 500, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 279 replaces IPC Section 277 punishing pollution or fouling of public water sources. The term of imprisonment has been doubled to 6 months and fine increased to deter environmental and drinking water contamination.",
-    "tags": ["water pollution", "public reservoir", "drinking water", "environment"],
+    "tags": [
+      "water pollution",
+      "public reservoir",
+      "drinking water",
+      "environment"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-280",
-    "bns": ["280"],
-    "ipc": ["278"],
+    "bns": [
+      "280"
+    ],
+    "ipc": [
+      "278"
+    ],
     "title": "Making atmosphere noxious to health",
     "chapter": "XV",
     "change": "modified",
@@ -171,14 +298,26 @@
     "punishment_old": "Fine up to Rs. 500",
     "punishment_new": "Fine up to Rs. 1,000",
     "explanation": "BNS Section 280 replaces IPC Section 278 penalizing atmospheric air pollution that creates a health hazard. It penalizes polluting emissions and noxious air discharge affecting residents and passers-by.",
-    "tags": ["air pollution", "noxious emissions", "environmental safety", "public health"],
+    "tags": [
+      "air pollution",
+      "noxious emissions",
+      "environmental safety",
+      "public health"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-281",
-    "bns": ["281"],
-    "ipc": ["279"],
+    "bns": [
+      "281"
+    ],
+    "ipc": [
+      "279"
+    ],
     "title": "Rash driving or riding on a public way",
     "chapter": "XV",
     "change": "modified",
@@ -187,14 +326,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "explanation": "BNS Section 281 replaces IPC Section 279 for rash and negligent driving on public thoroughfares. It remains one of the most frequently invoked traffic offence sections in criminal litigation.",
-    "tags": ["rash driving", "road safety", "traffic offence", "negligence"],
+    "tags": [
+      "rash driving",
+      "road safety",
+      "traffic offence",
+      "negligence"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-282",
-    "bns": ["282"],
-    "ipc": ["280"],
+    "bns": [
+      "282"
+    ],
+    "ipc": [
+      "280"
+    ],
     "title": "Rash navigation of vessel",
     "chapter": "XV",
     "change": "renumbered",
@@ -203,14 +354,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 10,000, or both",
     "explanation": "BNS Section 282 replaces IPC Section 280 for reckless navigation of water vessels. The fine ceiling has been updated to Rs. 10,000 to deter reckless boating and maritime navigation.",
-    "tags": ["navigation", "maritime safety", "vessel", "boating negligence"],
+    "tags": [
+      "navigation",
+      "maritime safety",
+      "vessel",
+      "boating negligence"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-283",
-    "bns": ["283"],
-    "ipc": ["281"],
+    "bns": [
+      "283"
+    ],
+    "ipc": [
+      "281"
+    ],
     "title": "Exhibition of false light, mark or buoy",
     "chapter": "XV",
     "change": "renumbered",
@@ -219,14 +382,26 @@
     "punishment_old": "Imprisonment up to 7 years, or fine, or both",
     "punishment_new": "Imprisonment up to 7 years, or fine, or both",
     "explanation": "BNS Section 283 replaces IPC Section 281 penalizing the deceptive display of navigation lights, buoys, or sea marks. Intentionally misleading mariners carries severe imprisonment up to 7 years due to the danger of shipwrecks.",
-    "tags": ["maritime beacon", "false light", "navigation buoy", "shipwreck"],
+    "tags": [
+      "maritime beacon",
+      "false light",
+      "navigation buoy",
+      "shipwreck"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-284",
-    "bns": ["284"],
-    "ipc": ["282"],
+    "bns": [
+      "284"
+    ],
+    "ipc": [
+      "282"
+    ],
     "title": "Conveying person by water for hire in unsafe or overloaded vessel",
     "chapter": "XV",
     "change": "modified",
@@ -235,14 +410,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 284 replaces IPC Section 282 penalizing ferry and boat operators who overload vessels or operate unseaworthy craft for commercial passenger transit. The fine limit has been elevated to Rs. 5,000.",
-    "tags": ["ferry safety", "overloaded boat", "passenger transit", "public safety"],
+    "tags": [
+      "ferry safety",
+      "overloaded boat",
+      "passenger transit",
+      "public safety"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-285",
-    "bns": ["285"],
-    "ipc": ["283"],
+    "bns": [
+      "285"
+    ],
+    "ipc": [
+      "283"
+    ],
     "title": "Danger or obstruction in public way or line of navigation",
     "chapter": "XV",
     "change": "modified",
@@ -251,14 +438,26 @@
     "punishment_old": "Fine up to Rs. 200",
     "punishment_new": "Fine up to Rs. 5,000",
     "explanation": "BNS Section 285 replaces IPC Section 283 penalizing unauthorized road or waterway blockades. The maximum fine has been raised significantly from Rs. 200 to Rs. 5,000 to deter unlawful public encroachments.",
-    "tags": ["public obstruction", "road blockade", "navigation hazard", "public way"],
+    "tags": [
+      "public obstruction",
+      "road blockade",
+      "navigation hazard",
+      "public way"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-286",
-    "bns": ["286"],
-    "ipc": ["284"],
+    "bns": [
+      "286"
+    ],
+    "ipc": [
+      "284"
+    ],
     "title": "Negligent conduct with respect to poisonous substance",
     "chapter": "XV",
     "change": "modified",
@@ -267,14 +466,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 286 replaces IPC Section 284 penalizing reckless storage or handling of toxic and poisonous chemicals. The updated monetary fine ceiling strengthens accountability for industrial and chemical safety.",
-    "tags": ["poison", "toxic chemical", "hazardous materials", "chemical safety"],
+    "tags": [
+      "poison",
+      "toxic chemical",
+      "hazardous materials",
+      "chemical safety"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-287",
-    "bns": ["287"],
-    "ipc": ["285"],
+    "bns": [
+      "287"
+    ],
+    "ipc": [
+      "285"
+    ],
     "title": "Negligent conduct with respect to fire or combustible matter",
     "chapter": "XV",
     "change": "modified",
@@ -283,14 +494,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 2,000, or both",
     "explanation": "BNS Section 287 replaces IPC Section 285 penalizing negligent handling of fire, inflammable liquids, or combustible materials. It addresses fire hazards endangering human safety and surrounding structures.",
-    "tags": ["fire safety", "combustible matter", "negligence", "fire hazard"],
+    "tags": [
+      "fire safety",
+      "combustible matter",
+      "negligence",
+      "fire hazard"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-288",
-    "bns": ["288"],
-    "ipc": ["286"],
+    "bns": [
+      "288"
+    ],
+    "ipc": [
+      "286"
+    ],
     "title": "Negligent conduct with respect to explosive substance",
     "chapter": "XV",
     "change": "modified",
@@ -299,14 +522,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 288 replaces IPC Section 286 penalizing reckless handling, transit, or storage of explosives and fireworks. Penalties combine imprisonment up to 6 months with enhanced fine provisions.",
-    "tags": ["explosives", "fireworks", "hazardous storage", "public safety"],
+    "tags": [
+      "explosives",
+      "fireworks",
+      "hazardous storage",
+      "public safety"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-289",
-    "bns": ["289"],
-    "ipc": ["287"],
+    "bns": [
+      "289"
+    ],
+    "ipc": [
+      "287"
+    ],
     "title": "Negligent conduct with respect to machinery",
     "chapter": "XV",
     "change": "modified",
@@ -315,14 +550,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 289 replaces IPC Section 287 governing factory and machinery maintenance negligence. Owners and operators must implement adequate safeguards to prevent worker and bystander injury.",
-    "tags": ["machinery", "industrial safety", "factory negligence", "occupational hazard"],
+    "tags": [
+      "machinery",
+      "industrial safety",
+      "factory negligence",
+      "occupational hazard"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-290",
-    "bns": ["290"],
-    "ipc": ["288"],
+    "bns": [
+      "290"
+    ],
+    "ipc": [
+      "288"
+    ],
     "title": "Negligent conduct with respect to pulling down, repairing or constructing buildings",
     "chapter": "XV",
     "change": "modified",
@@ -331,14 +578,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 290 replaces IPC Section 288 governing construction, demolition, and building renovation hazards. It explicitly covers modern structural construction alongside pulling down or repairing dilapidated buildings.",
-    "tags": ["construction safety", "demolition", "structural hazard", "building collapse"],
+    "tags": [
+      "construction safety",
+      "demolition",
+      "structural hazard",
+      "building collapse"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-291",
-    "bns": ["291"],
-    "ipc": ["289"],
+    "bns": [
+      "291"
+    ],
+    "ipc": [
+      "289"
+    ],
     "title": "Negligent conduct with respect to animal",
     "chapter": "XV",
     "change": "modified",
@@ -347,14 +606,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
     "explanation": "BNS Section 291 replaces IPC Section 289 for negligent supervision of dangerous pets or animals. Owners who fail to restrain aggressive animals causing public danger face imprisonment up to 6 months or fine up to Rs. 5,000.",
-    "tags": ["animal negligence", "dangerous animals", "pet owner liability", "public safety"],
+    "tags": [
+      "animal negligence",
+      "dangerous animals",
+      "pet owner liability",
+      "public safety"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-292",
-    "bns": ["292"],
-    "ipc": ["291"],
+    "bns": [
+      "292"
+    ],
+    "ipc": [
+      "291"
+    ],
     "title": "Continuance of nuisance after injunction to discontinue",
     "chapter": "XV",
     "change": "renumbered",
@@ -363,14 +634,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine, or both",
     "punishment_new": "Imprisonment up to 6 months, or fine, or both",
     "explanation": "BNS Section 292 replaces IPC Section 291 for persisting in a public nuisance despite formal magisterial injunctions. Disregarding lawful restraining orders elevates nuisance to a criminal misdemeanor punishable with up to 6 months imprisonment.",
-    "tags": ["nuisance injunction", "magisterial order", "repeat nuisance", "public order"],
+    "tags": [
+      "nuisance injunction",
+      "magisterial order",
+      "repeat nuisance",
+      "public order"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-293",
-    "bns": ["293"],
-    "ipc": ["292"],
+    "bns": [
+      "293"
+    ],
+    "ipc": [
+      "292"
+    ],
     "title": "Sale, etc., of obscene books, etc.",
     "chapter": "XV",
     "change": "modified",
@@ -379,14 +662,26 @@
     "punishment_old": "First conviction: up to 2 years and fine up to Rs. 2,000; repeat: up to 5 years and fine up to Rs. 5,000",
     "punishment_new": "First conviction: up to 2 years and fine up to Rs. 5,000; repeat: up to 5 years and fine up to Rs. 10,000",
     "explanation": "BNS Section 293 replaces IPC Section 292 governing obscenity in published materials, books, and artistic representations. Fines for first and repeat convictions have been updated while preserving statutory exceptions for religious or genuine artistic bona fides.",
-    "tags": ["obscenity", "obscene publications", "public decency", "censorship"],
+    "tags": [
+      "obscenity",
+      "obscene publications",
+      "public decency",
+      "censorship"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-294",
-    "bns": ["294"],
-    "ipc": ["293"],
+    "bns": [
+      "294"
+    ],
+    "ipc": [
+      "293"
+    ],
     "title": "Sale, etc., of obscene objects to child or young person",
     "chapter": "XV",
     "change": "modified",
@@ -395,14 +690,26 @@
     "punishment_old": "First conviction: up to 3 years and fine up to Rs. 2,000; repeat: up to 7 years and fine up to Rs. 5,000",
     "punishment_new": "First conviction: up to 3 years and fine up to Rs. 5,000; repeat: up to 7 years and fine up to Rs. 10,000",
     "explanation": "BNS Section 294 replaces IPC Section 293 aligning the threshold age with the universal minority age of 18 years (previously 20 years under IPC). It prescribes strict punishment up to 3 years for first conviction and up to 7 years for repeats.",
-    "tags": ["child protection", "minor protection", "obscene objects", "youth decency"],
+    "tags": [
+      "child protection",
+      "minor protection",
+      "obscene objects",
+      "youth decency"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-295",
-    "bns": ["295"],
-    "ipc": ["294"],
+    "bns": [
+      "295"
+    ],
+    "ipc": [
+      "294"
+    ],
     "title": "Obscene acts and songs",
     "chapter": "XV",
     "change": "renumbered",
@@ -411,14 +718,26 @@
     "punishment_old": "Imprisonment up to 3 months, or fine, or both",
     "punishment_new": "Imprisonment up to 3 months, or fine, or both",
     "explanation": "BNS Section 295 replaces IPC Section 294 punishing obscene acts or indecent songs performed in public places causing annoyance. The essential requirement of proving public annoyance remains intact.",
-    "tags": ["obscene act", "obscene songs", "public annoyance", "decency"],
+    "tags": [
+      "obscene act",
+      "obscene songs",
+      "public annoyance",
+      "decency"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-296",
-    "bns": ["296"],
-    "ipc": ["294A"],
+    "bns": [
+      "296"
+    ],
+    "ipc": [
+      "294A"
+    ],
     "title": "Keeping lottery office",
     "chapter": "XV",
     "change": "modified",
@@ -427,14 +746,26 @@
     "punishment_old": "Imprisonment up to 6 months, or fine, or both; publishing proposals: fine up to Rs. 1,000",
     "punishment_new": "Imprisonment up to 6 months, or fine, or both; publishing proposals: fine up to Rs. 5,000",
     "explanation": "BNS Section 296 replaces IPC Section 294A regulating unauthorized lottery offices and promotional lottery literature. State-authorized lotteries remain exempted while unauthorized commercial draws face up to 6 months imprisonment.",
-    "tags": ["lottery", "gambling", "unauthorized lottery", "public morals"],
+    "tags": [
+      "lottery",
+      "gambling",
+      "unauthorized lottery",
+      "public morals"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   },
   {
     "id": "bns-297",
-    "bns": ["297"],
-    "ipc": ["290"],
+    "bns": [
+      "297"
+    ],
+    "ipc": [
+      "290"
+    ],
     "title": "Punishment for public nuisance in cases not otherwise provided for",
     "chapter": "XV",
     "change": "modified",
@@ -443,8 +774,16 @@
     "punishment_old": "Fine up to Rs. 200",
     "punishment_new": "Fine up to Rs. 1,000",
     "explanation": "BNS Section 297 replaces IPC Section 290 as the omnibus sentencing clause for public nuisances not covered by specific penal provisions. The maximum fine is increased fivefold from Rs. 200 to Rs. 1,000.",
-    "tags": ["public nuisance", "omnibus punishment", "general nuisance", "fine"],
+    "tags": [
+      "public nuisance",
+      "omnibus punishment",
+      "general nuisance",
+      "fine"
+    ],
     "verified": false,
-    "source": ""
+    "source": "",
+    "punishment": null,
+    "classification": null,
+    "related": null
   }
 ]

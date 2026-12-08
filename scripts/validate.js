@@ -14,6 +14,77 @@ const chaptersIndexPath = path.join(__dirname, '..', 'data', 'chapters.json');
 const chaptersDir = path.join(__dirname, '..', 'data', 'chapters');
 const scenariosPath = path.join(__dirname, '..', 'data', 'quiz_scenarios.json');
 const omittedPath = path.join(__dirname, '..', 'data', 'omitted_ipc.json');
+const relationsPath = path.join(__dirname, '..', 'data', 'relations.json');
+const bnssPath = path.join(__dirname, '..', 'data', 'bnss_sections.json');
+const bsaPath = path.join(__dirname, '..', 'data', 'bsa_sections.json');
+
+function validatePunishmentBlock(p, label) {
+  const errors = [];
+  if (!p || typeof p !== 'object') return errors;
+
+  const validFine = ['none', 'with_fine', 'fine_only', 'unspecified'];
+  const validRigorous = ['rigorous', 'simple', 'either', 'unspecified'];
+
+  if (p.fine && !validFine.includes(p.fine)) {
+    errors.push(`${label}: Invalid punishment.fine '${p.fine}'`);
+  }
+  if (p.rigorous && !validRigorous.includes(p.rigorous)) {
+    errors.push(`${label}: Invalid punishment.rigorous '${p.rigorous}'`);
+  }
+  if (p.imprisonment_min_months !== null && p.imprisonment_min_months !== undefined) {
+    if (typeof p.imprisonment_min_months !== 'number' || p.imprisonment_min_months < 0) {
+      errors.push(`${label}: imprisonment_min_months must be >= 0 or null`);
+    }
+  }
+  if (p.imprisonment_max_months !== null && p.imprisonment_max_months !== undefined) {
+    if (typeof p.imprisonment_max_months !== 'number' || p.imprisonment_max_months < 0) {
+      errors.push(`${label}: imprisonment_max_months must be >= 0 or null`);
+    }
+  }
+  if (
+    typeof p.imprisonment_min_months === 'number' &&
+    typeof p.imprisonment_max_months === 'number' &&
+    p.imprisonment_min_months > p.imprisonment_max_months
+  ) {
+    errors.push(`${label}: Impossible punishment range (min ${p.imprisonment_min_months} > max ${p.imprisonment_max_months})`);
+  }
+  if (p.death === true && p.fine === 'fine_only') {
+    errors.push(`${label}: Impossible punishment combination (death: true with fine: 'fine_only')`);
+  }
+  if (p.life_imprisonment === true && p.fine === 'fine_only') {
+    errors.push(`${label}: Impossible punishment combination (life_imprisonment: true with fine: 'fine_only')`);
+  }
+  if (
+    p.fine === 'fine_only' &&
+    ((typeof p.imprisonment_min_months === 'number' && p.imprisonment_min_months > 0) ||
+      (typeof p.imprisonment_max_months === 'number' && p.imprisonment_max_months > 0))
+  ) {
+    errors.push(`${label}: Impossible punishment combination (fine_only with imprisonment > 0)`);
+  }
+  return errors;
+}
+
+function validateClassificationBlock(c, label) {
+  const errors = [];
+  if (!c || typeof c !== 'object') return errors;
+
+  const validCompoundable = ['yes', 'with_permission', 'no', null];
+  const validTriable = ['magistrate', 'sessions', 'any_magistrate', null];
+
+  if (c.cognizable !== null && c.cognizable !== undefined && typeof c.cognizable !== 'boolean') {
+    errors.push(`${label}: classification.cognizable must be boolean or null`);
+  }
+  if (c.bailable !== null && c.bailable !== undefined && typeof c.bailable !== 'boolean') {
+    errors.push(`${label}: classification.bailable must be boolean or null`);
+  }
+  if (c.compoundable !== undefined && !validCompoundable.includes(c.compoundable)) {
+    errors.push(`${label}: Invalid classification.compoundable '${c.compoundable}'`);
+  }
+  if (c.triable_by !== undefined && !validTriable.includes(c.triable_by)) {
+    errors.push(`${label}: Invalid classification.triable_by '${c.triable_by}'`);
+  }
+  return errors;
+}
 
 function validate() {
   console.log('--- Validating BNS Mapper Chapter Datasets & Range Boundaries ---');
@@ -139,6 +210,30 @@ function validate() {
           }
         });
       }
+
+      // Validate punishment object & variants
+      if (entry.punishment !== undefined && entry.punishment !== null) {
+        const pErrors = validatePunishmentBlock(entry.punishment, label);
+        pErrors.forEach(e => { console.error(e); totalErrors++; });
+        if (Array.isArray(entry.punishment.variants)) {
+          entry.punishment.variants.forEach((v, vIdx) => {
+            const vErrors = validatePunishmentBlock(v, `${label} variant[${vIdx}]`);
+            vErrors.forEach(e => { console.error(e); totalErrors++; });
+          });
+        }
+      }
+
+      // Validate classification object & variants
+      if (entry.classification !== undefined && entry.classification !== null) {
+        const cErrors = validateClassificationBlock(entry.classification, label);
+        cErrors.forEach(e => { console.error(e); totalErrors++; });
+        if (Array.isArray(entry.classification.variants)) {
+          entry.classification.variants.forEach((v, vIdx) => {
+            const vErrors = validateClassificationBlock(v, `${label} classVariant[${vIdx}]`);
+            vErrors.forEach(e => { console.error(e); totalErrors++; });
+          });
+        }
+      }
     });
 
     console.log(`✔ Chapter ${chMeta.chapter} (${chMeta.title}): ${list.length} sections validated [Range: ${chMeta.range}].`);
@@ -222,6 +317,178 @@ function validate() {
       });
       console.log(`✔ Omitted IPC Provisions: ${omitted.length} provisions validated.`);
     }
+  }
+
+  // Validate Hand-Reviewed Relations (data/relations.json)
+  if (fs.existsSync(relationsPath)) {
+    const validIds = new Set(seenIds);
+    if (fs.existsSync(bnssPath)) {
+      JSON.parse(fs.readFileSync(bnssPath, 'utf8')).forEach(s => validIds.add(s.id));
+    }
+    if (fs.existsSync(bsaPath)) {
+      JSON.parse(fs.readFileSync(bsaPath, 'utf8')).forEach(s => validIds.add(s.id));
+    }
+
+    let relations = [];
+    try {
+      relations = JSON.parse(fs.readFileSync(relationsPath, 'utf8'));
+    } catch (e) {
+      console.error(`Error parsing relations.json: ${e.message}`);
+      totalErrors++;
+    }
+
+    if (Array.isArray(relations)) {
+      const validRelTypes = [
+        'see_also', 'aggravated_form', 'lesser_form',
+        'often_charged_together', 'defences_and_exceptions',
+        'procedure', 'evidence'
+      ];
+      const pairSet = new Set();
+
+      relations.forEach((rel, idx) => {
+        const rLabel = `Relation #${idx + 1} (${rel.source_id} -> ${rel.target_id})`;
+        if (!validIds.has(rel.source_id)) {
+          console.error(`${rLabel}: source_id '${rel.source_id}' does not exist in datasets`);
+          totalErrors++;
+        }
+        if (!validIds.has(rel.target_id)) {
+          console.error(`${rLabel}: target_id '${rel.target_id}' does not exist in datasets`);
+          totalErrors++;
+        }
+        if (!validRelTypes.includes(rel.relation)) {
+          console.error(`${rLabel}: Invalid relation type '${rel.relation}'`);
+          totalErrors++;
+        }
+        pairSet.add(`${rel.source_id}::${rel.target_id}::${rel.relation}`);
+      });
+
+      // Verify reciprocal links where appropriate
+      relations.forEach((rel, idx) => {
+        const rLabel = `Relation #${idx + 1} (${rel.source_id} -> ${rel.target_id})`;
+        if (rel.relation === 'see_also' || rel.relation === 'often_charged_together') {
+          if (!pairSet.has(`${rel.target_id}::${rel.source_id}::${rel.relation}`)) {
+            console.error(`${rLabel}: Missing reciprocal '${rel.relation}' link from '${rel.target_id}' to '${rel.source_id}'`);
+            totalErrors++;
+          }
+        } else if (rel.relation === 'aggravated_form') {
+          if (!pairSet.has(`${rel.target_id}::${rel.source_id}::lesser_form`)) {
+            console.error(`${rLabel}: Missing reciprocal 'lesser_form' link from '${rel.target_id}' to '${rel.source_id}'`);
+            totalErrors++;
+          }
+        } else if (rel.relation === 'lesser_form') {
+          if (!pairSet.has(`${rel.target_id}::${rel.source_id}::aggravated_form`)) {
+            console.error(`${rLabel}: Missing reciprocal 'aggravated_form' link from '${rel.target_id}' to '${rel.source_id}'`);
+            totalErrors++;
+          }
+        }
+      });
+
+      console.log(`✔ Hand-Reviewed Relations: ${relations.length} links validated (IDs & reciprocals verified).`);
+    }
+  }
+
+  // Validate Landmark Cases (data/cases.json)
+  const casesPath = path.join(__dirname, '..', 'data', 'cases.json');
+  if (fs.existsSync(casesPath)) {
+    const validIds = new Set(seenIds);
+    const currentYear = new Date().getFullYear() + 1;
+    let casesList = [];
+    try {
+      casesList = JSON.parse(fs.readFileSync(casesPath, 'utf8'));
+    } catch (e) {
+      console.error(`Error parsing cases.json: ${e.message}`);
+      totalErrors++;
+    }
+    if (Array.isArray(casesList)) {
+      casesList.forEach((c, idx) => {
+        const cLabel = `Case #${idx + 1} (${c.id || c.name || 'no-id'})`;
+        if (!c.url || !String(c.url).startsWith('https://')) {
+          console.error(`${cLabel}: url must start with 'https://'`);
+          totalErrors++;
+        }
+        if (typeof c.year !== 'number' || !Number.isInteger(c.year) || c.year < 1860 || c.year > currentYear) {
+          console.error(`${cLabel}: implausible year '${c.year}'`);
+          totalErrors++;
+        }
+        if (typeof c.verified !== 'boolean') {
+          console.error(`${cLabel}: 'verified' must be boolean`);
+          totalErrors++;
+        }
+        if (!Array.isArray(c.maps_to) || c.maps_to.length === 0) {
+          console.error(`${cLabel}: 'maps_to' must be a non-empty array`);
+          totalErrors++;
+        } else {
+          c.maps_to.forEach(secId => {
+            if (!validIds.has(secId)) {
+              console.error(`${cLabel}: mapped section '${secId}' does not exist in BNS dataset`);
+              totalErrors++;
+            }
+          });
+        }
+      });
+      console.log(`✔ Landmark Cases: ${casesList.length} cases validated (IDs, https URLs, plausible years).`);
+    }
+  }
+
+  // Validate Multilingual Glossary (data/glossary.json)
+  const glossaryPath = path.join(__dirname, '..', 'data', 'glossary.json');
+  if (fs.existsSync(glossaryPath)) {
+    const validIds = new Set(seenIds);
+    let glossary = [];
+    try {
+      glossary = JSON.parse(fs.readFileSync(glossaryPath, 'utf8'));
+    } catch (e) {
+      console.error(`Error parsing glossary.json: ${e.message}`);
+      totalErrors++;
+    }
+    if (Array.isArray(glossary)) {
+      glossary.forEach((g, idx) => {
+        const gLabel = `Glossary #${idx + 1} (${g.id || 'no-id'})`;
+        if (!g.term_en || !g.def_en) {
+          console.error(`${gLabel}: missing term_en or def_en`);
+          totalErrors++;
+        }
+        if (Array.isArray(g.related_sections)) {
+          g.related_sections.forEach(secId => {
+            if (!validIds.has(secId)) {
+              console.error(`${gLabel}: related section '${secId}' does not exist in BNS dataset`);
+              totalErrors++;
+            }
+          });
+        }
+      });
+      console.log(`✔ Multilingual Glossary: ${glossary.length} terms validated.`);
+    }
+  }
+
+  // Validate i18n Key Parity (data/i18n/en.json, hi.json, bn.json)
+  const i18nDir = path.join(__dirname, '..', 'data', 'i18n');
+  const langs = ['en', 'hi', 'bn'];
+  const i18nBundles = {};
+  let i18nPresent = true;
+  for (const l of langs) {
+    const p = path.join(i18nDir, `${l}.json`);
+    if (!fs.existsSync(p)) {
+      i18nPresent = false;
+    } else {
+      i18nBundles[l] = JSON.parse(fs.readFileSync(p, 'utf8'));
+    }
+  }
+  if (i18nPresent) {
+    const allKeys = new Set([
+      ...Object.keys(i18nBundles.en),
+      ...Object.keys(i18nBundles.hi),
+      ...Object.keys(i18nBundles.bn)
+    ]);
+    for (const l of langs) {
+      for (const k of allKeys) {
+        if (!i18nBundles[l][k]) {
+          console.error(`i18n (${l}.json): Missing translation key '${k}'`);
+          totalErrors++;
+        }
+      }
+    }
+    console.log(`✔ Interface Translations (en/hi/bn): ${allKeys.size} keys verified across all 3 languages.`);
   }
 
   if (totalErrors > 0) {

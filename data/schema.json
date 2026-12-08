@@ -93,6 +93,128 @@
       "source": {
         "type": "string",
         "description": "Official Gazette citation"
+      },
+      "punishment": {
+        "type": ["object", "null"],
+        "description": "Structured punishment metadata for BNS provision",
+        "properties": {
+          "imprisonment_min_months": { "type": ["number", "null"], "minimum": 0 },
+          "imprisonment_max_months": { "type": ["number", "null"], "minimum": 0 },
+          "life_imprisonment": { "type": "boolean" },
+          "death": { "type": "boolean" },
+          "fine": {
+            "type": "string",
+            "enum": ["none", "with_fine", "fine_only", "unspecified"]
+          },
+          "rigorous": {
+            "type": "string",
+            "enum": ["rigorous", "simple", "either", "unspecified"]
+          },
+          "text": { "type": "string" },
+          "ipc_comparison": {
+            "type": ["string", "null"],
+            "enum": ["increased", "decreased", "same", "new", "substantive", null]
+          },
+          "note": { "type": ["string", "null"] },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label", "imprisonment_min_months", "imprisonment_max_months", "life_imprisonment", "death", "fine", "rigorous", "text"],
+              "properties": {
+                "label": { "type": "string" },
+                "imprisonment_min_months": { "type": ["number", "null"], "minimum": 0 },
+                "imprisonment_max_months": { "type": ["number", "null"], "minimum": 0 },
+                "life_imprisonment": { "type": "boolean" },
+                "death": { "type": "boolean" },
+                "fine": {
+                  "type": "string",
+                  "enum": ["none", "with_fine", "fine_only", "unspecified"]
+                },
+                "rigorous": {
+                  "type": "string",
+                  "enum": ["rigorous", "simple", "either", "unspecified"]
+                },
+                "text": { "type": "string" },
+                "ipc_comparison": {
+                  "type": ["string", "null"],
+                  "enum": ["increased", "decreased", "same", "new", "substantive", null]
+                },
+                "note": { "type": ["string", "null"] }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "classification": {
+        "type": ["object", "null"],
+        "description": "BNSS First Schedule procedural classification",
+        "properties": {
+          "cognizable": { "type": ["boolean", "null"] },
+          "bailable": { "type": ["boolean", "null"] },
+          "compoundable": {
+            "type": ["string", "null"],
+            "enum": ["yes", "with_permission", "no", null]
+          },
+          "triable_by": {
+            "type": ["string", "null"],
+            "enum": ["magistrate", "sessions", "any_magistrate", null]
+          },
+          "source": { "type": "string" },
+          "note": { "type": ["string", "null"] },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["label", "cognizable", "bailable", "compoundable", "triable_by"],
+              "properties": {
+                "label": { "type": "string" },
+                "cognizable": { "type": ["boolean", "null"] },
+                "bailable": { "type": ["boolean", "null"] },
+                "compoundable": {
+                  "type": ["string", "null"],
+                  "enum": ["yes", "with_permission", "no", null]
+                },
+                "triable_by": {
+                  "type": ["string", "null"],
+                  "enum": ["magistrate", "sessions", "any_magistrate", null]
+                },
+                "note": { "type": ["string", "null"] }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "related": {
+        "type": ["array", "null"],
+        "description": "Related BNS, BNSS, or BSA sections",
+        "items": {
+          "type": "object",
+          "required": ["id", "relation", "note"],
+          "properties": {
+            "id": { "type": "string" },
+            "relation": {
+              "type": "string",
+              "enum": [
+                "see_also",
+                "aggravated_form",
+                "lesser_form",
+                "often_charged_together",
+                "defences_and_exceptions",
+                "procedure",
+                "evidence"
+              ]
+            },
+            "note": { "type": "string" },
+            "reviewed": { "type": "boolean" },
+            "suggested": { "type": "boolean" }
+          },
+          "additionalProperties": false
+        }
       }
     },
     "additionalProperties": false
