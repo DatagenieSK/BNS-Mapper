@@ -5,6 +5,8 @@ title: "[New Section]: "
 labels: ["new-section"]
 ---
 
+**This form is public.** Never include personal data, case files, protected identities or confidential information. For sensitive removals, [see the private reporting options](https://datageniesk.github.io/BNS-Mapper/#/corrections).
+
 ### Proposed Section
 - **Statute Pair (IPC/BNS, CrPC/BNSS, or IEA/BSA):**
 - **Old Section Number:**

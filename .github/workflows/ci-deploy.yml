@@ -26,7 +26,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Validate JSON Datasets & Quiz Scenarios
         run: node scripts/validate.js
@@ -38,6 +38,7 @@ jobs:
         run: |
           node tests/search.mjs
           node tests/study.mjs
+          node tests/legal.mjs
 
       - name: Build Static SEO Section Pages & Sitemap
         run: node tools/build_seo_pages.mjs
@@ -56,7 +57,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Build Static SEO Section Pages & Sitemap
         run: node tools/build_seo_pages.mjs

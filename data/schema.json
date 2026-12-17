@@ -90,6 +90,11 @@
         "type": "boolean",
         "description": "Manual verification flag"
       },
+      "verification_url": {
+        "type": "string",
+        "format": "uri",
+        "description": "Official source for the documented mapping review"
+      },
       "verified_at": {
         "type": "string",
         "format": "date",

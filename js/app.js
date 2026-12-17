@@ -1,3 +1,4 @@
+import { initNotice, registerPolicies } from './legal.js';
 /**
  * Application Bootstrap for BNS Mapper (Frontend Elevation)
  * Real chapter fetch progress tracking, command palette, shortcuts,
@@ -109,7 +110,7 @@ async function bootstrap() {
         explanation: om.reason,
         tags: om.tags || ['omitted'],
         verified: false,
-        source: 'Official BNS Text & IPC Comparison Table',
+        source: 'Project comparison · source review pending',
         isOmittedIpc: true
       }));
       ipcSections = [...ipcSections, ...omittedFormatted];
@@ -265,6 +266,7 @@ async function bootstrap() {
       ui.renderNotFoundView(path);
     });
 
+  registerPolicies(appRouter, container);
   bindGlobalControls();
   ui.initCommandPalette();
   ui.initShortcutsModal();
@@ -284,6 +286,7 @@ async function bootstrap() {
   });
 
   appRouter.handleRouting();
+  initNotice();
 
   if (!isFastExit) {
     ui.dismissSplash(false);
@@ -418,6 +421,7 @@ function bindGlobalControls() {
   let gTimer = null;
 
   window.addEventListener('keydown', (e) => {
+    if (document.querySelector('#law-dialog[open]')) return;
     const isInputActive = document.activeElement && ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName);
 
     // Command Palette: ⌘K or Ctrl+K

@@ -1,3 +1,4 @@
+import { notice, legalText } from './legal.js';
 /**
  * Punishment Explorer Module for BNS Mapper (route #/punishments)
  * Provides dual-handle imprisonment range filtering, BNSS classification filters,
@@ -206,7 +207,7 @@ export const punishmentsExplorer = {
 
   render(appContainer, query = {}) {
     document.title = 'Punishment & Classification Explorer — BNS Mapper';
-    const allSections = searchEngine.getAllSections().filter(s => !s.isOmittedIpc);
+    const allSections = searchEngine.getAllSectionsCombined().filter(s => s.id.startsWith('bns-'));
     const f = this.parseFiltersFromQuery(query);
     const filtered = this.filterAndSortSections(allSections, f);
 
@@ -238,6 +239,7 @@ export const punishmentsExplorer = {
 
         <!-- Disclaimer Banner -->
         <div class="pe-notice-banner" role="note">
+          ${notice('exception', 'p')}
           <strong>Note:</strong> Classification data may be incomplete; verify against the <strong>BNSS First Schedule</strong>. Entries without verified data display <em>Not available</em> rather than a guess.
         </div>
 
@@ -644,7 +646,7 @@ export const punishmentsExplorer = {
   },
 
   exportCsv(sections) {
-    const headers = ['BNS Section', 'IPC Section', 'Title', 'Chapter', 'Max Imprisonment', 'Fine', 'Cognizable', 'Bailable', 'Compoundable', 'Triable By', 'vs IPC'];
+    const headers = ['BNS Section', 'IPC Section', 'Title', 'Chapter', 'Max Imprisonment', 'Fine', 'Cognizable', 'Bailable', 'Compoundable', 'Triable By', 'vs IPC', 'Study notice', 'Scope'];
     const rows = sections.map(sec => {
       const c = sec.classification;
       return [
@@ -658,7 +660,8 @@ export const punishmentsExplorer = {
         c && c.bailable !== null ? String(c.bailable) : 'Not available',
         c && c.compoundable ? c.compoundable : 'Not available',
         c && c.triable_by ? c.triable_by : 'Not available',
-        sec.punishment?.ipc_comparison || 'Not available'
+        sec.punishment?.ipc_comparison || 'Not available',
+        legalText('brief'), legalText(sec.id === 'bns-106' ? 'exception' : 'pending')
       ].map(val => `"${String(val || '').replace(/"/g, '""')}"`).join(',');
     });
 

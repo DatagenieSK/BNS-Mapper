@@ -1,0 +1,106 @@
+// Optional smoke test. Supply playwright-core and Chrome on the test machine.
+// node tests/browser-legal.cjs [https://datageniesk.github.io/BNS-Mapper/]
+const assert = require('node:assert/strict');
+const { chromium } = require('playwright-core');
+const fs = require('node:fs');
+const http = require('node:http');
+
+const server = http.createServer((req, res) => {
+  let file = new URL(req.url, 'http://localhost').pathname.slice(1);
+  if (file.endsWith('/') || !file) file += 'index.html';
+  if (!/^(index.html|sw.js|manifest.json|(js|section|css|data|assets)\/[\w./-]+)$/.test(file)
+      || file.includes('..') || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    return res.writeHead(404).end();
+  }
+  const type = { html:'text/html', js:'text/javascript', mjs:'text/javascript', css:'text/css',
+    json:'application/json', svg:'image/svg+xml', png:'image/png' }[file.split('.').pop()];
+  res.setHeader('Content-Type', type + '; charset=utf-8');
+  res.end(fs.readFileSync(file));
+});
+
+async function test() {
+  if (!process.argv[2]) await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const url = process.argv[2] || 'http://127.0.0.1:' + server.address().port + '/';
+  const browser = await chromium.launch({ channel: 'chrome' });
+  try {
+    const page = await browser.newPage({ reducedMotion:'reduce', viewport:{ width:360, height:800 } });
+    const errors = [];
+    page.on('pageerror', e => { errors.push(e.message); console.error(e.message); });
+    page.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
+    page.setDefaultTimeout(15000);
+    const go = async path => { await page.goto(url + '#/' + path); };
+    await page.goto(url);
+    await page.waitForSelector('#law-dialog[open]');
+    if (process.env.BNS_TEST_IMAGE) await page.screenshot({path:process.env.BNS_TEST_IMAGE});
+    const locales = ['hi','bn','mr','ta','te','gu','en'];
+    const messages = l => require('../data/i18n/' + l + '.json');
+    for (const l of locales) {
+      await page.selectOption('#notice-lang',l);
+      assert.equal(await page.textContent('#law-heading'), messages(l).legal_welcome);
+      assert(await page.locator('#law-dialog').evaluate(d => d.scrollWidth <= d.clientWidth));
+    }
+    await page.click('#notice-continue');
+    await page.reload();
+    await page.waitForSelector('#search-input');
+    assert.equal(await page.locator('#law-dialog[open]').count(),0);
+    console.log('First visit, seven popup languages and acknowledgement passed');
+    const paths = {disclaimer:'title',privacy:'privacy',terms:'terms',corrections:'report',sources:'sources'};
+    for (const l of locales) {
+      await page.selectOption('#ui-lang-select',l);
+      for (const [path, key] of Object.entries(paths)) {
+        await go(path);
+        await page.waitForSelector('.law-page h1[data-i18n=legal_' + key + ']');
+        assert.equal(await page.textContent('.law-page h1'),messages(l)['legal_' + key]);
+        assert(await page.evaluate(()=> document.documentElement.scrollWidth <= innerWidth),l+path);
+      }
+      await go('section/bns-106');
+      await page.waitForSelector('#study-note');
+      assert.equal(await page.textContent('#note-warning [data-i18n]'),messages(l).legal_unsafe);
+      assert.equal(await page.textContent('#app [data-i18n=legal_exception]'),messages(l).legal_exception);
+      console.log(l,'policies, confidential data warning and 106 notice passed');
+    }
+    await page.fill('#study-note','Disposable test note');
+    await page.click('#save-note');
+    await page.click('#detail-bookmark-btn');
+    await page.emulateMedia({media:'print'});
+    assert(await page.isVisible('#law-print'));
+    assert(!await page.isVisible('#study-note'));
+    await page.emulateMedia({media:'screen'});
+    await go('punishments');
+    await page.waitForSelector('#pe-export-csv-btn');
+    const download = page.waitForEvent('download');
+    await page.click('#pe-export-csv-btn');
+    const csv = fs.readFileSync(await (await download).path(),'utf8');
+    assert(csv.includes(messages('en').legal_exception));
+    await page.evaluate(()=>localStorage.setItem('unrelated_app','preserve'));
+    await go('privacy');
+    await page.waitForSelector('#erase-study');
+    page.once('dialog',d=>d.dismiss());
+    await page.click('#erase-study');
+    assert.equal(await page.evaluate(()=>localStorage['bns_mapper_note_bns-106']),'Disposable test note');
+    page.on('dialog',d=>d.accept());
+    await Promise.all([page.waitForEvent('load'),page.click('#erase-study')]);
+    await page.waitForSelector('#erase-study');
+    assert(await page.evaluate(()=>!localStorage.bns_mapper_bookmarks && !localStorage['bns_mapper_note_bns-106']
+      && !localStorage.bns_mapper_notice && localStorage.unrelated_app==='preserve'));
+    console.log('Print, CSV, deletion cancellation and scoped deletion passed');
+    await page.goto(url+'section/106/');
+    await page.waitForSelector('#law-dialog[open]');
+    await page.selectOption('#notice-lang','hi');
+    await page.click('#notice-continue');
+    assert.equal(await page.textContent('main [data-i18n=legal_exception]'), messages('hi').legal_exception);
+    await page.click('[data-show-notice]');
+    await page.click('#law-dialog a[href$="/disclaimer"]');
+    await page.waitForSelector('.law-page');
+    await page.waitForFunction(()=>navigator.serviceWorker.controller);
+    console.log('Active caches',await page.evaluate(()=>caches.keys()));
+    await page.context().setOffline(true);
+    await page.reload();
+    await page.waitForSelector('.law-page');
+    await go('section/bns-106');
+    await page.waitForSelector('#study-note');
+    assert.deepEqual(errors,[]);
+    console.log('Standalone page, reopening, deep link and offline policy passed',url);
+  } finally { await browser.close(); }
+}
+test().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());

@@ -11,6 +11,10 @@ Hosted on **GitHub Pages**: [https://datageniesk.github.io/BNS-Mapper/](https://
 
 ---
 
+## Legal notices
+
+Read the [disclaimer](https://datageniesk.github.io/BNS-Mapper/#/disclaimer), [privacy information](https://datageniesk.github.io/BNS-Mapper/#/privacy), [terms](https://datageniesk.github.io/BNS-Mapper/#/terms), [corrections process](https://datageniesk.github.io/BNS-Mapper/#/corrections) and [source register](DATA-SOURCES.md). Software licensing is explained in [NOTICE.md](NOTICE.md). Never include personal case material in public issues or commits.
+
 ## Study tools
 
 The app and generated section pages offer English, Hindi, Bengali, Tamil, Telugu, Marathi and Gujarati controls. Search accepts regional digits and Hindi and Bengali glossary keywords. The glossary covers English, Hindi and Bengali. Legal excerpts, explanations and case materials remain in English. Interface translations include machine-generated drafts.
@@ -90,7 +94,7 @@ The BNS Mapper dataset has achieved complete statutory coverage across all **20 
 
 ## Community Gazette Verification Workflow
 
-To guarantee accuracy for legal professionals, all initial entries are generated with `"verified": false`. We invite law students, advocates, judicial aspirants, and legal scholars to participate in manual Gazette verification.
+All initial entries are marked `"verified": false`. We invite law students, advocates, judicial aspirants, and legal scholars to participate in manual Gazette verification.
 
 ### How to Verify a Chapter:
 
@@ -107,7 +111,7 @@ To guarantee accuracy for legal professionals, all initial entries are generated
      - Nature of change (`renumbered`, `modified`, `merged`, `split`, `new`, `omitted`).
 
 3. **Update the JSON Entry:**
-   - Flip `"verified": false` &rarr; `"verified": true`.
+   - Only after checking the source, supply `verified_at`, `verification_url` and set `verified` to true.
    - Optionally update the `"source"` field with the specific Gazette page or sub-clause citation (e.g., `"The Bharatiya Nyaya Sanhita, 2023, Section 304, Gazette of India, Act No. 45 of 2023"`).
 
 4. **Run the Automated Validator:**
@@ -221,5 +225,5 @@ Every entry in `data/chapters/chXX.json` satisfies `data/schema.json`:
 
 ## Open Source License & Disclaimer
 
-- **License:** Released under the permissive [MIT License](file:///c:/Users/DELL/Desktop/bns%20mapper/LICENSE).
+- **License:** Released under the permissive [MIT License](./LICENSE).
 - **Disclaimer:** *This application is an educational reference aid designed to assist students, academics, and legal practitioners during the transition to the new criminal sanhitas. It does not constitute legal advice. Please verify statutory citations against the official Gazette of India published by the Ministry of Law and Justice before citing in judicial pleadings or formal examinations.*

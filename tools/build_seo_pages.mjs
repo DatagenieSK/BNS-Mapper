@@ -64,14 +64,14 @@ function buildMetaDescription(bnsNum, title, ipcInfo, chapterTitle) {
     ? `BNS Section ${bnsNum} (new provision)`
     : `BNS Section ${bnsNum} (IPC ${ipcInfo.shortLabel})`;
 
-  let desc = `${mappingPart}: ${cleanTitle}. Chapter ${chapterTitle} — statutory text, punishment, BNSS classification & IPC diff on BNS Mapper.`;
+  let desc = `${mappingPart}: ${cleanTitle}. Chapter ${chapterTitle} — study summary, punishment, BNSS classification & IPC diff on BNS Mapper.`;
   if (desc.length > 155) {
-    desc = `${mappingPart}: ${cleanTitle}. Statutory text, punishment & IPC comparison on BNS Mapper.`;
+    desc = `${mappingPart}: ${cleanTitle}. Study summary, punishment & IPC comparison on BNS Mapper.`;
   }
   if (desc.length > 155) {
-    const budget = Math.max(20, 155 - (`${mappingPart}: . Statutory text, punishment & IPC diff on BNS Mapper.`).length);
+    const budget = Math.max(20, 155 - (`${mappingPart}: . Study summary, punishment & IPC diff on BNS Mapper.`).length);
     const trimmedTitle = cleanTitle.slice(0, budget - 1).trimEnd() + '…';
-    desc = `${mappingPart}: ${trimmedTitle}. Statutory text, punishment & IPC diff on BNS Mapper.`;
+    desc = `${mappingPart}: ${trimmedTitle}. Study summary, punishment & IPC diff on BNS Mapper.`;
   }
   if (desc.length < 140) {
     const extra = ' Read full Bharatiya Nyaya Sanhita 2023 details offline.';
@@ -181,7 +181,7 @@ function renderSectionPage({ section, chapterTitle, baseUrl, prevId, nextId }) {
   const classificationRows = formatClassificationRows(section.classification);
 
   const unverifiedBanner = section.verified === false
-    ? `<p class="notice-unverified" role="note"><span>Pending official Gazette verification</span> · <a href="https://www.ncrb.mha.gov.in/uploads/SankalanPortal/Index.html">Official comparison tables</a></p>`
+    ? `<p class="notice-unverified" role="note"><span>Pending official Gazette verification</span> · <a href="https://bprd.mha.gov.in/uploads/pdf/COMPARISON%20SUMMARY%20BNS%20to%20IPC%20.pdf">Official comparison tables</a></p>`
     : '';
 
   const punishmentBlock = punishmentSummary
@@ -244,6 +244,7 @@ function renderSectionPage({ section, chapterTitle, baseUrl, prevId, nextId }) {
   <link rel="icon" href="../../assets/logo/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="../../assets/logo/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="stylesheet" href="../../css/tokens.css" />
+  <link rel="stylesheet" href="../../css/legal.css" />
 
   <script type="application/ld+json">
 ${escapeJsonLd(breadcrumbJsonLd)}
@@ -449,6 +450,18 @@ ${escapeJsonLd(breadcrumbJsonLd)}
       <span aria-current="page">BNS Section ${escapeHtml(bnsNum)}</span>
     </nav>
 
+    <div class="law-note">
+      <strong data-i18n="legal_brief">Study only. Check the Gazette before relying on a summary.</strong>
+      <p data-i18n="legal_independent">Independent project with no government affiliation.</p>
+      <p data-review-overdue hidden data-i18n="legal_stale">Review overdue</p>
+      <div class="law-links">
+        <a href="../../#/disclaimer" data-i18n="legal_title">Legal disclaimer</a>
+        <a href="../../#/privacy" data-i18n="legal_privacy">Privacy</a>
+        <a href="../../#/terms" data-i18n="legal_terms">Terms</a>
+        <a href="../../#/corrections" data-i18n="legal_report">Corrections</a>
+        <button type="button" data-show-notice data-i18n="legal_again">Show notice again</button>
+      </div>
+    </div>
     <main>
       <div class="badges">
         <span class="badge badge-ipc">${escapeHtml(ipcInfo.label)}</span>
@@ -463,10 +476,16 @@ ${escapeJsonLd(breadcrumbJsonLd)}
       </div>
 
       ${unverifiedBanner}
+      <div class="law-note">
+        <strong data-i18n="legal_pending">Current legal status unverified</strong>
+        ${bnsNum === 106 ? '<p data-i18n="legal_exception">BNS §106(2) was excluded from commencement on 1 July 2024. Subsequent status unverified. Penalties cover §106(1) only.</p>' : ''}
+        <p data-i18n="legal_saving">Prior law may still apply under BNS §358.</p>
+        <a href="../../#/sources" data-i18n="legal_history">Commencement and amendments</a>
+      </div>
 
       <section class="card" aria-labelledby="statutory-heading">
-        <h2 id="statutory-heading"><span>Study excerpts</span> (BNS § ${escapeHtml(bnsNum)})</h2>
-        <p translate="no" lang="en">${escapeHtml(section.new_text || section.old_text || 'Statutory text available in the interactive mapper.')}</p>
+        <h2 id="statutory-heading"><span data-i18n="legal_summary">Study summary</span> (BNS § ${escapeHtml(bnsNum)})</h2>
+        <p translate="no" lang="en">${escapeHtml(section.new_text || section.old_text || 'Consult the official text.')}</p>
       </section>
 
       ${punishmentBlock}
@@ -482,7 +501,9 @@ ${escapeJsonLd(breadcrumbJsonLd)}
   </div>
   <script type="module">
     import { i18n } from '../../js/i18n.js';
+    import { initNotice } from '../../js/legal.js';
     await i18n.init();
+    initNotice('../../');
     document.getElementById('ui-lang-select').onchange = event => i18n.setLang(event.target.value);
   </script>
 </body>
@@ -538,6 +559,15 @@ function main() {
     const bNum = Number(b.bns?.[0] || String(b.id).replace(/^bns-/, ''));
     return aNum - bNum;
   });
+
+  const register = allSections.map(s => ({
+    id: s.id,
+    source: s.source,
+    verified: s.verified === true,
+    verified_at: s.verified_at || null,
+    verification_url: s.verification_url || null
+  }));
+  fs.writeFileSync(path.join(ROOT_DIR, 'data', 'review-register.json'), JSON.stringify(register, null, 2) + '\n');
 
   const sectionDirRoot = path.join(ROOT_DIR, 'section');
   fs.mkdirSync(sectionDirRoot, { recursive: true });

@@ -309,10 +309,10 @@
     "chapter": "VI",
     "change": "modified",
     "old_text": "Whoever causes the death of any person by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both (IPC Section 304A).",
-    "new_text": "Sub-section (1): Whoever causes death of any person by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment up to five years, and with fine; and if such act is done by a registered medical practitioner while performing medical procedure, with imprisonment up to two years and fine. Sub-section (2): Whoever causes death by rash and negligent driving and escapes without reporting to police or magistrate soon after incident, shall be punished with imprisonment up to ten years, and fine.",
+    "new_text": "Section 106(1) covers causing death by a rash or negligent act that does not amount to culpable homicide. A separate limit applies to registered medical practitioners performing a medical procedure.",
     "punishment_old": "Imprisonment of either description up to 2 years, or fine, or both (IPC 304A).",
-    "punishment_new": "General negligence: up to 5 years and fine; Medical practitioner: up to 2 years and fine (106(1)); Hit-and-run driving: up to 10 years and fine (106(2)).",
-    "explanation": "Significantly enhances penalties for criminal negligence from 2 years to 5 years, creates an explicit statutory carve-out for registered medical practitioners performing procedures (capped at 2 years), and introduces a stringent 10-year penalty for hit-and-run drivers who flee without reporting.",
+    "punishment_new": "Section 106(1) only. Up to five years and liability to a fine. For a registered medical practitioner performing a medical procedure, up to two years and liability to a fine.",
+    "explanation": "S.O. 850(E) of 23 February 2024 excluded section 106(2) from commencement on 1 July 2024. Later commencement has not been verified. Do not infer an applicable hit-and-run penalty from this entry.",
     "tags": [
       "rash and negligent",
       "hit and run",
@@ -321,10 +321,10 @@
       "major enhancement"
     ],
     "verified": false,
-    "source": "BNS Section 106; IPC Section 304A",
+    "source": "BNS §106(1) and (2), IPC §304A, Gazette S.O. 850(E), 23 February 2024",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 120,
+      "imprisonment_max_months": 60,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
@@ -350,29 +350,11 @@
           "fine": "with_fine",
           "rigorous": "either",
           "text": "Imprisonment up to 2 years, and fine"
-        },
-        {
-          "label": "106(2) Hit-and-run without reporting",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 10 years, and fine",
-          "ipc_comparison": "new"
         }
       ],
-      "text": "General negligence: up to 5 years and fine; Medical practitioner: up to 2 years and fine (106(1)); Hit-and-run driving: up to 10 years and fine (106(2))."
+      "text": "Section 106(1) only. Up to five years and liability to a fine. For a registered medical practitioner performing a medical procedure, up to two years and liability to a fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": null,
-      "compoundable": "no",
-      "triable_by": "magistrate",
-      "source": "BNSS First Schedule",
-      "note": "TODO: Verify bailable status for 106(1) vs 106(2) in BNSS First Schedule"
-    },
+    "classification": null,
     "related": null
   },
   {

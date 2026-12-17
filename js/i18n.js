@@ -182,6 +182,9 @@ class I18nManager {
       el.setAttribute('aria-label', this.t(el.dataset.i18nAria, el.getAttribute('aria-label')));
     });
 
+    document.querySelectorAll('[data-i18n-title]').forEach(el => {
+      el.title = this.t(el.dataset.i18nTitle);
+    });
     const langSelect = document.getElementById('ui-lang-select');
     if (langSelect && langSelect.value !== this.lang) {
       langSelect.value = this.lang;

@@ -267,7 +267,7 @@ class GlossaryManager {
     const needsReview = activeLang !== 'en' && (!term.reviewed || term.reviewed[activeLang] !== true);
     const primaryTerm = this.getLocalizedTerm(term, activeLang);
     const primaryDef = this.getLocalizedDef(term, activeLang);
-    const issueUrl = `https://github.com/DatagenieSK/BNS-Mapper/issues/new?template=glossary_correction.md&title=${encodeURIComponent(`glossary(review): Correction for ${term.id}`)}`;
+    const issueUrl = '#/corrections';
 
     return `
       <article class="glossary-card" data-term-id="${this.escapeHtml(term.id)}">

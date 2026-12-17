@@ -5,6 +5,8 @@ title: "[Quiz]: "
 labels: ["quiz-submission"]
 ---
 
+**This form is public.** Never include personal data, case files, protected identities or confidential information. For sensitive removals, [see the private reporting options](https://datageniesk.github.io/BNS-Mapper/#/corrections).
+
 ### Question Prompt / Scenario
 Describe the scenario or factual situation.
 

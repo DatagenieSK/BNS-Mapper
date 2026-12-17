@@ -70,6 +70,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="./css/legal.css" />
   <link rel="stylesheet" href="./css/print.css" media="print" />
 
   <!-- Fuse.js 7.0.0, bundled for offline use -->
@@ -180,9 +181,12 @@
       <line x1="12" y1="9" x2="12" y2="13"/>
       <line x1="12" y1="17" x2="12.01" y2="17"/>
     </svg>
-    <span data-i18n="disclaimer_banner">Sample data &mdash; verify against the official gazette before relying on it for legal proceedings.</span>
+    <span data-i18n="disclaimer_banner">Study only. Check the Gazette before relying on a summary.</span>
+    <a href="#/disclaimer" data-i18n="legal_title">Legal disclaimer</a>
   </aside>
 
+  <div id="law-print"><strong>BNS Mapper</strong> · <span data-i18n="legal_brief">Study only. Verify the Gazette.</span> <span data-i18n="legal_pending">Current legal status unverified</span></div>
+  <div hidden data-review-overdue class="law-note" data-i18n="legal_stale">Review overdue</div>
   <!-- Site Header -->
   <header class="site-header" role="banner">
     <!-- Reading Progress Indicator (Visible on section detail views) -->
@@ -254,7 +258,7 @@
 
       <!-- Header Action Controls -->
       <div class="header-actions">
-        <select id="ui-lang-select" data-i18n-aria="lang_label" class="ui-lang-select" aria-label="Interface language">
+        <select id="ui-lang-select" data-i18n-title="legal_draft" data-i18n-aria="lang_label" class="ui-lang-select" aria-label="Interface language">
           <option value="en">EN</option>
           <option value="hi">हिन्दी</option>
           <option value="bn">বাংলা</option>
@@ -403,15 +407,22 @@
           <use href="#bns-logo-symbol" />
         </svg>
         <div>
-          <strong>BNS Mapper</strong> &mdash; Study aid, not legal advice. The official BNS text is authoritative.
+          <strong>BNS Mapper</strong> · <span data-i18n="legal_independent">Independent educational project. No government affiliation.</span>
         </div>
       </div>
+      <nav class="law-links">
+        <a href="#/disclaimer" data-i18n="legal_title">Legal disclaimer</a>
+        <a href="#/privacy" data-i18n="legal_privacy">Privacy</a>
+        <a href="#/terms" data-i18n="legal_terms">Terms</a>
+        <a href="#/corrections" data-i18n="legal_report">Corrections</a>
+        <a href="#/sources" data-i18n="legal_sources">Sources</a>
+        <button type="button" data-show-notice data-i18n="legal_again">Show notice again</button>
+      </nav>
       <div class="footer-links">
         <button type="button" id="footer-tour-btn" class="footer-link-btn">Quick Tour</button> &bull;
         <button type="button" id="footer-shortcuts-btn" class="footer-link-btn">Keyboard Shortcuts</button> &bull;
         <a href="#/coverage">Gazette verification</a> &bull;
         <a href="https://github.com/DatagenieSK/BNS-Mapper" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
-        <a href="https://github.com/DatagenieSK/BNS-Mapper/issues" target="_blank" rel="noopener noreferrer">Issues</a> &bull;
         <a href="https://github.com/DatagenieSK/BNS-Mapper/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing</a>
       </div>
     </div>

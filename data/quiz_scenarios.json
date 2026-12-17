@@ -306,17 +306,17 @@
   {
     "id": "scen-20",
     "title": "Hit and Run Escape",
-    "scenario": "A driver causes the death of a pedestrian through rash driving and immediately flees the scene without reporting to police or a magistrate. Under BNS Section 106(2), what is the maximum imprisonment he faces?",
+    "scenario": "Which BNS provision did S.O. 850(E) exclude from commencement on 1 July 2024?",
     "options": [
-      "Up to 2 years",
-      "Up to 5 years",
-      "Up to 10 years and fine",
-      "Life imprisonment"
+      "Section 103",
+      "Section 106(1)",
+      "Section 106(2)",
+      "Section 358"
     ],
     "correctIndex": 2,
     "bns_section": "106(2)",
     "ipc_section": "304A",
-    "explanation": "BNS Section 106(2) creates a dedicated aggravated hit-and-run offence carrying imprisonment up to 10 years and fine for escaping after causing death.",
+    "explanation": "S.O. 850(E) excluded BNS section 106(2) from commencement on 1 July 2024. Check for later official notifications before drawing conclusions about its status.",
     "chapter": "Offences Affecting the Human Body"
   },
   {
@@ -578,16 +578,16 @@
     "id": "scen-ch6-03",
     "section": "bns-106",
     "chapter": "VI",
-    "scenario": "A driver speeds through an intersection, hits a pedestrian causing fatal injuries, and flees the scene immediately without reporting the incident to any police officer or magistrate. Under BNS Section 106(2), what is the maximum prison sentence for this 'hit-and-run' offence?",
+    "scenario": "Which source should you check to confirm whether BNS section 106(2) commenced after 1 July 2024?",
     "options": [
-      "Imprisonment for a term which may extend to 10 years, and fine",
-      "Imprisonment for 2 years, or fine, or both",
-      "Imprisonment for 5 years and fine",
-      "Community service for 6 months"
+      "A later official Gazette commencement notification",
+      "A social media post",
+      "An undated study note",
+      "A mapping alone"
     ],
-    "answer": "Imprisonment for a term which may extend to 10 years, and fine",
+    "answer": "A later official Gazette commencement notification",
     "correctIndex": 0,
-    "explanation": "Under BNS Section 106(2), causing death by rash and negligent driving and escaping without reporting soon after the incident carries a severe penalty of imprisonment up to 10 years and fine."
+    "explanation": "S.O. 850(E) excluded BNS section 106(2) from commencement on 1 July 2024. Check for later official notifications before drawing conclusions about its status."
   },
   {
     "id": "scen-ch6-04",

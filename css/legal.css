@@ -1,0 +1,98 @@
+/* Shared between the interactive app and standalone section pages. */
+.law-dialog, .law-page, .law-note, .law-links { overflow-wrap: anywhere; }
+.law-dialog {
+  box-sizing: border-box;
+  width: min(35rem, 94vw);
+  max-height: 90dvh;
+  padding: clamp(18px, 4vw, 32px);
+  margin: auto;
+  background: var(--bg-surface, white);
+  color: var(--text-primary, #182337);
+  border: 1px solid var(--border-color, #ded7cc);
+  border-top: 5px solid var(--accent, #903a16);
+  border-radius: 18px;
+  box-shadow: 0 18px 64px #07132840;
+  font: 1rem/1.55 system-ui, sans-serif;
+  overscroll-behavior: contain;
+}
+.law-dialog::backdrop { background: rgb(11 24 44 / 64%); }
+body:has(#law-dialog[open]) { overflow: hidden; }
+.law-top, .law-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+}
+.law-top { justify-content: space-between; }
+.law-top strong { font-family: Georgia, serif; font-size: 1.12rem; }
+.law-top select {
+  padding: 7px 10px;
+  font: inherit;
+  background: inherit;
+  color: inherit;
+  border: 1px solid var(--border-color, #ddd);
+  border-radius: 8px;
+}
+.law-top option { background: var(--bg-surface, white); color: var(--text-primary, #182337); }
+.law-dialog h2 { font-size: 1.45rem; line-height: 1.35; margin: 1rem 0 .6rem; }
+.law-dialog p { font-size: .93rem; margin: .7rem 0; }
+.law-dialog .law-draft { color: var(--text-secondary, #4c5769); font-size: .86rem; }
+.law-links, .law-note { font-size: .92rem; line-height: 1.65; margin: 1rem 0; }
+.law-links a, .law-links button, .law-note a, .disclaimer-banner a {
+  color: var(--accent, #8b3915);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+.law-links button { border: 0; background: transparent; cursor: pointer; font: inherit; }
+.law-note {
+  border-left: 3px solid var(--accent, #933d17);
+  border-radius: 5px;
+  padding: .8rem 1rem;
+  color: var(--text-primary, #16243b);
+  background: var(--accent-subtle, #fff6e9);
+}
+.law-note a { display: inline-block; margin-inline-end: .6rem; }
+.law-note p:last-child { margin-bottom: 0; }
+.law-dialog #notice-continue {
+  display: block;
+  padding: .8rem;
+  width: 100%;
+  border: 0;
+  background: #913d19;
+  color: white;
+  font: 600 1rem/1.45 system-ui, sans-serif;
+  border-radius: 9px;
+  cursor: pointer;
+}
+.law-dialog #notice-continue:hover { background: #773215; }
+.law-page { max-width: 780px; margin: 1rem auto 5rem; line-height: 1.75; }
+.law-page h1 { font-size: clamp(1.65rem, 4vw, 2.3rem); line-height: 1.35; }
+.law-page h2 { font-size: 1.25rem; }
+.law-page p { margin: 1rem 0; }
+.law-page .law-links [aria-current] { text-decoration: none; color: var(--text-primary); }
+.law-page nav, .law-bottom { padding: 1rem 0; border-block: 1px solid var(--border-color); }
+.law-bottom { margin-top: 2rem; justify-content: space-between; }
+.site-footer .law-links { justify-content: center; }
+.disclaimer-banner { flex-wrap: wrap; }
+.disclaimer-banner span { flex: 0 1 auto; }
+.comparison-header, .detail-badges { flex-wrap: wrap; }
+.comparison-header .badge, .detail-badges .badge { white-space: normal; }
+#law-print { display: none; }
+@media print {
+  .law-dialog, .law-dialog::backdrop, .law-links, [data-show-notice] { display: none !important; }
+  #law-print { display: block; border-bottom: 1px solid #555; padding-bottom: 8pt; margin-bottom: 12pt; font-size: 10pt; }
+  .law-note { color: black; break-inside: avoid; }
+  body:has(#law-dialog[open]) { overflow: visible; }
+}
+
+
+.law-dialog #notice-continue { position: sticky; bottom: 0; }
+.law-dialog .law-links { margin-bottom: 1.25rem; }
+@media (max-width: 540px) {
+  .law-dialog { padding: 16px; }
+  .law-dialog h2 { margin-top: .6rem; font-size: 1.22rem; }
+  .law-dialog p, .law-dialog .law-links { font-size: .86rem; line-height: 1.5; }
+  .law-dialog .law-links { gap: .35rem .85rem; }
+  .law-dialog .law-note { margin-block: .65rem; }
+}

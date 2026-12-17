@@ -1,3 +1,5 @@
+import { review } from './review.js';
+import { notice } from './legal.js';
 import qrcode from './qrcode.mjs';
 import { storage } from './storage.js';
 import { safeStorageGet, safeStorageSet } from './utils.js';
@@ -33,8 +35,8 @@ export function sectionTools(item) {
   const root = document.getElementById('section-tools');
   root.innerHTML = `
     <div class="study-actions">
-      <a href="https://www.ncrb.mha.gov.in/uploads/SankalanPortal/Index.html" target="_blank" rel="noopener noreferrer">Official comparison tables ↗</a>
-      <span><span>Source link checked</span> <time>2026-12-17</time></span>
+      <a href="${codes(item)[0] === 'IPC' ? review.portal : 'https://egazette.gov.in/'}" target="_blank" rel="noopener noreferrer">${codes(item)[0] === 'IPC' ? 'Official comparison tables' : 'Official Gazette Portal'} ↗</a>
+      <span><span>Source link checked</span> <time>${review.checked}</time></span>
       <span id="review-date"></span>
     </div>
     <div class="study-actions">
@@ -43,7 +45,8 @@ export function sectionTools(item) {
     </div>
     <div id="qr-box" hidden></div>
     <label for="study-note">Personal notes</label>
-    <textarea id="study-note" rows="3" maxlength="10000" dir="auto" translate="no"></textarea>
+    <p class="law-note" id="note-warning">${notice('unsafe')} <a href="#/privacy">${notice('privacy')}</a></p>
+    <textarea aria-describedby="note-warning" id="study-note" rows="3" maxlength="10000" dir="auto" translate="no"></textarea>
     <div class="study-actions">
       <button id="save-note" class="btn btn-primary">Save note</button>
       <span role="status">Your notes stay on this device.</span>
@@ -51,7 +54,7 @@ export function sectionTools(item) {
   const date = root.querySelector('#review-date');
   date.textContent = 'No verification date';
   if (item.verified && /^\d{4}-\d{2}-\d{2}$/.test(item.verified_at)) {
-    date.innerHTML = '<span>Mapping verified on</span> ';
+    date.innerHTML = notice('reviewed') + ' ';
     date.append(item.verified_at);
   }
   const note = root.querySelector('textarea');

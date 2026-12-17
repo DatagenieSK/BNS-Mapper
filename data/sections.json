@@ -650,7 +650,7 @@
     "new_text": "Whoever causes the death of any person by doing any rash or negligent act not amounting to culpable homicide, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and if such act is done by a registered medical practitioner while performing medical procedure, he shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both.",
     "punishment_new": "Imprisonment up to 5 years, and fine; doctors performing medical procedure capped at 2 years.",
-    "explanation": "IPC 304A is substantially modified in BNS Section 106(1). The general punishment for causing death by negligence is raised from 2 years to 5 years, with a specific carve-out for registered medical practitioners capped at 2 years. Section 106(2) creates a dedicated 10-year penalty for hit-and-run drivers who flee.",
+    "explanation": "IPC 304A is substantially modified in BNS Section 106(1). The general punishment for causing death by negligence is raised from 2 years to 5 years, with a specific carve-out for registered medical practitioners capped at 2 years. S.O. 850(E) excluded section 106(2) from commencement on 1 July 2024. Later status unverified.",
     "tags": ["medical negligence", "rash act", "death by negligence", "hit and run", "modified punishment"],
     "verified": false,
     "source": "The Bharatiya Nyaya Sanhita, 2023 (Act No. 45 of 2023), Gazette of India, Section 106(1)"

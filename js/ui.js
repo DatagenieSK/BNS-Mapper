@@ -1,3 +1,4 @@
+import { sectionNotice, notice, legalText } from './legal.js';
 import { sectionTools, libraryTools, dailyQuiz, codes } from './study.js';
 /**
  * UI Renderer for BNS Mapper (Round 1 Upgrade & Pagination Elevation)
@@ -116,9 +117,7 @@ export const ui = {
     splash.classList.add('fade-out');
     setTimeout(() => {
       splash.remove();
-      if (!storage.getTourCompleted()) {
-        setTimeout(() => this.startTour(), 400);
-      }
+      // The footer tour is opt-in so it never covers the legal notice.
     }, 240);
   },
 
@@ -263,7 +262,7 @@ export const ui = {
         </p>
         ${i18n.getLang() !== 'en' ? `
           <div class="pe-notice-banner" role="note" style="max-width: 760px; margin: 0 auto 14px; text-align: left;">
-            ${this.escapeHtml(i18n.t('authoritative_notice'))}
+            ${notice('draft', 'strong')} · ${this.escapeHtml(i18n.t('authoritative_notice'))}
           </div>
         ` : ''}
 
@@ -498,6 +497,7 @@ export const ui = {
           <a href="#/section/${item.id}">${highlightedTitle}</a>
         </h2>
 
+        ${item.id === 'bns-106' || item.id === 'ipc-304a' ? notice('exception', 'p') : ''}
         <p class="card-explanation" lang="en" translate="no">${highlightedExplanation}</p>
 
         ${(() => {
@@ -882,13 +882,14 @@ export const ui = {
           </div>
         </header>
 
+        ${sectionNotice(item)}
         <section aria-labelledby="comparison-heading">
-          <div class="section-label" id="comparison-heading">Study excerpts</div>
+          <div class="section-label" id="comparison-heading">${notice('summary')}</div>
           <div class="comparison-container">
             <div class="comparison-box">
               <div class="comparison-header">
                 <span>${oldCode} &bull; ${this.formatSections(item.ipc)}</span>
-                <span class="badge" style="font-size: 0.65rem;">Repealed</span>
+                <span class="badge" style="font-size: 0.65rem;">${notice('pending')}</span>
               </div>
               <div class="comparison-body">
                 <div class="law-text-content" lang="en" translate="no">${diff.oldHtml}</div>
@@ -898,15 +899,16 @@ export const ui = {
             <div class="comparison-box">
               <div class="comparison-header">
                 <span>${newCode} &bull; ${this.formatSections(item.bns)}</span>
-                <span class="badge badge-new" style="font-size: 0.65rem;">In Force</span>
+                <span class="badge badge-unverified" style="font-size: 0.65rem;">${notice('pending')}</span>
               </div>
               <div class="comparison-body">
-                <div class="law-text-content">${diff.newHtml}</div>
+                <div class="law-text-content" lang="en" translate="no">${diff.newHtml}</div>
               </div>
             </div>
           </div>
         </section>
 
+        ${oldCode === 'IPC' ? notice('saving', 'p') : notice('accuracy', 'p')}
         <section class="punishment-section" aria-labelledby="punishment-heading">
           <div class="section-label" id="punishment-heading">Punishment Comparison</div>
           <div class="punishment-grid">
@@ -930,6 +932,7 @@ export const ui = {
           </div>
 
           <div class="verification-footer">
+            <a href="#/corrections">${notice('report')}</a>
             <span class="source-citation">
               <strong>Source:</strong> ${this.escapeHtml(item.source || 'The Gazette of India')}
             </span>
@@ -1134,7 +1137,7 @@ export const ui = {
     let y = 325;
     for (const w of titleWords) {
       const test = line ? `${line} ${w}` : w;
-      if (ctx.measureText(test).width > 1000) {
+      if (ctx.measureText(test).width > 1000 && y < 425) {
         ctx.fillText(line, 92, y);
         line = w;
         y += 50;
@@ -1142,12 +1145,13 @@ export const ui = {
         line = test;
       }
     }
-    if (line) ctx.fillText(line, 92, y);
+    if (line) ctx.fillText(line, 92, y, 1000);
 
     // Chapter + Disclaimer footer
     ctx.fillStyle = '#5B6B8A';
     ctx.font = '24px sans-serif';
-    ctx.fillText(`${i18n.text("Chapter")} ${item.chapter || '—'} • ${i18n.text("Check the official text before relying on any mapping.")}`, 92, 540, 1000);
+    ctx.fillText(legalText('brief'), 92, 514, 1000);
+    ctx.fillText(legalText('pending'), 92, 553, 1000);
 
     canvas.toBlob((blob) => {
       if (!blob) return;
@@ -2525,7 +2529,7 @@ export const ui = {
             </span>
           </div>
           <p style="font-size: 1.05rem; color: var(--text-secondary); max-width: 820px; line-height: 1.6;">
-            Real-time verification tracker monitoring all 358 sections of the Bharatiya Nyaya Sanhita, 2023 across Chapters I to XX against the official Gazette of India.
+            ${notice('scope')}
           </p>
         </div>
 
@@ -2552,7 +2556,7 @@ export const ui = {
           </div>
 
           <div class="punishment-box" style="border-top: 4px solid #D97706;">
-            <div class="punishment-tag">Verified by Gazette</div>
+            <div class="punishment-tag">Verified</div>
             <div style="font-size: 2rem; font-weight: 700; color: #D97706; margin-top: 4px;">
               ${verifiedCount} / ${totalTarget}
             </div>
@@ -2866,6 +2870,7 @@ export const ui = {
                 </div>
 
                 <h2 style="font-size: 1.15rem;"><a href="#/section/${sec.id}">${this.escapeHtml(sec.title)}</a></h2>
+                ${sectionNotice(sec)}
                 <div class="compare-excerpts">
                   <strong>${codes(sec)[0]}</strong>
                   <p lang="en" translate="no">${this.escapeHtml(sec.old_text || '—')}</p>
