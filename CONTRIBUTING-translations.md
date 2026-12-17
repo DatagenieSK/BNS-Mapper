@@ -1,6 +1,6 @@
 # Contributing Translations & Glossary Reviews
 
-BNS Mapper supports **English (`en`)**, **Hindi (`hi` — हिन्दी)**, and **Bengali (`bn` — বাংলা)** for the user interface and the legal glossary.
+The interface supports English, Hindi, Bengali, Tamil, Telugu, Marathi and Gujarati. Glossary entries currently support English, Hindi and Bengali.
 
 > **Authoritative Text Policy:** We never machine-translate the statutory text of the Bharatiya Nyaya Sanhita, 2023. Only interface labels and glossary entries are localized; the official Gazette text remains authoritative.
 
@@ -37,7 +37,14 @@ Each entry in [`data/glossary.json`](./data/glossary.json) has:
 - [`data/i18n/hi.json`](./data/i18n/hi.json)
 - [`data/i18n/bn.json`](./data/i18n/bn.json)
 
-Keep all three files in sync with identical keys. Any missing key will be flagged by the automated validator and will fall back to English in the browser.
+- [Tamil](./data/i18n/ta.json)
+- [Telugu](./data/i18n/te.json)
+- [Marathi](./data/i18n/mr.json)
+- [Gujarati](./data/i18n/gu.json)
+
+Interface strings include Google Translate drafts. Native speakers should check terminology, plurals and short button labels. Entries starting with `@` match visible English phrases. Prefer named keys and `i18n.t` for new components. Mark legal content and user input with `translate="no"`. Run `node tests/study.mjs` after changes.
+
+Keep all seven files in sync with identical keys. Any missing key will be flagged by the automated validator and will fall back to English in the browser.
 
 ---
 
@@ -48,6 +55,6 @@ Run:
 node scripts/validate.js
 ```
 The validator checks that:
-- All `en.json`, `hi.json`, and `bn.json` files have matching keys.
+- All seven locale files have matching keys.
 - All `related_sections` in `data/glossary.json` exist in the BNS dataset.
 - All `maps_to` IDs in `data/cases.json` exist, URLs use `https://`, and years are plausible.

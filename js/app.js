@@ -38,12 +38,9 @@ async function bootstrap() {
 
   // Register Service Worker for PWA Offline Support
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').then((reg) => {
-        // SW registered
-      }).catch((err) => {
-        console.warn('Service Worker registration skipped:', err);
-      });
+    // Locale loading can finish after window.load.
+    navigator.serviceWorker.register('./sw.js').catch(err => {
+      console.warn('Service Worker registration skipped:', err);
     });
 
     navigator.serviceWorker.addEventListener('message', (event) => {
@@ -59,12 +56,16 @@ async function bootstrap() {
   let bnssSections = [], bsaSections = [];
 
   try {
-    const [chaptersRes, bnssRes, bsaRes, omittedRes] = await Promise.all([
+    const [chaptersRes, bnssRes, bsaRes, omittedRes, glossary] = await Promise.all([
       fetch('./data/chapters.json'),
       fetch('./data/bnss_sections.json').catch(() => ({ ok: false })),
       fetch('./data/bsa_sections.json').catch(() => ({ ok: false })),
-      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false }))
+      fetch('./data/omitted_ipc.json').catch(() => ({ ok: false })),
+      fetch('./data/glossary.json').then(r => r.ok ? r.json() : []).catch(() => [])
     ]);
+
+    glossaryManager.init(glossary);
+    searchEngine.setGlossary(glossary);
 
     if (chaptersRes.ok) {
       chaptersIndex = await chaptersRes.json();
@@ -81,7 +82,7 @@ async function bootstrap() {
             loadedCount++;
             if (!isFastExit) {
               const pct = 20 + Math.round((loadedCount / totalChapters) * 65);
-              ui.updateSplashProgress(pct, `Loading Chapter ${ch.chapter} of ${totalChapters} (${ch.title})...`);
+              ui.updateSplashProgress(pct, `${i18n.text('Loading chapters')} ${loadedCount}/${totalChapters}`);
             }
             return data;
           })
@@ -159,11 +160,9 @@ async function bootstrap() {
       fetch('./data/quiz_scenarios.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
       fetch('./data/relations.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
       fetch('./data/suggested_relations.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
-      fetch('./data/cases.json').then(r => (r.ok ? r.json() : [])).catch(() => []),
-      fetch('./data/glossary.json').then(r => (r.ok ? r.json() : [])).catch(() => [])
-    ]).then(([quizScenarios, confirmedRelations, suggestedRelations, casesData, glossaryData]) => {
+      fetch('./data/cases.json').then(r => (r.ok ? r.json() : [])).catch(() => [])
+    ]).then(([quizScenarios, confirmedRelations, suggestedRelations, casesData]) => {
       casesManager.init(casesData);
-      glossaryManager.init(glossaryData);
       quizEngine.init(searchEngine.getAllSectionsCombined(), quizScenarios, casesData);
       relationsManager.init(confirmedRelations, suggestedRelations, searchEngine.getAllSectionsCombined());
     });
@@ -279,6 +278,8 @@ async function bootstrap() {
   }
 
   window.addEventListener('language-changed', () => {
+    // Keep edited notes, current questions and daily progress intact.
+    if (document.getElementById('study-note') || document.querySelector('#daily-play p, #quiz-play-area .question-card')) return;
     appRouter.handleRouting();
   });
 
@@ -368,7 +369,7 @@ function bindGlobalControls() {
       ui.showToast(`Active Statute: ${label}`, 'info');
 
       const hash = window.location.hash || '#/';
-      if (hash === '#/' || hash.startsWith('#/search')) {
+      if (hash.split('?')[0] === '#/' || hash.startsWith('#/search')) {
         ui.renderSearchView({ query: ui.lastSearchQuery, filterChange: ui.activeFilterChange });
       } else if (hash.startsWith('#/chapters')) {
         ui.renderChaptersView();
@@ -402,7 +403,7 @@ function bindGlobalControls() {
       ui.showToast(`Mapping direction: ${dir === DIRECTIONS.IPC_TO_BNS ? 'Old → New' : 'New → Old'}`, 'info');
 
       const hash = window.location.hash || '#/';
-      if (hash === '#/' || hash.startsWith('#/search')) {
+      if (hash.split('?')[0] === '#/' || hash.startsWith('#/search')) {
         ui.renderSearchView({ query: ui.lastSearchQuery, filterChange: ui.activeFilterChange });
       } else if (hash.startsWith('#/chapters')) {
         ui.renderChaptersView();

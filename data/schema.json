@@ -90,6 +90,11 @@
         "type": "boolean",
         "description": "Manual verification flag"
       },
+      "verified_at": {
+        "type": "string",
+        "format": "date",
+        "description": "Date of manual verification against the cited official text (YYYY-MM-DD)"
+      },
       "source": {
         "type": "string",
         "description": "Official Gazette citation"

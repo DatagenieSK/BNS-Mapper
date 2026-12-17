@@ -15,6 +15,9 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
+const languageSelect = fs.readFileSync(path.join(ROOT_DIR, 'index.html'), 'utf8')
+  .match(/<select id="ui-lang-select"[\s\S]*?<\/select>/)[0];
+
 function escapeHtml(value) {
   if (value === null || value === undefined) return '';
   return String(value)
@@ -178,13 +181,13 @@ function renderSectionPage({ section, chapterTitle, baseUrl, prevId, nextId }) {
   const classificationRows = formatClassificationRows(section.classification);
 
   const unverifiedBanner = section.verified === false
-    ? `<p class="notice-unverified" role="note">Pending official Gazette verification &mdash; cross-check against the Bharatiya Nyaya Sanhita, 2023 bare act for formal legal citations.</p>`
+    ? `<p class="notice-unverified" role="note"><span>Pending official Gazette verification</span> · <a href="https://www.ncrb.mha.gov.in/uploads/SankalanPortal/Index.html">Official comparison tables</a></p>`
     : '';
 
   const punishmentBlock = punishmentSummary
     ? `<section class="card" aria-labelledby="punishment-heading">
         <h2 id="punishment-heading">Punishment</h2>
-        <p>${escapeHtml(punishmentSummary)}</p>
+        <p translate="no" lang="en">${escapeHtml(punishmentSummary)}</p>
       </section>`
     : '';
 
@@ -200,16 +203,16 @@ function renderSectionPage({ section, chapterTitle, baseUrl, prevId, nextId }) {
   const explanationBlock = section.explanation
     ? `<section class="card" aria-labelledby="notes-heading">
         <h2 id="notes-heading">Key Changes &amp; Notes</h2>
-        <p>${escapeHtml(section.explanation)}</p>
+        <p translate="no" lang="en">${escapeHtml(section.explanation)}</p>
       </section>`
     : '';
 
   const prevLink = prevId
-    ? `<a class="nav-link" href="../${prevId}/">&larr; Previous: BNS Section ${prevId}</a>`
+    ? `<a class="nav-link" href="../${prevId}/">&larr; <span>Previous</span>: BNS § ${prevId}</a>`
     : `<span class="nav-link disabled" aria-disabled="true">&larr; Start of BNS</span>`;
 
   const nextLink = nextId
-    ? `<a class="nav-link" href="../${nextId}/">Next: BNS Section ${nextId} &rarr;</a>`
+    ? `<a class="nav-link" href="../${nextId}/"><span>Next</span>: BNS § ${nextId} &rarr;</a>`
     : `<span class="nav-link disabled" aria-disabled="true">End of BNS &rarr;</span>`;
 
   return `<!DOCTYPE html>
@@ -279,7 +282,9 @@ ${escapeJsonLd(breadcrumbJsonLd)}
       margin: 0 auto;
       padding: 20px 16px 48px;
     }
+    .ui-lang-select { padding: 6px; font: inherit; max-width: 100%; }
     .topbar {
+      flex-wrap: wrap;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -435,6 +440,7 @@ ${escapeJsonLd(breadcrumbJsonLd)}
     <header class="topbar">
       <a class="brand-link" href="../../">BNS Mapper</a>
       <a class="nav-link" href="../../">All 358 Sections</a>
+      ${languageSelect}
     </header>
 
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -459,8 +465,8 @@ ${escapeJsonLd(breadcrumbJsonLd)}
       ${unverifiedBanner}
 
       <section class="card" aria-labelledby="statutory-heading">
-        <h2 id="statutory-heading">Statutory Text (BNS Section ${escapeHtml(bnsNum)})</h2>
-        <p>${escapeHtml(section.new_text || section.old_text || 'Statutory text available in the interactive mapper.')}</p>
+        <h2 id="statutory-heading"><span>Study excerpts</span> (BNS § ${escapeHtml(bnsNum)})</h2>
+        <p translate="no" lang="en">${escapeHtml(section.new_text || section.old_text || 'Statutory text available in the interactive mapper.')}</p>
       </section>
 
       ${punishmentBlock}
@@ -474,6 +480,11 @@ ${escapeJsonLd(breadcrumbJsonLd)}
       ${nextLink}
     </footer>
   </div>
+  <script type="module">
+    import { i18n } from '../../js/i18n.js';
+    await i18n.init();
+    document.getElementById('ui-lang-select').onchange = event => i18n.setLang(event.target.value);
+  </script>
 </body>
 </html>
 `;

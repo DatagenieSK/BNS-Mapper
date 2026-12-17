@@ -159,6 +159,15 @@ function validate() {
         }
       }
 
+      if (entry.verified || entry.verified_at != null) {
+        const date = entry.verified_at;
+        if (!entry.verified || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+            !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+          console.error(`${label}: Verified mappings require a valid verified_at date.`);
+          totalErrors++;
+        }
+      }
+
       // Check ID uniqueness
       if (entry.id) {
         if (seenIds.has(entry.id)) {
@@ -463,22 +472,22 @@ function validate() {
 
   // Validate i18n Key Parity (data/i18n/en.json, hi.json, bn.json)
   const i18nDir = path.join(__dirname, '..', 'data', 'i18n');
-  const langs = ['en', 'hi', 'bn'];
+  const langs = ['en', 'hi', 'bn', 'ta', 'te', 'mr', 'gu'];
   const i18nBundles = {};
   let i18nPresent = true;
   for (const l of langs) {
     const p = path.join(i18nDir, `${l}.json`);
     if (!fs.existsSync(p)) {
       i18nPresent = false;
+      console.error("Missing locale", l);
+      totalErrors++;
     } else {
       i18nBundles[l] = JSON.parse(fs.readFileSync(p, 'utf8'));
     }
   }
   if (i18nPresent) {
     const allKeys = new Set([
-      ...Object.keys(i18nBundles.en),
-      ...Object.keys(i18nBundles.hi),
-      ...Object.keys(i18nBundles.bn)
+      ...langs.flatMap(l => Object.keys(i18nBundles[l]))
     ]);
     for (const l of langs) {
       for (const k of allKeys) {
@@ -488,7 +497,7 @@ function validate() {
         }
       }
     }
-    console.log(`✔ Interface Translations (en/hi/bn): ${allKeys.size} keys verified across all 3 languages.`);
+    console.log(`✔ Interface Translations (${langs.join("/")}): ${allKeys.size} keys verified across all ${langs.length} languages.`);
   }
 
   // Validate PWA Manifest & Brand Logo Paths

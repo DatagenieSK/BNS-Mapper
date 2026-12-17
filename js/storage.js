@@ -38,6 +38,14 @@ export const storage = {
     }
   },
 
+  replaceBookmarks(ids) {
+    try {
+      localStorage.setItem(STORAGE_KEYS.BOOKMARKS, JSON.stringify(ids));
+      window.dispatchEvent(new CustomEvent('bookmarks-updated', { detail: { count: ids.length } }));
+      return true;
+    } catch { return false; }
+  },
+
   isBookmarked(id) {
     return this.getBookmarks().includes(id);
   },

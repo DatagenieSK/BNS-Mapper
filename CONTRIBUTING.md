@@ -66,7 +66,7 @@ To add a scenario question:
 In `data/chapters/chXX.json`, each entry supports:
 - `punishment`: `imprisonment_min_months`, `imprisonment_max_months`, `life_imprisonment`, `death`, `fine` (`none` | `with_fine` | `fine_only` | `unspecified`), `rigorous` (`rigorous` | `simple` | `either` | `unspecified`), `text`, optional `ipc_comparison`, and optional `variants` array for sub-clauses with different sentences.
 - `classification`: `cognizable` (`true`/`false`/`null`), `bailable` (`true`/`false`/`null`), `compoundable` (`yes` | `with_permission` | `no` | `null`), `triable_by` (`magistrate` | `sessions` | `any_magistrate` | `null`), and `"source": "BNSS First Schedule"`.
-- Never guess unknown values — set uncertain fields to `null` and add a `"note": "TODO: Verify against BNSS First Schedule"`. Keep `"verified": false` until formally cross-checked against the official Gazette.
+- Never guess unknown values — set uncertain fields to `null` and add a `"note": "TODO: Verify against BNSS First Schedule"`. Keep `"verified": false` until formally cross-checked against the official Gazette. When marking a mapping verified, record the actual review date in `verified_at` (YYYY-MM-DD) and cite the official text in `source`. Checking that a link opens does not verify a mapping.
 
 ### B. Reviewing & Confirming Related Sections
 1. Run `node tools/suggest_related.mjs` to refresh candidate links in `data/suggested_relations.json`.

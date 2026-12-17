@@ -147,3 +147,16 @@
     display: none;
   }
 }
+
+@media print {
+  #library-tools, #section-tools, .compare-tray, .reading-progress-bar,
+  .remove-pin-btn, .compare-col .card-read-more, .pagination-nav, .back-link,
+  #compare-mode-title + p { display: none !important; }
+  .compare-grid { display: grid !important; gap: 10pt; align-items: start; }
+  .compare-grid.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .compare-grid.cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .compare-col p, .compare-col .compare-excerpts { font-size: 9pt !important; line-height: 1.35 !important; }
+  .compare-col { padding: 8pt; border: 1px solid #888; break-inside: avoid; }
+  .compare-col, .compare-col * { background: white !important; color: black !important; overflow-wrap: anywhere; box-shadow: none !important; }
+  .detail-view, .main-content, .compare-grid, .compare-col { overflow: visible !important; max-width: none !important; }
+}

@@ -34,6 +34,11 @@ jobs:
       - name: Run Pagination Unit Tests
         run: node tests/test_pagination.js
 
+      - name: Test multilingual search
+        run: |
+          node tests/search.mjs
+          node tests/study.mjs
+
       - name: Build Static SEO Section Pages & Sitemap
         run: node tools/build_seo_pages.mjs
 

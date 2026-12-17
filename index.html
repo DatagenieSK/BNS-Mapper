@@ -39,7 +39,7 @@
       "applicationCategory": "ReferenceApplication",
       "operatingSystem": "All",
       "isAccessibleForFree": true,
-      "inLanguage": ["en", "hi", "bn"],
+      "inLanguage": ["en", "hi", "bn", "ta", "te", "mr", "gu"],
       "description": "Instant IPC to BNS (358 sections), CrPC to BNSS & IEA to BSA cross-reference with landmark cases, quizzes, multilingual glossary & offline PWA."
     }
   </script>
@@ -65,18 +65,15 @@
   <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png" />
   <link rel="manifest" href="./manifest.json" />
 
-  <!-- Google Fonts: Noto Sans Devanagari & Noto Sans Bengali with font-display: swap -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" />
+
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/main.css" />
   <link rel="stylesheet" href="./css/print.css" media="print" />
 
-  <!-- Fuse.js pinned version from cdnjs -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/7.0.0/fuse.min.js"></script>
+  <!-- Fuse.js 7.0.0, bundled for offline use -->
+  <script src="./js/fuse.min.js"></script>
 </head>
 <body>
   <!-- Reusable Brand Logo SVG Symbol (<use href="#bns-logo-symbol">) -->
@@ -257,10 +254,14 @@
 
       <!-- Header Action Controls -->
       <div class="header-actions">
-        <select id="ui-lang-select" class="ui-lang-select" aria-label="Interface language">
+        <select id="ui-lang-select" data-i18n-aria="lang_label" class="ui-lang-select" aria-label="Interface language">
           <option value="en">EN</option>
           <option value="hi">हिन्दी</option>
           <option value="bn">বাংলা</option>
+          <option value="ta">தமிழ்</option>
+          <option value="te">తెలుగు</option>
+          <option value="mr">मराठी</option>
+          <option value="gu">ગુજરાતી</option>
         </select>
         <!-- Command Palette Trigger Button -->
         <button
@@ -274,7 +275,7 @@
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <span class="cmd-label-text">Search...</span>
+          <span class="cmd-label-text" data-i18n="nav_search">Search...</span>
           <span class="cmd-shortcut-hint"><kbd class="kbd-meta">⌘</kbd><kbd>K</kbd></span>
         </button>
 
@@ -341,47 +342,47 @@
   <!-- Mobile Bottom Navigation Bar with Animated Glider Indicator -->
   <nav class="bottom-nav-bar" aria-label="Mobile Navigation">
     <div id="bottom-nav-indicator" class="bottom-nav-indicator" aria-hidden="true"></div>
-    <a href="#/" class="bottom-nav-item active" data-route-link aria-label="Search and Explore">
+    <a href="#/" class="bottom-nav-item active" data-route-link aria-label="Search and Explore" data-i18n-aria="nav_search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <circle cx="11" cy="11" r="8"></circle>
         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
       </svg>
-      <span>Search</span>
+      <span data-i18n="nav_search">Search</span>
     </a>
-    <a href="#/chapters" class="bottom-nav-item" data-route-link aria-label="Browse Chapters">
+    <a href="#/chapters" class="bottom-nav-item" data-route-link aria-label="Browse Chapters" data-i18n-aria="nav_chapters">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
         <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
       </svg>
-      <span>Chapters</span>
+      <span data-i18n="nav_chapters">Chapters</span>
     </a>
-    <a href="#/punishments" class="bottom-nav-item" data-route-link aria-label="Punishment Explorer">
+    <a href="#/punishments" class="bottom-nav-item" data-route-link aria-label="Punishment Explorer" data-i18n-aria="mobile_penalties">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M12 3v18M3 7l9-4 9 4M5 12h14"/>
       </svg>
-      <span>Penalties</span>
+      <span data-i18n="mobile_penalties">Penalties</span>
     </a>
-    <a href="#/quiz" class="bottom-nav-item" data-route-link aria-label="Practice Quiz">
+    <a href="#/quiz" class="bottom-nav-item" data-route-link aria-label="Practice Quiz" data-i18n-aria="mobile_quiz">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <circle cx="12" cy="12" r="10"></circle>
         <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
         <line x1="12" y1="17" x2="12.01" y2="17"></line>
       </svg>
-      <span>Quiz</span>
+      <span data-i18n="mobile_quiz">Quiz</span>
     </a>
-    <a href="#/compare" class="bottom-nav-item" data-route-link aria-label="Compare Sections">
+    <a href="#/compare" class="bottom-nav-item" data-route-link aria-label="Compare Sections" data-i18n-aria="nav_compare">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M16 12V4a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v8l-2 3v2h6v5l1 1 1-1v-5h6v-2l-2-3z"></path>
       </svg>
-      <span>Compare</span>
+      <span data-i18n="nav_compare">Compare</span>
     </a>
-    <a href="#/bookmarks" class="bottom-nav-item" data-route-link aria-label="Saved Bookmarks">
+    <a href="#/bookmarks" class="bottom-nav-item" data-route-link aria-label="Saved Bookmarks" data-i18n-aria="mobile_saved">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
       </svg>
-      <span>Saved</span>
+      <span data-i18n="mobile_saved">Saved</span>
     </a>
-    <button type="button" id="bottom-theme-toggle-btn" class="bottom-nav-item" aria-label="Toggle Theme">
+    <button type="button" id="bottom-theme-toggle-btn" class="bottom-nav-item" aria-label="Toggle Theme" data-i18n-aria="mobile_theme">
       <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
       </svg>
@@ -390,7 +391,7 @@
         <line x1="12" y1="1" x2="12" y2="3"></line>
         <line x1="12" y1="21" x2="12" y2="23"></line>
       </svg>
-      <span>Theme</span>
+      <span data-i18n="mobile_theme">Theme</span>
     </button>
   </nav>
 
@@ -408,7 +409,7 @@
       <div class="footer-links">
         <button type="button" id="footer-tour-btn" class="footer-link-btn">Quick Tour</button> &bull;
         <button type="button" id="footer-shortcuts-btn" class="footer-link-btn">Keyboard Shortcuts</button> &bull;
-        <a href="#/coverage">Gazette Verification (358/358)</a> &bull;
+        <a href="#/coverage">Gazette verification</a> &bull;
         <a href="https://github.com/DatagenieSK/BNS-Mapper" target="_blank" rel="noopener noreferrer">GitHub</a> &bull;
         <a href="https://github.com/DatagenieSK/BNS-Mapper/issues" target="_blank" rel="noopener noreferrer">Issues</a> &bull;
         <a href="https://github.com/DatagenieSK/BNS-Mapper/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing</a>

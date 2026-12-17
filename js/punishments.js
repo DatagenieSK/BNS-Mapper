@@ -238,7 +238,7 @@ export const punishmentsExplorer = {
 
         <!-- Disclaimer Banner -->
         <div class="pe-notice-banner" role="note">
-          <strong>Note:</strong> Classification data may be incomplete; verify against the <strong>BNSS First Schedule</strong>. Entries without verified data display <em>"Not available"</em> rather than a guess.
+          <strong>Note:</strong> Classification data may be incomplete; verify against the <strong>BNSS First Schedule</strong>. Entries without verified data display <em>Not available</em> rather than a guess.
         </div>
 
         <!-- Quick Presets -->

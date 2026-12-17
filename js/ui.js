@@ -1,3 +1,4 @@
+import { sectionTools, libraryTools, dailyQuiz, codes } from './study.js';
 /**
  * UI Renderer for BNS Mapper (Round 1 Upgrade & Pagination Elevation)
  * Supports multi-section array mappings (e.g., "IPC 300 + 302 -> BNS 103"),
@@ -35,7 +36,6 @@ export const ui = {
   router: null,
   activeFilterChange: 'all',
   lastSearchQuery: '',
-  morphTimer: null,
   chaptersIndex: [],
   currentPage: 1,
   pageSize: 20,
@@ -190,7 +190,7 @@ export const ui = {
 
     tray.innerHTML = `
       <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-secondary);">
-        PINNED (${compareList.length}/3):
+        <span>PINNED</span> (${compareList.length}/3)
       </span>
       <div class="compare-tray-chips">
         ${compareList.map(id => `<span class="compare-chip">${this.escapeHtml(id.replace('ipc-', '§').replace('bns-', '§'))}</span>`).join('')}
@@ -245,42 +245,21 @@ export const ui = {
 
     const sotd = this.getSectionOfTheDay();
 
-    let statutePairName = 'IPC (1860) &harr; BNS (2023)';
-    let primaryPlaceholder = isIpcToBns ? 'IPC number (e.g. 34, 76, 302)' : 'BNS number (e.g. 1, 4, 14, 103)';
-    if (currentStatute === STATUTES.CRPC_BNSS) {
-      statutePairName = 'CrPC (1973) &harr; BNSS (2023)';
-      primaryPlaceholder = isIpcToBns ? 'CrPC section (e.g. 41, 154)' : 'BNSS section (e.g. 35, 173)';
-    } else if (currentStatute === STATUTES.IEA_BSA) {
-      statutePairName = 'IEA (1872) &harr; BSA (2023)';
-      primaryPlaceholder = isIpcToBns ? 'IEA section (e.g. 27, 65B)' : 'BSA section (e.g. 23, 63)';
-    }
+    const isMain = currentStatute === STATUTES.IPC_BNS;
+    const [source, target] = {
+      [STATUTES.IPC_BNS]: [['IPC', '34', '302', '376', '420'], ['BNS', '4', '69', '103', '304']],
+      [STATUTES.CRPC_BNSS]: [['CrPC', '41', '154', '167', '437'], ['BNSS', '35', '173', '187', '480']],
+      [STATUTES.IEA_BSA]: [['IEA', '3', '27', '65B', '113B'], ['BSA', '2', '23', '63', '118']]
+    }[currentStatute];
+    const [from, to] = isIpcToBns ? [source, target] : [target, source];
+    const label = key => this.escapeHtml(i18n.t(key));
 
     this.appContainer.innerHTML = `
       <section class="search-hero" aria-labelledby="hero-title">
-        <div class="hero-drifting-bg" aria-hidden="true">
-          <span class="drifting-glyph">§ 302</span>
-          <span class="drifting-glyph">§ 103</span>
-          <span class="drifting-glyph">§ 420</span>
-          <span class="drifting-glyph">§ 69</span>
-        </div>
-
-        <div class="hero-morph-banner" aria-hidden="true">
-          <span>Old Code:</span>
-          <span id="hero-morph-old" class="morph-pill">IPC 1 to 5</span>
-          <span>&rarr;</span>
-          <span>New Sanhita:</span>
-          <span id="hero-morph-new" class="morph-pill">BNS 1</span>
-        </div>
-
-        <div class="hero-brand-logo-wrap" aria-hidden="true">
-          <svg class="hero-brand-logo" width="64" height="64" aria-hidden="true" focusable="false">
-            <use href="#bns-logo-symbol" />
-          </svg>
-        </div>
-
+        <div class="lookup-pair">${from[0]} &rarr; ${to[0]}</div>
         <h1 id="hero-title" class="hero-title">${this.escapeHtml(i18n.t('hero_title', 'Navigate Indian Criminal Law'))}</h1>
         <p class="hero-subtitle">
-          ${this.escapeHtml(i18n.t('hero_subtitle', 'Instant multi-section cross-reference'))} (<strong>${statutePairName}</strong>)
+          ${this.escapeHtml(i18n.t('hero_subtitle', 'Instant multi-section cross-reference'))}
         </p>
         ${i18n.getLang() !== 'en' ? `
           <div class="pe-notice-banner" role="note" style="max-width: 760px; margin: 0 auto 14px; text-align: left;">
@@ -298,38 +277,34 @@ export const ui = {
               type="search"
               id="search-input"
               class="search-input"
-              placeholder="Search by ${primaryPlaceholder}, title, or keyword..."
+              placeholder="${label('search_placeholder')}"
               value="${this.escapeHtml(query)}"
               autocomplete="off"
               spellcheck="false"
-              aria-label="Search law sections"
+              aria-label="${label('nav_search')}"
             />
             <button
               id="search-clear-btn"
               class="search-clear-btn ${query ? 'visible' : ''}"
-              title="Clear search"
-              aria-label="Clear search input"
+              title="${label('btn_clear')}"
+              aria-label="${label('btn_clear')}"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <line x1="18" y1="6" x2="6" y2="18"></line>
                 <line x1="6" y1="6" x2="18" y2="18"></line>
               </svg>
             </button>
-            <span class="search-kbd-hint" title="Press / to focus">/</kbd></span>
+            <span class="search-kbd-hint" title="Press / to focus">/</span>
           </div>
 
-          <div class="quick-chips-wrapper" aria-label="Popular searches">
-            <span class="quick-chip-label">Popular:</span>
-            <button class="quick-chip" data-quick-search="302">Murder (302)</button>
-            <button class="quick-chip" data-quick-search="snatching">Snatching (304)</button>
-            <button class="quick-chip" data-quick-search="376">Rape (376)</button>
-            <button class="quick-chip" data-quick-search="420">Cheating (420)</button>
-            <button class="quick-chip" data-quick-search="69">Deceitful Promise (§ 69)</button>
-            <button class="quick-chip" data-quick-search="hit and run">Hit &amp; Run</button>
-            <button class="quick-chip" data-quick-search="defamation">Defamation</button>
+          <div class="quick-chips-wrapper" aria-label="${label('examples')}">
+            <span class="quick-chip-label">${label('examples')}</span>
+            ${from.slice(1).map(number => `
+              <button class="quick-chip" data-quick-search="${number}">${from[0]} ${number}</button>
+            `).join('')}
           </div>
 
-          <div class="filter-pills-row" role="radiogroup" aria-label="Filter by change type">
+          <div class="filter-pills-row" role="radiogroup" aria-label="${label('filter_changes')}">
             ${['all', 'renumbered', 'modified', 'merged', 'split', 'new', 'omitted'].map(type => `
               <button
                 class="filter-pill ${filterChange === type ? 'active' : ''}"
@@ -337,49 +312,41 @@ export const ui = {
                 role="radio"
                 aria-checked="${filterChange === type}"
               >
-                ${type.charAt(0).toUpperCase() + type.slice(1)}
+                ${label('filter_' + type)}
                 <span class="filter-count count-up-target" data-target="${counts[type] || 0}">${counts[type] || 0}</span>
               </button>
             `).join('')}
           </div>
         </div>
 
-        ${(!query && filterChange === 'all' && sotd) ? `
-          <div class="sotd-card" role="region" aria-label="Section of the Day">
+        ${(!query && filterChange === 'all' && isMain && sotd) ? `
+          <div class="sotd-card" role="region" aria-label="${label('daily')}">
             <div>
-              <div class="sotd-badge-label">Section of the Day</div>
+              <div class="sotd-badge-label">${label('daily')}</div>
               <div class="sotd-title">${this.formatSections(sotd.ipc, 'IPC')} &rarr; ${this.formatSections(sotd.bns, 'BNS')}: ${this.escapeHtml(sotd.title)}</div>
               <p class="sotd-desc">${this.escapeHtml(sotd.explanation)}</p>
             </div>
             <a href="#/section/${sotd.id}" class="btn btn-primary" style="white-space: nowrap; font-size: 0.8rem; padding: 6px 14px;">
-              Explore &rarr;
+              ${label('explore')} &rarr;
             </a>
           </div>
         ` : ''}
       </section>
 
-      ${(!query && filterChange === 'all') ? `
-        <section class="explainer-section" aria-label="How IPC became BNS">
-          <div class="explainer-header">
-            <h2>How the Indian Penal Code Became BNS</h2>
-            <p>Three core architectural shifts defining India's substantive criminal law transition</p>
-          </div>
+      ${(isMain && !query && filterChange === 'all') ? `
+        <section class="explainer-section" aria-label="Quick start">
           <div class="explainer-steps">
-            <div class="explainer-step-card">
-              <div class="explainer-step-num">1</div>
-              <div class="explainer-step-title">Streamlined &amp; Consolidated</div>
-              <div class="explainer-step-text">511 sections pruned and renumbered into 358 cohesive sections across 20 thematic chapters, eliminating archaic colonial repetition.</div>
-            </div>
-            <div class="explainer-step-card">
-              <div class="explainer-step-num">2</div>
-              <div class="explainer-step-title">Modernized Offences</div>
-              <div class="explainer-step-text">Added modern statutory provisions: Snatching (§ 304), Organized Crime (§ 111), Terrorist Acts (§ 113), and Deceitful Promise of Marriage (§ 69).</div>
-            </div>
-            <div class="explainer-step-card">
-              <div class="explainer-step-num">3</div>
-              <div class="explainer-step-title">Community Service &amp; Gender Focus</div>
-              <div class="explainer-step-text">Introduced Community Service as a reformative penalty (§ 4) and instituted stringent priority protections for women and children (Chapter V).</div>
-            </div>
+            ${[
+              ['Search and compare', 'Choose a law pair and a direction, then search by number or keyword.'],
+              ['Official sources', 'Check the official text before relying on any mapping.'],
+              ['Save for later', 'Save a section or pin up to three for printing.']
+            ].map(([title, body], i) => `
+              <div class="explainer-step-card">
+                <div class="explainer-step-num">${i + 1}</div>
+                <div class="explainer-step-title">${title}</div>
+                <div class="explainer-step-text">${body}</div>
+              </div>
+            `).join('')}
           </div>
         </section>
       ` : ''}
@@ -388,11 +355,11 @@ export const ui = {
         <div class="results-meta-bar" id="results-heading">
           <span class="results-count">
             ${getResultSummary(this.currentPage, this.pageSize, results.length, 'provisions', this.paginationStyle === 'loadMore')}
-            ${filterChange !== 'all' ? `marked <em>${filterChange}</em>` : ''}
+            ${filterChange !== 'all' ? `· <em>${this.escapeHtml(i18n.t('filter_' + filterChange, filterChange))}</em>` : ''}
           </span>
           <div style="display: flex; gap: 12px; font-size: 0.85rem;">
-            <a href="#/whats-new" class="back-link">What's New in BNS &nearr;</a>
-            <a href="#/chapters" class="back-link">Chapters &rarr;</a>
+            <a href="#/whats-new" class="back-link">${label('nav_whats_new')} &nearr;</a>
+            <a href="#/chapters" class="back-link">${label('nav_chapters')} &rarr;</a>
           </div>
         </div>
 
@@ -403,8 +370,8 @@ export const ui = {
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               <line x1="8" y1="11" x2="14" y2="11"></line>
             </svg>
-            <h3>No matching sections found</h3>
-            <p>Try searching with a section number like <strong>4</strong>, <strong>14</strong>, <strong>34</strong>, <strong>302</strong>, or keywords like <strong>common intention</strong>, <strong>private defence</strong>, <strong>mistake of fact</strong>.</p>
+            <h3>${this.escapeHtml(i18n.t('empty_search_title'))}</h3>
+          <p>${this.escapeHtml(i18n.t('empty_search_desc'))}</p>
           </div>
         ` : `
           <div class="sections-grid page-crossfade">
@@ -425,38 +392,7 @@ export const ui = {
     `;
 
     this.bindSearchEvents();
-    this.startHeroMorph();
     this.renderCompareTray();
-  },
-
-  startHeroMorph() {
-    clearInterval(this.morphTimer);
-    const morphs = [
-      { oldCode: 'IPC 1 to 5', newCode: 'BNS 1' },
-      { oldCode: 'IPC 34', newCode: 'BNS 3(5)' },
-      { oldCode: 'IPC 53', newCode: 'BNS 4' },
-      { oldCode: 'IPC 76', newCode: 'BNS 14' },
-      { oldCode: 'IPC 84', newCode: 'BNS 22' },
-      { oldCode: 'IPC 96', newCode: 'BNS 34' }
-    ];
-    let idx = 0;
-    const oldEl = document.getElementById('hero-morph-old');
-    const newEl = document.getElementById('hero-morph-new');
-
-    if (!oldEl || !newEl) return;
-
-    this.morphTimer = setInterval(() => {
-      idx = (idx + 1) % morphs.length;
-      oldEl.classList.add('morphing');
-      newEl.classList.add('morphing');
-
-      setTimeout(() => {
-        oldEl.textContent = morphs[idx].oldCode;
-        newEl.textContent = morphs[idx].newCode;
-        oldEl.classList.remove('morphing');
-        newEl.classList.remove('morphing');
-      }, 250);
-    }, 2800);
   },
 
   renderSectionCard(item, direction, query = '') {
@@ -464,11 +400,7 @@ export const ui = {
     const isBookmarked = storage.isBookmarked(item.id);
     const isPinned = storage.isComparing(item.id);
 
-    const statute = searchEngine.getStatute();
-    let oldPrefix = 'IPC';
-    let newPrefix = 'BNS';
-    if (statute === STATUTES.CRPC_BNSS) { oldPrefix = 'CrPC'; newPrefix = 'BNSS'; }
-    else if (statute === STATUTES.IEA_BSA) { oldPrefix = 'IEA'; newPrefix = 'BSA'; }
+    const [oldPrefix, newPrefix] = codes(item);
 
     // Multi-section formatted labels
     const formattedIpc = this.formatSections(item.ipc, oldPrefix);
@@ -497,7 +429,7 @@ export const ui = {
                 class="card-action-icon bookmark-btn ${isBookmarked ? 'active' : ''}"
                 data-bookmark-id="${item.id}"
                 title="${isBookmarked ? 'Remove bookmark' : 'Bookmark section'}"
-                aria-label="Bookmark section ${item.title}"
+                aria-label="Bookmark section ${this.escapeHtml(item.title)}"
               >
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="${isBookmarked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
@@ -514,7 +446,7 @@ export const ui = {
             <a href="#/section/${item.id}">${highlightedTitle}</a>
           </h2>
 
-          <p class="card-explanation">${highlightedExplanation}</p>
+          <p class="card-explanation" lang="en" translate="no">${highlightedExplanation}</p>
 
           <div class="card-footer">
             <span class="card-chapter-tag" title="IPC Provision Dropped or Subsumed">Omitted in BNS</span>
@@ -539,7 +471,7 @@ export const ui = {
               class="card-action-icon ${isPinned ? 'pinned' : ''}"
               data-pin-id="${item.id}"
               title="${isPinned ? 'Unpin from comparison' : 'Pin to compare (up to 3)'}"
-              aria-label="Pin section ${item.id} to compare"
+              aria-label="${this.escapeHtml(i18n.t('btn_pin_compare'))} ${item.id}"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
                 <path d="M16 12V4a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1v8l-2 3v2h6v5l1 1 1-1v-5h6v-2l-2-3z"></path>
@@ -549,7 +481,7 @@ export const ui = {
               class="card-action-icon bookmark-btn ${isBookmarked ? 'active' : ''}"
               data-bookmark-id="${item.id}"
               title="${isBookmarked ? 'Remove bookmark' : 'Bookmark section'}"
-              aria-label="Bookmark section ${item.title}"
+              aria-label="Bookmark section ${this.escapeHtml(item.title)}"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="${isBookmarked ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2">
                 <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
@@ -566,7 +498,7 @@ export const ui = {
           <a href="#/section/${item.id}">${highlightedTitle}</a>
         </h2>
 
-        <p class="card-explanation">${highlightedExplanation}</p>
+        <p class="card-explanation" lang="en" translate="no">${highlightedExplanation}</p>
 
         ${(() => {
           const relItems = relationsManager.getCardRelated(item.id, 3);
@@ -593,7 +525,7 @@ export const ui = {
 
         <div class="card-footer">
           <span class="card-chapter-tag" title="${chLabel}">${chLabel}</span>
-          <a href="#/section/${item.id}" class="card-read-more" aria-label="Compare Section ${item.id}">
+          <a href="#/section/${item.id}" class="card-read-more" aria-label="${this.escapeHtml(i18n.t('btn_compare'))} ${item.id}">
             Compare &rarr;
           </a>
         </div>
@@ -670,7 +602,6 @@ export const ui = {
 
     this.bindPagination('search', () => searchEngine.search(this.lastSearchQuery, { filterChange: this.activeFilterChange }));
     this.bindCardActions();
-    this.initTypewriter();
     this.initCardTilt();
     this.initCountUp();
   },
@@ -687,7 +618,7 @@ export const ui = {
       metaBar.innerHTML = `
         <span class="results-count">
           ${getResultSummary(this.currentPage, this.pageSize, results.length, 'provisions', this.paginationStyle === 'loadMore')}
-          ${this.activeFilterChange !== 'all' ? `marked <em>${this.activeFilterChange}</em>` : ''}
+          ${this.activeFilterChange !== 'all' ? `· <em>${this.escapeHtml(i18n.t('filter_' + this.activeFilterChange, this.activeFilterChange))}</em>` : ''}
         </span>
         <div style="display: flex; gap: 12px; font-size: 0.85rem;">
           <a href="#/whats-new" class="back-link">What's New in BNS &nearr;</a>
@@ -712,8 +643,8 @@ export const ui = {
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             <line x1="8" y1="11" x2="14" y2="11"></line>
           </svg>
-          <h3>No matching sections found</h3>
-          <p>Try searching with another section number or keyword.</p>
+          <h3>${this.escapeHtml(i18n.t('empty_search_title'))}</h3>
+          <p>${this.escapeHtml(i18n.t('empty_search_desc'))}</p>
         `;
         resultsContainer.appendChild(emptyDiv);
       }
@@ -858,22 +789,23 @@ export const ui = {
       return;
     }
 
+    const [oldCode, newCode] = codes(item);
     const bnsLabel = this.formatSections(item.bns);
     const ipcLabel = this.formatSections(item.ipc);
     const hasIpc = ipcLabel && ipcLabel !== 'None';
 
     document.title = hasIpc
-      ? `BNS Section ${bnsLabel} (IPC ${ipcLabel}): ${item.title} — BNS Mapper`
-      : `BNS Section ${bnsLabel}: ${item.title} — BNS Mapper`;
+      ? `${newCode} Section ${bnsLabel} (${oldCode} ${ipcLabel}): ${item.title} — BNS Mapper`
+      : `${newCode} Section ${bnsLabel}: ${item.title} — BNS Mapper`;
     const isBookmarked = storage.isBookmarked(item.id);
     const isPinned = storage.isComparing(item.id);
 
-    const all = searchEngine.getAllSections();
+    const all = searchEngine.getAllSectionsCombined().filter(s => codes(s)[0] === oldCode);
     const curIndex = all.findIndex(s => s.id === item.id);
     const prevItem = curIndex > 0 ? all[curIndex - 1] : null;
     const nextItem = curIndex < all.length - 1 ? all[curIndex + 1] : null;
 
-    const chFullTitle = this.getChapterTitle(item.chapter);
+    const chFullTitle = oldCode === "IPC" ? this.getChapterTitle(item.chapter) : newCode;
     const diff = this.computeTextDiff(item.old_text, item.new_text);
 
     this.appContainer.innerHTML = `
@@ -939,33 +871,33 @@ export const ui = {
 
           <div class="mapping-banner-box">
             <div>
-              <div class="map-col-title">Old Indian Penal Code (1860)</div>
+              <div class="map-col-title">${oldCode}</div>
               <div class="map-col-sec">${this.formatSections(item.ipc)}</div>
             </div>
             <div class="map-arrow-icon">&rarr;</div>
             <div>
-              <div class="map-col-title">Bharatiya Nyaya Sanhita (2023)</div>
+              <div class="map-col-title">${newCode}</div>
               <div class="map-col-sec">${this.formatSections(item.bns)}</div>
             </div>
           </div>
         </header>
 
         <section aria-labelledby="comparison-heading">
-          <div class="section-label" id="comparison-heading">Statutory Text Comparison</div>
+          <div class="section-label" id="comparison-heading">Study excerpts</div>
           <div class="comparison-container">
             <div class="comparison-box">
               <div class="comparison-header">
-                <span>IPC 1860 &bull; ${this.formatSections(item.ipc)}</span>
+                <span>${oldCode} &bull; ${this.formatSections(item.ipc)}</span>
                 <span class="badge" style="font-size: 0.65rem;">Repealed</span>
               </div>
               <div class="comparison-body">
-                <div class="law-text-content">${diff.oldHtml}</div>
+                <div class="law-text-content" lang="en" translate="no">${diff.oldHtml}</div>
               </div>
             </div>
 
             <div class="comparison-box">
               <div class="comparison-header">
-                <span>BNS 2023 &bull; ${this.formatSections(item.bns)}</span>
+                <span>${newCode} &bull; ${this.formatSections(item.bns)}</span>
                 <span class="badge badge-new" style="font-size: 0.65rem;">In Force</span>
               </div>
               <div class="comparison-body">
@@ -1009,6 +941,7 @@ export const ui = {
           </div>
         </section>
 
+        <section class="study-panel" id="section-tools"></section>
         ${casesManager.renderSectionCasesBlock(item)}
 
         ${relationsManager.renderDetailRelatedBlock(item)}
@@ -1028,6 +961,7 @@ export const ui = {
       </article>
     `;
 
+    sectionTools(item);
     const shareBtn = document.getElementById('detail-share-btn');
     if (shareBtn) {
       shareBtn.onclick = () => {
@@ -1190,7 +1124,7 @@ export const ui = {
 
     ctx.fillStyle = '#1B2A4A';
     ctx.font = 'bold 34px monospace';
-    ctx.fillText(`IPC ${ipcLabel}  →  BNS ${bnsLabel}`, 116, 238);
+    ctx.fillText(`${codes(item)[0]} ${ipcLabel}  →  ${codes(item)[1]} ${bnsLabel}`, 116, 238);
 
     // Title
     ctx.fillStyle = '#1B2A4A';
@@ -1213,7 +1147,7 @@ export const ui = {
     // Chapter + Disclaimer footer
     ctx.fillStyle = '#5B6B8A';
     ctx.font = '24px sans-serif';
-    ctx.fillText(`Chapter ${item.chapter || '—'} • Study aid, not legal advice. Official BNS text is authoritative.`, 92, 540);
+    ctx.fillText(`${i18n.text("Chapter")} ${item.chapter || '—'} • ${i18n.text("Check the official text before relying on any mapping.")}`, 92, 540, 1000);
 
     canvas.toBlob((blob) => {
       if (!blob) return;
@@ -1290,8 +1224,8 @@ export const ui = {
                       <div class="sec-info-left">
                         <span class="sec-pill-num">
                           ${isIpcToBns
-                            ? `${this.formatSections(item.ipc, 'IPC')} &rarr; ${this.formatSections(item.bns, 'BNS')}`
-                            : `${this.formatSections(item.bns, 'BNS')} &rarr; ${this.formatSections(item.ipc, 'IPC')}`}
+                            ? `${this.formatSections(item.ipc, codes(item)[0])} &rarr; ${this.formatSections(item.bns, codes(item)[1])}`
+                            : `${this.formatSections(item.bns, codes(item)[1])} &rarr; ${this.formatSections(item.ipc, codes(item)[0])}`}
                         </span>
                         <span class="sec-title-text">${this.escapeHtml(item.title)}</span>
                       </div>
@@ -1368,7 +1302,7 @@ export const ui = {
                 ${this.escapeHtml(chMeta.title)}
               </h1>
               <p style="color: var(--text-secondary); margin: 0;">
-                Showing statutory provisions codified in Chapter ${this.escapeHtml(chMeta.chapter)} of Bharatiya Nyaya Sanhita, 2023.
+                <span>Chapter overview</span>
               </p>
             </div>
             <div>
@@ -1391,7 +1325,7 @@ export const ui = {
           <div class="results-meta-bar" id="chapter-results-heading">
             <span class="results-count">
               ${getResultSummary(currentPage, pageSize, filtered.length, 'sections', paginationStyle === 'loadMore')}
-              ${filterChange !== 'all' ? `marked <em>${filterChange}</em>` : ''}
+              ${filterChange !== 'all' ? `· <em>${this.escapeHtml(i18n.t('filter_' + filterChange, filterChange))}</em>` : ''}
             </span>
           </div>
 
@@ -1487,6 +1421,7 @@ export const ui = {
           </div>
         </div>
 
+        <section class="study-panel" id="library-tools"></section>
         <div class="bookmarks-view-header">
           <div>
             <h1 id="bookmarks-title" style="font-size: 2rem; margin-bottom: 4px;">My Saved Sections</h1>
@@ -1543,8 +1478,8 @@ export const ui = {
               <tbody>
                 ${displayed.map(item => `
                   <tr>
-                    <td><strong>${this.formatSections(item.ipc)}</strong></td>
-                    <td><strong style="color: var(--accent);">${this.formatSections(item.bns)}</strong></td>
+                    <td><strong>${this.formatSections(item.ipc, codes(item)[0])}</strong></td>
+                    <td><strong style="color: var(--accent);">${this.formatSections(item.bns, codes(item)[1])}</strong></td>
                     <td><a href="#/section/${item.id}"><strong>${this.escapeHtml(item.title)}</strong></a></td>
                     <td>${this.getBadgeHtml(item.change)}</td>
                     <td style="font-size: 0.825rem;">${this.escapeHtml(item.punishment_new)}</td>
@@ -1576,13 +1511,14 @@ export const ui = {
       </section>
     `;
 
+    libraryTools(allSections, () => this.renderBookmarksView());
     const printBtn = document.getElementById('print-cheat-sheet-btn');
     if (printBtn) printBtn.onclick = () => window.print();
 
     const clearBtn = document.getElementById('clear-bookmarks-btn');
     if (clearBtn) {
       clearBtn.onclick = () => {
-        if (confirm('Clear all your saved bookmarks?')) {
+        if (confirm(i18n.text('Clear all your saved bookmarks?'))) {
           storage.clearBookmarks();
           this.renderBookmarksView();
         }
@@ -1626,6 +1562,7 @@ export const ui = {
 
     this.appContainer.innerHTML = `
       <section class="quiz-container" aria-labelledby="quiz-page-title">
+        <section class="study-panel" id="daily-quiz"></section>
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;">
           <div>
             <h1 id="quiz-page-title" style="font-size: 2rem; margin-bottom: 4px;">${this.escapeHtml(i18n.t('quiz_title', 'Law Student Quiz Mode'))}</h1>
@@ -1732,6 +1669,7 @@ export const ui = {
       </section>
     `;
 
+    dailyQuiz(searchEngine.getAllSectionsCombined());
     document.querySelectorAll('[data-quiz-mode]').forEach(btn => {
       btn.onclick = () => {
         const m = btn.getAttribute('data-quiz-mode');
@@ -1796,7 +1734,7 @@ export const ui = {
               ${displayed.map(h => `
                 <tr>
                   <td><strong>${this.escapeHtml(h.date)}</strong></td>
-                  <td><span class="badge ${h.mode === 'timed' ? 'badge-modified' : 'badge-renumbered'}">${this.escapeHtml(h.mode)}</span></td>
+                  <td><span class="badge ${h.mode === 'timed' ? 'badge-modified' : 'badge-renumbered'}">${this.escapeHtml(i18n.t('quiz_mode_' + h.mode, h.mode))}</span></td>
                   <td>${this.escapeHtml(h.chapter || 'All Chapters')}</td>
                   <td><strong>${h.score} / ${h.total}</strong></td>
                   <td><strong>${h.pct}%</strong></td>
@@ -2028,7 +1966,7 @@ export const ui = {
         <div class="options-list">
           ${q.options.map((opt, i) => `
             <button class="quiz-option-btn" data-option-idx="${i}">
-              <span>${this.escapeHtml(opt)}</span>
+              <span>${this.escapeHtml(q.type === 'true_false' ? i18n.text(opt) : opt)}</span>
               <span class="option-check-icon"></span>
             </button>
           `).join('')}
@@ -2383,7 +2321,7 @@ export const ui = {
     const resetBtn = document.getElementById('reset-leitner-btn');
     if (resetBtn) {
       resetBtn.onclick = () => {
-        if (confirm('Reset all flashcards back to Box 1?')) {
+        if (confirm(i18n.text('Reset all flashcards back to Box 1?'))) {
           storage.resetLeitner();
           this.renderFlashcardsView();
         }
@@ -2421,7 +2359,7 @@ export const ui = {
             </span>
           </div>
           <p style="font-size: 1.05rem; color: var(--text-secondary); max-width: 820px; line-height: 1.6;">
-            The Bharatiya Nyaya Sanhita, 2023 codified unprecedented statutory offences with no direct IPC predecessor, modernizing criminal law for contemporary society. Below are all <strong>${newSections.length} codified provisions marked as brand-new</strong>, generated directly from the Sanhita dataset.
+            <strong>${newSections.length} codified provisions marked as brand-new</strong>
           </p>
         </div>
 
@@ -2609,7 +2547,7 @@ export const ui = {
               ${chaptersIndex.length} / 20
             </div>
             <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
-              100% chapter coverage (ss. 1–358)
+              <span>Chapter coverage</span> · 100%
             </div>
           </div>
 
@@ -2636,7 +2574,7 @@ export const ui = {
           <div class="punishment-box" style="border-top: 4px solid var(--accent);">
             <div class="punishment-tag">Punishment &amp; Classification</div>
             <div style="font-size: 1.5rem; font-weight: 700; color: var(--accent); margin-top: 4px;">
-              ${punishmentFilledCount} / ${totalTarget} <span style="font-size: 0.9rem; color: var(--text-secondary);">punish</span>
+              ${punishmentFilledCount} / ${totalTarget} <span style="font-size: 0.9rem; color: var(--text-secondary);">Punishment</span>
             </div>
             <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
               ${classificationFilledCount} / ${totalTarget} BNSS classified &bull; <a href="#/punishments">Open Explorer &rarr;</a>
@@ -2649,7 +2587,7 @@ export const ui = {
               ${relStats.reviewedCount}
             </div>
             <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
-              ${relStats.suggestedCount} suggested awaiting PR review
+              ${relStats.suggestedCount} suggested awaiting review
             </div>
           </div>
 
@@ -2674,7 +2612,7 @@ export const ui = {
                   ${glStats.total} Terms
                 </div>
                 <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
-                  HI reviewed: ${glStats.hiReviewed}/${glStats.total} &bull; BN reviewed: ${glStats.bnReviewed}/${glStats.total}
+                  <span>reviewed</span> · HI ${glStats.hiReviewed}/${glStats.total} &bull; BN ${glStats.bnReviewed}/${glStats.total}
                 </div>
               </div>
 
@@ -2684,7 +2622,7 @@ export const ui = {
                   ${i18nStats.totalKeys} UI Keys
                 </div>
                 <div style="font-size: 0.825rem; color: var(--text-muted); margin-top: 4px;">
-                  HI: ${i18nStats.hiTranslated}/${i18nStats.totalKeys} &bull; BN: ${i18nStats.bnTranslated}/${i18nStats.totalKeys}
+                  ${i18nStats.locales.join(' · ').toUpperCase()}
                 </div>
               </div>
             `;
@@ -2695,7 +2633,7 @@ export const ui = {
         <div class="detail-header-card" style="background: var(--bg-subtle); border-left: 4px solid var(--accent); margin-bottom: 28px;">
           <h2 style="font-size: 1.25rem; margin-bottom: 8px;">Community Gazette Verification Workflow</h2>
           <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px;">
-            Law students and advocates: help verify provisions against the official Ministry of Law &amp; Justice Gazette (Act No. 45 of 2023). Pick any chapter below, check the operative summaries and punishment terms, and submit a pull request flipping <code>"verified": true</code>!
+            Check the official text before relying on any mapping.
           </p>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
             <a href="https://github.com/DatagenieSK/BNS-Mapper/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener" class="btn btn-primary" style="font-size: 0.85rem;">
@@ -2747,7 +2685,7 @@ export const ui = {
                   `}
                   ${ch.todoCount > 0 ? `
                     <span class="badge badge-omitted" title="Open TODO items">
-                      ${ch.todoCount} TODOs
+                      ${ch.todoCount} Pending items
                     </span>
                   ` : ''}
                 </div>
@@ -2899,6 +2837,7 @@ export const ui = {
             <p>Pin up to 3 provisions from search results to evaluate differences simultaneously.</p>
           </div>
           ${pinnedSections.length > 0 ? `
+            <button id="print-comparison" class="btn btn-primary">Print comparison</button>
             <button id="clear-all-compare-btn" class="btn btn-outline">Clear Pins</button>
           ` : ''}
         </div>
@@ -2912,13 +2851,14 @@ export const ui = {
             </div>
           </div>
         ` : `
+          <p class="compare-notice">Check the official text before relying on any mapping.</p>
           <div class="compare-grid cols-${pinnedSections.length}">
             ${pinnedSections.map(sec => `
               <div class="compare-col">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start;">
                   <div>
                     <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; color: var(--accent);">
-                      ${this.formatSections(sec.ipc, 'IPC')} &rarr; ${this.formatSections(sec.bns, 'BNS')}
+                      ${this.formatSections(sec.ipc, codes(sec)[0])} &rarr; ${this.formatSections(sec.bns, codes(sec)[1])}
                     </div>
                     ${this.getBadgeHtml(sec.change)}
                   </div>
@@ -2926,6 +2866,12 @@ export const ui = {
                 </div>
 
                 <h2 style="font-size: 1.15rem;"><a href="#/section/${sec.id}">${this.escapeHtml(sec.title)}</a></h2>
+                <div class="compare-excerpts">
+                  <strong>${codes(sec)[0]}</strong>
+                  <p lang="en" translate="no">${this.escapeHtml(sec.old_text || '—')}</p>
+                  <strong>${codes(sec)[1]}</strong>
+                  <p lang="en" translate="no">${this.escapeHtml(sec.new_text || '—')}</p>
+                </div>
 
                 <div class="punishment-box">
                   <div class="punishment-tag">New Punishment:</div>
@@ -2934,7 +2880,7 @@ export const ui = {
 
                 <div>
                   <div class="section-label">Plain-English Explainer:</div>
-                  <p style="font-size: 0.85rem; line-height: 1.5;">${this.escapeHtml(sec.explanation)}</p>
+                  <p translate="no" lang="en" style="font-size: 0.85rem; line-height: 1.5;">${this.escapeHtml(sec.explanation)}</p>
                 </div>
 
                 <div style="margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border-color);">
@@ -2947,6 +2893,7 @@ export const ui = {
       </section>
     `;
 
+    document.getElementById('print-comparison')?.addEventListener('click', () => window.print());
     document.querySelectorAll('[data-unpin-id]').forEach(btn => {
       btn.onclick = () => {
         const id = btn.getAttribute('data-unpin-id');
@@ -3018,7 +2965,7 @@ export const ui = {
   },
 
   // -------------------------------------------------------------
-  // Section of the Day
+  // Section of the day
   // -------------------------------------------------------------
   getSectionOfTheDay() {
     const all = searchEngine.getAllSections();
@@ -3030,57 +2977,6 @@ export const ui = {
       return featuredPool[dayOfYear % featuredPool.length];
     }
     return all[dayOfYear % all.length];
-  },
-
-  // -------------------------------------------------------------
-  // Typewriter Placeholder
-  // -------------------------------------------------------------
-  initTypewriter() {
-    if (this.typewriterTimer) {
-      clearTimeout(this.typewriterTimer);
-      this.typewriterTimer = null;
-    }
-    const searchInput = document.getElementById('search-input');
-    if (!searchInput) return;
-
-    const queries = ['302', 'murder', 'snatching', 'BNS 103', 'cheating', 'Section 69', 'affray', 'private defence'];
-    let queryIdx = 0;
-    let charIdx = 0;
-    let isDeleting = false;
-
-    const tick = () => {
-      if (!document.body.contains(searchInput)) {
-        this.typewriterTimer = null;
-        return;
-      }
-      if (document.activeElement === searchInput || searchInput.value) {
-        this.typewriterTimer = setTimeout(tick, 1000);
-        return;
-      }
-
-      const currentWord = queries[queryIdx];
-      if (isDeleting) {
-        charIdx--;
-      } else {
-        charIdx++;
-      }
-
-      searchInput.setAttribute('placeholder', `Try searching "${currentWord.substring(0, charIdx)}"...`);
-
-      let delta = isDeleting ? 50 : 110;
-      if (!isDeleting && charIdx === currentWord.length) {
-        delta = 2000;
-        isDeleting = true;
-      } else if (isDeleting && charIdx === 0) {
-        isDeleting = false;
-        queryIdx = (queryIdx + 1) % queries.length;
-        delta = 350;
-      }
-
-      this.typewriterTimer = setTimeout(tick, delta);
-    };
-
-    tick();
   },
 
   // -------------------------------------------------------------
@@ -3260,7 +3156,6 @@ export const ui = {
 
     const renderItems = (query) => {
       const cleanQ = (query || '').trim().toLowerCase();
-      const allSecs = searchEngine.getAllSectionsCombined();
       const items = [];
 
       // Static navigation actions
@@ -3279,24 +3174,19 @@ export const ui = {
       ];
 
       actions.forEach(a => {
-        if (!cleanQ || a.label.toLowerCase().includes(cleanQ)) {
+        if (!cleanQ || a.label.toLowerCase().includes(cleanQ) || i18n.text(a.label).toLowerCase().includes(cleanQ)) {
           items.push({ type: 'action', ...a });
         }
       });
 
       // Search matching sections
       if (cleanQ) {
-        const matches = allSecs.filter(s => {
-          const ipcMatch = Array.isArray(s.ipc) ? s.ipc.some(i => i.toLowerCase().includes(cleanQ)) : s.ipc?.toLowerCase().includes(cleanQ);
-          const bnsMatch = Array.isArray(s.bns) ? s.bns.some(b => b.toLowerCase().includes(cleanQ)) : s.bns?.toLowerCase().includes(cleanQ);
-          const titleMatch = s.title?.toLowerCase().includes(cleanQ);
-          return ipcMatch || bnsMatch || titleMatch;
-        }).slice(0, 10);
+        const matches = searchEngine.search(cleanQ).slice(0, 10);
 
         matches.forEach(s => {
           items.push({
             type: 'section',
-            label: `${this.formatSections(s.ipc, 'IPC')} → ${this.formatSections(s.bns, 'BNS')}: ${s.title}`,
+            label: `${this.formatSections(s.ipc, codes(s)[0])} → ${this.formatSections(s.bns, codes(s)[1])}: ${s.title}`,
             hash: `#/section/${s.id}`,
             badge: s.change
           });

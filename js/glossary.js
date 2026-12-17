@@ -105,8 +105,8 @@ class GlossaryManager {
   }
 
   getLocalizedDef(entry, lang) {
-    if (lang === 'hi') return (entry.def_hi && !entry.def_hi.startsWith('TODO')) ? entry.def_hi : `${entry.def_en} (Hindi definition pending review)`;
-    if (lang === 'bn') return (entry.def_bn && !entry.def_bn.startsWith('TODO')) ? entry.def_bn : `${entry.def_en} (Bengali definition pending review)`;
+    if (lang === 'hi') return (entry.def_hi && !entry.def_hi.startsWith('TODO')) ? entry.def_hi : `${entry.def_en} (${i18n.text('Hindi definition pending review')})`;
+    if (lang === 'bn') return (entry.def_bn && !entry.def_bn.startsWith('TODO')) ? entry.def_bn : `${entry.def_en} (${i18n.text('Bengali definition pending review')})`;
     return entry.def_en;
   }
 
@@ -156,7 +156,8 @@ class GlossaryManager {
 
   async renderGlossaryPage(appContainer, query = {}) {
     await this.ensureLoaded();
-    const activeLang = query.lang || i18n.getLang() || 'en';
+    const requested = query.lang || i18n.getLang();
+    const activeLang = ['hi', 'bn'].includes(requested) ? requested : 'en';
     const q = (query.q || '').trim();
     const letter = (query.letter || 'all').toUpperCase();
     const pageSize = query.size ? parseInt(query.size, 10) : getStoredPageSize();
@@ -392,7 +393,7 @@ class GlossaryManager {
         return {
           type: 'glossary_reverse',
           chapter: 'Glossary',
-          prompt: `Which English legal term corresponds to "${foreignTerm}"?`,
+          prompt: `${i18n.text('Which English legal term matches this term?')} "${foreignTerm}"`,
           options: opts,
           correctIndex: opts.indexOf(term.term_en),
           explanation: `${foreignTerm} = ${term.term_en}: ${term.def_en}`,
@@ -406,7 +407,7 @@ class GlossaryManager {
       return {
         type: 'glossary_meaning',
         chapter: 'Glossary',
-        prompt: `What is the legal meaning of "${locTerm}"?`,
+        prompt: `${i18n.text('What is the legal meaning of this term?')} "${locTerm}"`,
         options: opts,
         correctIndex: opts.indexOf(correctDef),
         explanation: `${locTerm} (${term.term_en}): ${term.def_en}`,

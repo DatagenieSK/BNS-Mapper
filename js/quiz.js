@@ -1,3 +1,4 @@
+import { i18n } from './i18n.js';
 /**
  * Quiz & Spaced Repetition Engine for BNS Mapper
  * Multi-type question generation, scenario tests, match-the-pairs, Leitner flashcards, and SVG dashboard
@@ -67,7 +68,7 @@ export const quizEngine = {
     let pool = this.sections.filter(s => {
       const hasIpc = Array.isArray(s.ipc) ? s.ipc.length > 0 && s.ipc[0] !== 'None' : (s.ipc && s.ipc !== 'None');
       const hasBns = Array.isArray(s.bns) ? s.bns.length > 0 && s.bns[0] !== 'Omitted' && s.bns[0] !== 'No direct BNS equivalent' : (s.bns && s.bns !== 'Omitted');
-      return hasIpc && hasBns;
+      return s.id.startsWith('bns-') && hasIpc && hasBns;
     });
 
     if (chapter !== 'all') {
@@ -137,8 +138,8 @@ export const quizEngine = {
         questions.push({
           type: 'ipc_to_bns',
           chapter: sec.chapter,
-          prompt: `Which BNS section replaces IPC Section ${ipcLabel} ("${sec.title}")?`,
-          options: allOpts.map(opt => `BNS Section ${opt}`),
+          prompt: `${i18n.text('Which BNS section replaces this IPC section?')} IPC ${ipcLabel} ("${sec.title}")`,
+          options: allOpts.map(opt => `BNS § ${opt}`),
           correctIndex: allOpts.indexOf(bnsLabel),
           explanation: sec.explanation,
           sectionId: sec.id
@@ -150,8 +151,8 @@ export const quizEngine = {
         questions.push({
           type: 'bns_to_ipc',
           chapter: sec.chapter,
-          prompt: `Under the old IPC, which section corresponded to BNS Section ${bnsLabel} ("${sec.title}")?`,
-          options: allOpts.map(opt => `IPC Section ${opt}`),
+          prompt: `${i18n.text('Which IPC section corresponds to this BNS section?')} BNS ${bnsLabel} ("${sec.title}")`,
+          options: allOpts.map(opt => `IPC § ${opt}`),
           correctIndex: allOpts.indexOf(ipcLabel),
           explanation: sec.explanation,
           sectionId: sec.id
@@ -161,10 +162,10 @@ export const quizEngine = {
         const isTrue = Math.random() >= 0.5;
         let promptText = '';
         if (isTrue) {
-          promptText = `Statement: Under BNS Section ${bnsLabel} ("${sec.title}"), the statutory transition from IPC ${ipcLabel} is categorized as "${sec.change}".`;
+          promptText = `${i18n.text('Is this change correct?')} IPC ${ipcLabel} → BNS ${bnsLabel} (${sec.title}) · ${i18n.t('filter_' + sec.change, sec.change)}`;
         } else {
           const fakeChange = sec.change === 'renumbered' ? 'omitted completely' : 'renumbered without alteration';
-          promptText = `Statement: Under BNS Section ${bnsLabel} ("${sec.title}"), the provision was ${fakeChange}.`;
+          promptText = `${i18n.text('Is this change correct?')} IPC ${ipcLabel} → BNS ${bnsLabel} (${sec.title}) · ${i18n.text(fakeChange)}`;
         }
         questions.push({
           type: 'true_false',
@@ -221,7 +222,7 @@ export const quizEngine = {
         return {
           type: 'case_principle',
           chapter: targetSec ? targetSec.chapter : 'Cases',
-          prompt: `Which legal principle was laid down in ${c.name} (${c.year})?`,
+          prompt: `${i18n.text('Which legal principle was established in this case?')} ${c.name} (${c.year})`,
           options: opts,
           correctIndex: opts.indexOf(c.principle),
           explanation: `${c.name} (decided under ${c.decided_under}): ${c.holding}`,
@@ -240,7 +241,7 @@ export const quizEngine = {
         return {
           type: 'case_section',
           chapter: targetSec ? targetSec.chapter : 'Cases',
-          prompt: `Which BNS section corresponds to the landmark judgment ${c.name} (decided under ${c.decided_under})?`,
+          prompt: `${i18n.text('Which BNS section corresponds to this judgment?')} ${c.name} (${i18n.text('decided under')} ${c.decided_under})`,
           options: opts,
           correctIndex: opts.indexOf(correctLabel),
           explanation: `${c.name}: ${c.holding}`,

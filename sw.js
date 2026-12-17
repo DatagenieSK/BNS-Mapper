@@ -3,7 +3,7 @@
  * Caches static shell, design tokens, styles, scripts, chapters index, and chapter datasets for offline study.
  */
 
-const CACHE_NAME = 'bns-mapper-v16';
+const CACHE_NAME = 'bns-mapper-v18';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -24,6 +24,13 @@ const STATIC_ASSETS = [
   './css/main.css',
   './css/print.css',
   './js/app.js',
+  './js/study.js',
+  './js/qrcode.mjs',
+  './js/fuse.min.js',
+  './data/i18n/ta.json',
+  './data/i18n/te.json',
+  './data/i18n/mr.json',
+  './data/i18n/gu.json',
   './js/router.js',
   './js/search.js',
   './js/storage.js',
@@ -88,7 +95,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) => {
       return Promise.all(
         keys.map((key) => {
-          if (key !== CACHE_NAME) return caches.delete(key);
+          if (/^bns-mapper-v\d+$/.test(key) && key !== CACHE_NAME) return caches.delete(key);
         })
       );
     }).then(() => self.clients.claim())
