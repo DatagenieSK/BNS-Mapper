@@ -181,7 +181,7 @@ function renderSectionPage({ section, chapterTitle, baseUrl, prevId, nextId }) {
   const classificationRows = formatClassificationRows(section.classification);
 
   const unverifiedBanner = section.verified === false
-    ? `<p class="notice-unverified" role="note"><span>Pending official Gazette verification</span> · <a href="https://bprd.mha.gov.in/uploads/pdf/COMPARISON%20SUMMARY%20BNS%20to%20IPC%20.pdf">Official comparison tables</a></p>`
+    ? `<p class="notice-unverified" role="note"><span data-i18n="legal_extract">Gazette extract · check the full provision</span> · <a href="https://egazette.gov.in/WriteReadData/2023/250883.pdf#page=${section.audit.gazette_page}">BNS §${bnsNum} · ${section.audit.gazette_page}</a> · ${section.audit.comparison_pages.map(page => `<a href="https://bprd.mha.gov.in/uploads/pdf/COMPARISON%20SUMMARY%20BNS%20to%20IPC%20.pdf#page=${page}">BPR&amp;D · ${page}</a>`).join(' ')}</p>`
     : '';
 
   const punishmentBlock = punishmentSummary
@@ -563,6 +563,7 @@ function main() {
   const register = allSections.map(s => ({
     id: s.id,
     source: s.source,
+    audit: s.audit,
     verified: s.verified === true,
     verified_at: s.verified_at || null,
     verification_url: s.verification_url || null

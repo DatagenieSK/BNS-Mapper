@@ -117,7 +117,7 @@
     "scenario": "A political activist delivers an anti-government speech criticizing official policy. Under the old IPC, police frequently registered charges under IPC Section 124A (Sedition). What is the status of 'sedition' in the BNS?",
     "options": [
       "Retained with identical wording under Section 124",
-      "Sedition term is omitted; Section 152 penalizes acts endangering sovereignty, unity, and integrity with a higher threshold (secession/rebellion)",
+      "Section 152 addresses acts endangering sovereignty, unity and integrity under distinct conditions.",
       "No offence against the state exists anymore",
       "Sedition is now punished with only a small fine"
     ],
@@ -209,8 +209,8 @@
   },
   {
     "id": "scen-14",
-    "title": "Criminal Breach of Trust by Warehouse Manager",
-    "scenario": "A warehouse manager entrusted with 1,000 laptops sells 200 of them on the black market for personal gain. Under IPC Section 406, the maximum imprisonment was 3 years. What is the maximum imprisonment under BNS Section 316(2)?",
+    "title": "General criminal breach of trust",
+    "scenario": "Where no specialised category applies, what is the maximum prison term for criminal breach of trust under BNS section 316(2)?",
     "options": [
       "1 year",
       "3 years (unchanged)",
@@ -638,7 +638,7 @@
     "id": "scen-ch7-01",
     "section": "bns-152",
     "chapter": "VII",
-    "scenario": "An online operator uses encrypted electronic communications and foreign financial channels to knowingly incite armed secessionist activities threatening India's sovereignty. Which BNS section replaces the colonial sedition law (IPC 124A) and covers electronic/financial means?",
+    "scenario": "An online operator uses encrypted electronic communications and foreign financial channels to knowingly incite armed secessionist activities threatening India's sovereignty. Which BNS section covers acts endangering sovereignty through electronic/financial means?",
     "options": [
       "BNS Section 152 (Act endangering sovereignty, unity and integrity of India)",
       "BNS Section 124A",
@@ -647,7 +647,7 @@
     ],
     "answer": "BNS Section 152 (Act endangering sovereignty, unity and integrity of India)",
     "correctIndex": 0,
-    "explanation": "BNS Section 152 replaces former IPC Section 124A, specifically criminalizing acts inciting secession, armed rebellion, or subversive activities through electronic or financial means."
+    "explanation": "The comparison table gives no direct IPC counterpart. Compare the elements and explanation separately from historical IPC 124A."
   },
   {
     "id": "scen-ch7-02",
@@ -1041,9 +1041,9 @@
   },
   {
     "id": "scen-ch15-03",
-    "section": "bns-294",
+    "section": "bns-295",
     "chapter": "XV",
-    "scenario": "Under BNS Section 294 (formerly IPC Section 293), what is the age threshold below which the sale, distribution, or exhibition of obscene books or objects to a person is specifically criminalized?",
+    "scenario": "Under BNS Section 295 (formerly IPC Section 293), what is the age threshold below which the sale, distribution, or exhibition of obscene books or objects to a person is specifically criminalized?",
     "options": [
       "Under 18 years of age (aligned with the universal age of majority)",
       "Under 20 years of age",
@@ -1052,7 +1052,7 @@
     ],
     "answer": "Under 18 years of age (aligned with the universal age of majority)",
     "correctIndex": 0,
-    "explanation": "BNS Section 294 modernized the provision by setting the threshold strictly at under 18 years of age (minor), whereas IPC Section 293 had historically specified 'under the age of twenty years'."
+    "explanation": "BNS Section 295 modernized the provision by setting the threshold strictly at under 18 years of age (minor), whereas IPC Section 293 had historically specified 'under the age of twenty years'."
   },
   {
     "id": "scen-ch16-01",
@@ -1148,7 +1148,7 @@
     "id": "scen-ch17-04",
     "section": "bns-316",
     "chapter": "XVII",
-    "scenario": "A branch manager of a nationalized bank siphons Rs. 5 crores from depositors' fixed deposit accounts into his brother's trading account. Under BNS Section 316 (formerly IPC Section 409), what maximum punishment can be awarded for criminal breach of trust by a banker or public servant?",
+    "scenario": "A branch manager of a nationalized bank siphons Rs. 5 crores from depositors' fixed deposit accounts into his brother's trading account. Under BNS Section 316(5) (compare IPC Section 409), what maximum punishment can be awarded for criminal breach of trust by a banker or public servant?",
     "options": [
       "Imprisonment for life, or imprisonment up to 10 years, and fine",
       "Imprisonment up to 3 years and fine",
@@ -1157,7 +1157,7 @@
     ],
     "answer": "Imprisonment for life, or imprisonment up to 10 years, and fine",
     "correctIndex": 0,
-    "explanation": "BNS Section 316 consolidates IPC Sections 407, 408, and 409. Criminal breach of trust by a public servant, banker, merchant, factor, broker, attorney or agent carries imprisonment for life or imprisonment of either description up to 10 years, and fine."
+    "explanation": "Check the capacity in which property was entrusted. Subsection (2) sets the general penalty and subsections (3)–(5) cover particular roles."
   },
   {
     "id": "scen-ch17-05",
@@ -1178,7 +1178,7 @@
     "id": "scen-ch17-06",
     "section": "bns-331",
     "chapter": "XVII",
-    "scenario": "At 2:00 AM, burglars pick the deadbolt lock of an unoccupied villa, enter through the rear door, and steal jewelry worth Rs. 10 lakhs. Under BNS Section 331, which replaced IPC Sections 449-458, this offence is classified as:",
+    "scenario": "At 2:00 AM, burglars pick the deadbolt lock of an unoccupied villa, enter through the rear door, and steal jewelry worth Rs. 10 lakhs. Under BNS Section 331, this offence is classified as:",
     "options": [
       "House-trespass or house-breaking by night in order to commit theft",
       "Simple mischief under Section 324",
@@ -1187,7 +1187,7 @@
     ],
     "answer": "House-trespass or house-breaking by night in order to commit theft",
     "correctIndex": 0,
-    "explanation": "BNS Section 331 consolidates the complex 9 sections of IPC (449-458) into an aggravated hierarchy, specifically penalizing house-breaking by night to commit an offence with enhanced imprisonment up to 14 years and fine."
+    "explanation": "Check the time of entry, intended offence, preparation for harm and actual injury separately. Compare the night provisions with IPC 444 and 446."
   },
   {
     "id": "scen-ch18-01",
@@ -1206,24 +1206,24 @@
   },
   {
     "id": "scen-ch18-02",
-    "section": "bns-346",
+    "section": "bns-344",
     "chapter": "XVIII",
     "scenario": "A senior accountant at an IT logistics company doctored digital ledger balances and erased vendor invoice entries in the ERP database to conceal an ongoing embezzlement scheme. Which section of BNS penalizes falsification of accounts by a clerk, employee or officer?",
     "options": [
-      "BNS Section 346 (Falsification of accounts)",
+      "BNS Section 344 (Falsification of accounts)",
       "BNS Section 336 (Simple forgery)",
       "BNS Section 318 (Cheating)",
       "BNS Section 341"
     ],
-    "answer": "BNS Section 346 (Falsification of accounts)",
+    "answer": "BNS Section 344 (Falsification of accounts)",
     "correctIndex": 0,
-    "explanation": "BNS Section 346 replaces IPC Section 477A, penalizing falsification, alteration, destruction, or doctoring of accounts, ledgers, or digital registers with intent to defraud, carrying imprisonment up to 7 years or fine."
+    "explanation": "BNS Section 344 replaces IPC Section 477A, penalizing falsification, alteration, destruction, or doctoring of accounts, ledgers, or digital registers with intent to defraud, carrying imprisonment up to 7 years or fine."
   },
   {
     "id": "scen-ch18-03",
-    "section": "bns-341",
+    "section": "bns-340",
     "chapter": "XVIII",
-    "scenario": "A job applicant presents a forged university engineering degree certificate to the public service commission knowing that it is counterfeit. Under BNS Section 341 (formerly IPC Sections 470 & 471), how is the person using a forged document as genuine punished?",
+    "scenario": "A job applicant presents a forged university engineering degree certificate to the public service commission knowing that it is counterfeit. Under BNS Section 340 (formerly IPC Sections 470 & 471), how is the person using a forged document as genuine punished?",
     "options": [
       "Punished in the same manner as if the offender had forged the document",
       "Exempt from penal liability if he did not print it himself",
@@ -1232,7 +1232,7 @@
     ],
     "answer": "Punished in the same manner as if the offender had forged the document",
     "correctIndex": 0,
-    "explanation": "BNS Section 341 merges IPC Sections 470 and 471, mandating that anyone who fraudulently or dishonestly uses a forged document or electronic record as genuine shall be punished in the exact same manner as if they had forged it."
+    "explanation": "BNS Section 340 merges IPC Sections 470 and 471, mandating that anyone who fraudulently or dishonestly uses a forged document or electronic record as genuine shall be punished in the exact same manner as if they had forged it."
   },
   {
     "id": "scen-ch19-01",
@@ -1266,9 +1266,9 @@
   },
   {
     "id": "scen-ch19-03",
-    "section": "bns-357",
+    "section": "bns-355",
     "chapter": "XIX",
-    "scenario": "An intoxicated patron creates a loud public nuisance inside a railway waiting room, hurling abuse and harassing travelers. Under BNS Section 357 (which replaces IPC Section 510), what penalties may be imposed?",
+    "scenario": "An intoxicated patron creates a loud public nuisance inside a railway waiting room, hurling abuse and harassing travelers. Under BNS Section 355 (which replaces IPC Section 510), what penalties may be imposed?",
     "options": [
       "Simple imprisonment up to 24 hours, or fine up to Rs. 1,000, or both, or community service",
       "Simple imprisonment up to 24 hours, or fine up to Rs. 10 (the colonial rate)",
@@ -1277,7 +1277,7 @@
     ],
     "answer": "Simple imprisonment up to 24 hours, or fine up to Rs. 1,000, or both, or community service",
     "correctIndex": 0,
-    "explanation": "BNS Section 357 replaces IPC Section 510, updating the maximum fine ceiling from the colonial Rs. 10 to Rs. 1,000, while adding community service as an alternative sentencing discretion alongside 24 hours simple imprisonment."
+    "explanation": "BNS Section 355 replaces IPC Section 510, updating the maximum fine ceiling from the colonial Rs. 10 to Rs. 1,000, while adding community service as an alternative sentencing discretion alongside 24 hours simple imprisonment."
   },
   {
     "id": "scen-ch20-01",

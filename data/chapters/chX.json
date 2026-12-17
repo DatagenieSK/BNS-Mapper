@@ -5,31 +5,36 @@
       "178"
     ],
     "ipc": [
+      "230",
       "231",
       "232",
+      "246",
+      "247",
+      "248",
+      "249",
       "255",
       "489A"
     ],
     "title": "Counterfeiting coin, Government stamps, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
-    "old_text": "Counterfeiting coins (IPC 231-232), Government stamps (IPC 255), and currency or bank-notes (IPC 489A) were previously dispersed across chapters XII and XVIII with punishments ranging up to life imprisonment.",
-    "new_text": "Whoever counterfeits, or knowingly performs any part of the process of counterfeiting, any coin, Government stamp, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
-    "punishment_old": "Dispersed in IPC 231, 232, 255, 489A with penalties up to life imprisonment or 10 years and fine.",
-    "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 178).",
-    "explanation": "Consolidates multiple fragmented IPC counterfeiting provisions across coins, revenue stamps, and currency notes into a single unified umbrella section with a unified maximum punishment of life imprisonment.",
-    "tags": [
-      "counterfeiting",
-      "fake currency",
-      "counterfeit coin",
-      "government stamp",
-      "major consolidation"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 230, 231, 232, 246, 247, 248, 249, 255, 489A.",
+    "new_text": "Whoever counterfeits, or knowingly performs any part of the process of counterfeiting, any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Explanation .—For the purposes of this Chapter,— (1) the expression “bank-note” means a promissory note or engagement for the payment of money to bearer on demand issued by any person carrying on the business of banking in any part of the world, or issued by or under the authority of any State or Sovereign Power, and intended to be used as equivalent to, or as a substitute for money; (2) “coin” shall have the same meaning as assigned to it in section 2 of the Coinage Act, 2011 and includes metal used for the time being as money and is stamped and issued by or under the authority of any State or Sovereign Power intended to be so used; (3) a person commits the offence of “counterfeiting Government stamp” who counterfeits by causing a genuine stamp of one denomination to appear like a genuine stamp of a different denomination; (4) a person commits the offence of counterfeiting coin who intending to practise deception, or knowing it to be likely that deception will thereby be practised, causes a genuine coin to appear like a different coin; and (5) the offence of “counterfeiting coin” includes diminishing the weight or alteration of the composition, or alteration of the appearance of the coin.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever counterfeits, or knowingly performs any part of the process of counterfeiting, any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 230, 231, 232, 246, 247, 248, 249, 255, 489A. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "BNS Section 178; IPC Sections 231, 232, 255, 489A",
+    "source": "BNS §178, Act 45 of 2023, p. 52",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-179",
@@ -37,9 +42,14 @@
       "179"
     ],
     "ipc": [
+      "237",
+      "238",
       "239",
       "240",
       "241",
+      "250",
+      "251",
+      "254",
       "258",
       "260",
       "489B"
@@ -47,22 +57,23 @@
     "title": "Using as genuine, forged or counterfeit coin, Government stamp, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
-    "old_text": "Selling, buying, receiving, or trafficking in counterfeit coins (IPC 239-241), stamps (IPC 258, 260), or fake currency notes (IPC 489B) were punished under separate provisions.",
-    "new_text": "Whoever sells, buys, receives, or uses as genuine any forged or counterfeit coin, Government stamp, currency-note or bank-note, knowing or having reason to believe the same to be counterfeit, shall be punished with imprisonment for life, or with imprisonment up to ten years, and fine.",
-    "punishment_old": "Dispersed across IPC 239-241, 258, 260, 489B carrying up to life imprisonment and fine.",
-    "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 179).",
-    "explanation": "Consolidates all provisions regarding trafficking, circulation, and commercial deployment of counterfeit coins, stamps, and currency notes into one unified section. Renumbered and merged from IPC Sections 239-241, 258, 260, and 489B.",
-    "tags": [
-      "circulating fake currency",
-      "trafficking counterfeit",
-      "using as genuine",
-      "consolidation"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 237, 238, 239, 240, 241, 250, 251, 254, 258, 260, 489B.",
+    "new_text": "Whoever imports or exports, or sells or delivers to, or buys or receives from, any other person, or otherwise traffics or uses as genuine, any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever imports or exports, or sells or delivers to, or buys or receives from, any other person, or otherwise traffics or uses as genuine, any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 237, 238, 239, 240, 241, 250, 251, 254, 258, 260, 489B. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "BNS Section 179; IPC Sections 239-241, 258, 260, 489B",
+    "source": "BNS §179, Act 45 of 2023, p. 52",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-180",
@@ -72,28 +83,31 @@
     "ipc": [
       "242",
       "243",
+      "252",
+      "253",
       "259",
       "489C"
     ],
     "title": "Possession of forged or counterfeit coin, Government stamp, currency-notes or bank-notes",
     "chapter": "X",
     "change": "merged",
-    "old_text": "Possession of counterfeit coin (IPC 242-243), Government stamp (IPC 259), and forged currency notes (IPC 489C) were penalized under separate chapters.",
-    "new_text": "Whoever has in his possession any forged or counterfeit coin, Government stamp, currency-note or bank-note, knowing or having reason to believe the same to be counterfeit and intending to use it as genuine, shall be punished with imprisonment up to seven years, or with fine, or with both.",
-    "punishment_old": "Dispersed across IPC 242, 243, 259, 489C with penalties up to 7 years or fine.",
-    "punishment_new": "Imprisonment of either description up to seven years, or with fine, or with both (BNS Section 180).",
-    "explanation": "Merges multiple IPC possession offences regarding fake coins, revenue stamps, and forged banknotes into a single section requiring proof of mens rea to circulate or use as genuine.",
-    "tags": [
-      "possession of fake notes",
-      "counterfeit possession",
-      "intent to use",
-      "consolidation"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 242, 243, 252, 253, 259, 489C.",
+    "new_text": "Whoever has in his possession any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit and intending to use the same as genuine or that it may be used as genuine, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Explanation. —If a person establishes the possession of the forged or counterfeit coin, stamp, currency-note or bank-note to be from a lawful source, it shall not constitute an offence under this section.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever has in his possession any forged or counterfeit coin, stamp, currency-note or bank-note, knowing or having reason to believe the same to be forged or counterfeit and intending to use the same as genuine or that it may be used as genuine, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 242, 243, 252, 253, 259, 489C. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "BNS Section 180; IPC Sections 242, 243, 259, 489C",
+    "source": "BNS §180, Act 45 of 2023, p. 52",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-181",
@@ -112,9 +126,9 @@
     "chapter": "X",
     "change": "merged",
     "old_text": "Making or possessing machinery, dyes, plates, or paper for counterfeiting coins (IPC 233-235), stamps (IPC 256-257), or notes (IPC 489D) were scattered across chapters XII and XVIII.",
-    "new_text": "Whoever makes, performs any part of making, buys, sells, or disposes of, or has in his possession, any machinery, instrument, plate, or material for the purpose of being used for counterfeiting coin, stamp, or currency-note, shall be punished with imprisonment for life, or with imprisonment up to ten years, and fine.",
+    "new_text": "Whoever makes or mends, or performs any part of the process of making or mending, or buys or sells or disposes of, or has in his possession, any machinery, die, or instrument or material for the purpose of being used, or knowing or having reason to believe that it is intended to be used, for forging or counterfeiting any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Dispersed across IPC 233-235, 256, 257, 489D up to life imprisonment and fine.",
-    "punishment_new": "Imprisonment for life, or imprisonment of either description up to ten years, and fine (BNS Section 181).",
+    "punishment_new": "Whoever makes or mends, or performs any part of the process of making or mending, or buys or sells or disposes of, or has in his possession, any machinery, die, or instrument or material for the purpose of being used, or knowing or having reason to believe that it is intended to be used, for forging or counterfeiting any coin, stamp issued by Government for the purpose of revenue, currency-note or bank-note, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Consolidates all offences relating to the production, possession, or procurement of printing presses, dyes, engraving plates, and specialized paper used for counterfeiting.",
     "tags": [
       "counterfeiting machinery",
@@ -123,10 +137,16 @@
       "consolidation"
     ],
     "verified": false,
-    "source": "BNS Section 181; IPC Sections 233-235, 256, 257, 489D",
+    "source": "BNS §181, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-182",
@@ -140,10 +160,10 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized making, issuing or using documents resembling currency-notes or bank-notes with fine up to ₹100.",
-    "new_text": "Whoever makes, or causes to be made, or uses for any purpose, or delivers to any person, any document purporting to be, or resembling, any currency-note or bank-note, shall be punished with fine which may extend to five thousand rupees.",
+    "new_text": "(1) Whoever makes, or causes to be made, or uses for any purpose whatsoever, or delivers to any person, any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive, any currency-note or bank-note shall be punished with fine which may extend to three hundred rupees. (2) If any person, whose name appears on a document the making of which is an offence under sub-section (1), refuses, without lawful excuse, to disclose to a police officer on being so required the name and address of the person by whom it was printed or otherwise made, he shall be punished with fine which may extend to six hundred rupees. (3) Where the name of any person appears on any document in respect of which any person is charged with an offence under sub-section (1) or on any other document used or distributed in connection with that document it may, until the contrary is proved, be presumed that the person caused the document to be made.",
     "punishment_old": "Fine up to ₹100 (IPC Section 489E).",
-    "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 182).",
-    "explanation": "Prohibits commercial advertisements, promotional coupons, or play money deceptively resembling official legal tender notes, increasing the fine limit fiftyfold from ₹100 to ₹5,000. Renumbered from IPC Section 489E.",
+    "punishment_new": "(1) Whoever makes, or causes to be made, or uses for any purpose whatsoever, or delivers to any person, any document purporting to be, or in any way resembling, or so nearly resembling as to be calculated to deceive, any currency-note or bank-note shall be punished with fine which may extend to three hundred rupees. … (2) If any person, whose name appears on a document the making of which is an offence under sub-section (1), refuses, without lawful excuse, to disclose to a police officer on being so required the name and address of the person by whom it was printed or otherwise made, he shall be punished with fine which may extend to six hundred rupees.",
+    "explanation": "Compare the scope of this section with IPC 489E. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "resembling notes",
       "play money",
@@ -151,10 +171,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 182; IPC Section 489E",
+    "source": "BNS §182, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-183",
@@ -168,9 +194,9 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized effacing writing from stamped paper or removing stamps with intent to cause revenue loss to the Government with imprisonment up to 3 years or fine or both.",
-    "new_text": "Whoever, fraudulently or with intent to cause loss to the Government, effaces writing from stamped substance, or removes a stamp used for a document with intent to use it again, shall be punished with imprisonment up to three years, or with fine, or with both.",
+    "new_text": "Whoever, fraudulently or with intent to cause loss to the Government, removes or effaces from any substance, bearing any stamp issued by Government for the purpose of revenue, any writing or document for which such stamp has been used, or removes from any writing or document a stamp which has been used for such writing or document, in order that such stamp may be used for a different writing or document, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 261).",
-    "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 183).",
+    "punishment_new": "Whoever, fraudulently or with intent to cause loss to the Government, removes or effaces from any substance, bearing any stamp issued by Government for the purpose of revenue, any writing or document for which such stamp has been used, or removes from any writing or document a stamp which has been used for such writing or document, in order that such stamp may be used for a different writing or document, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "explanation": "Protects fiscal revenue by criminalizing the chemical erasure or physical removal of adhesive and judicial stamps from legal documents. Renumbered from IPC Section 261.",
     "tags": [
       "effacing stamp",
@@ -179,10 +205,16 @@
       "judicial stamp"
     ],
     "verified": false,
-    "source": "BNS Section 183; IPC Section 261",
+    "source": "BNS §183, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-184",
@@ -196,9 +228,9 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized fraudulently using a Government stamp known to have been previously used with imprisonment up to 2 years or fine or both.",
-    "new_text": "Whoever, fraudulently or with intent to cause loss to the Government, uses for any purpose a Government stamp which he knows to have been before used, shall be punished with imprisonment up to two years, or with fine, or with both.",
+    "new_text": "Whoever, fraudulently or with intent to cause loss to the Government, uses for any purpose a stamp issued by Government for the purpose of revenue, which he knows to have been before used, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 262).",
-    "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 184).",
+    "punishment_new": "Whoever, fraudulently or with intent to cause loss to the Government, uses for any purpose a stamp issued by Government for the purpose of revenue, which he knows to have been before used, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Penalizes recycling canceled revenue or postage stamps to defraud the exchequer. Renumbered from IPC Section 262.",
     "tags": [
       "recycled stamp",
@@ -206,10 +238,16 @@
       "revenue evasion"
     ],
     "verified": false,
-    "source": "BNS Section 184; IPC Section 262",
+    "source": "BNS §184, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-185",
@@ -223,9 +261,9 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized erasing or removing cancellation marks from used Government stamps with imprisonment up to 3 years or fine or both.",
-    "new_text": "Whoever, fraudulently or with intent to cause loss to the Government, erases or removes from a Government stamp any mark put upon it to denote that it has been used, shall be punished with imprisonment up to three years, or with fine, or with both.",
+    "new_text": "Whoever, fraudulently or with intent to cause loss to Government, erases or removes from a stamp issued by Government for the purpose of revenue, any mark, put or impressed upon such stamp for the purpose of denoting that the same has been used, or knowingly has in his possession or sells or disposes of any such stamp from which such mark has been erased or removed, or sells or disposes of any such stamp which he knows to have been used, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 3 years, or fine, or both (IPC Section 263).",
-    "punishment_new": "Imprisonment of either description up to three years, or with fine, or with both (BNS Section 185).",
+    "punishment_new": "Whoever, fraudulently or with intent to cause loss to Government, erases or removes from a stamp issued by Government for the purpose of revenue, any mark, put or impressed upon such stamp for the purpose of denoting that the same has been used, or knowingly has in his possession or sells or disposes of any such stamp from which such mark has been erased or removed, or sells or disposes of any such stamp which he knows to have been used, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "explanation": "Criminalizes bleaching, erasing, or washing postal obliteration marks or cancellation seals from stamps. Renumbered from IPC Section 263.",
     "tags": [
       "erasing cancellation",
@@ -233,10 +271,16 @@
       "cancellation seal"
     ],
     "verified": false,
-    "source": "BNS Section 185; IPC Section 263",
+    "source": "BNS §185, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-186",
@@ -250,20 +294,26 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized making, issuing, or possessing fictitious postage stamps with fine up to ₹200.",
-    "new_text": "Whoever makes or knowingly issues, sells, or uses for any postal purpose any fictitious stamp, or has in possession dies or paper for making fictitious stamps, shall be punished with fine which may extend to five thousand rupees.",
+    "new_text": "(1) Whoever— (a) makes, knowingly utters, deals in or sells any fictitious stamp, or knowingly uses for any postal purpose any fictitious stamp; or (b) has in his possession, without lawful excuse, any fictitious stamp; or (c) makes or, without lawful excuse, has in his possession any die, plate, instrument or materials for making any fictitious stamp, shall be punished with fine which may extend to two hundred rupees. (2) Any such stamp, die, plate, instrument or materials in the possession of any person for making any fictitious stamp may be seized and, if seized shall be forfeited. (3) In this section “fictitious stamp” means any stamp falsely purporting to be issued by Government for the purpose of denoting a rate of postage, or any facsimile or imitation or representation, whether on paper or otherwise, of any stamp issued by Government for that purpose. (4) In this section and also in sections 178 to 181 (both inclusive), and sections 183 to 185 (both inclusive) the word “Government”, when used in connection with, or in reference to any stamp issued for the purpose of denoting a rate of postage, shall, notwithstanding anything in clause (12) of section 2, be deemed to include the person or persons authorised by law to administer executive Government in any part of India or in any foreign country.",
     "punishment_old": "Fine up to ₹200 (IPC Section 263A).",
-    "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 186).",
-    "explanation": "Prohibits the manufacture, sale, or postal transmission of bogus or fictitious stamps, raising the maximum fine twenty-five-fold from ₹200 to ₹5,000. Renumbered from IPC Section 263A.",
+    "punishment_new": "(1) Whoever— (a) makes, knowingly utters, deals in or sells any fictitious stamp, or knowingly uses for any postal purpose any fictitious stamp; or (b) has in his possession, without lawful excuse, any fictitious stamp; or (c) makes or, without lawful excuse, has in his possession any die, plate, instrument or materials for making any fictitious stamp, shall be punished with fine which may extend to two hundred rupees.",
+    "explanation": "Compare the scope of this section with IPC 263A. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "fictitious stamp",
       "postal fraud",
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 186; IPC Section 263A",
+    "source": "BNS §186, Act 45 of 2023, p. 53",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-187",
@@ -271,27 +321,28 @@
       "187"
     ],
     "ipc": [
-      "244",
-      "245"
+      "244"
     ],
     "title": "Person employed in mint causing coin to be of different weight or composition from that fixed by law",
     "chapter": "X",
-    "change": "merged",
-    "old_text": "Penalized mint employees intentionally causing coins to be of different weight or composition from that fixed by law with imprisonment up to 7 years and fine.",
-    "new_text": "Whoever, being employed in any mint, does any act, or omits what he is legally bound to do, with the intention of causing any coin issued from that mint to be of a different weight or composition from that fixed by law, shall be punished with imprisonment up to seven years, and fine.",
-    "punishment_old": "Imprisonment up to 7 years, and fine (IPC Section 244).",
-    "punishment_new": "Imprisonment of either description up to seven years, and fine (BNS Section 187).",
-    "explanation": "Punishes corruption and illegal debasement of currency coins by employees within government mints. Merges and renumbers IPC Sections 244 and 245.",
-    "tags": [
-      "mint employee",
-      "coin debasement",
-      "mint corruption"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 244.",
+    "new_text": "Whoever, being employed in any mint lawfully established in India, does any act, or omits what he is legally bound to do, with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever, being employed in any mint lawfully established in India, does any act, or omits what he is legally bound to do, with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 244. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "BNS Section 187; IPC Sections 244, 245",
+    "source": "BNS §187, Act 45 of 2023, p. 54",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 54,
+      "comparison_pages": [
+        20
+      ]
+    }
   },
   {
     "id": "bns-188",
@@ -305,9 +356,9 @@
     "chapter": "X",
     "change": "renumbered",
     "old_text": "Penalized unlawfully taking coining tools, dies, or instruments out of any mint with imprisonment up to 7 years and fine.",
-    "new_text": "Whoever, without lawful authority, takes out of any mint any coining tool, die, or instrument, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "new_text": "Whoever, without lawful authority, takes out of any mint, lawfully established in India, any coining tool or instrument, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 7 years, and fine (IPC Section 245).",
-    "punishment_new": "Imprisonment of either description up to seven years, and shall also be liable to fine (BNS Section 188).",
+    "punishment_new": "Whoever, without lawful authority, takes out of any mint, lawfully established in India, any coining tool or instrument, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "explanation": "Penalizes the theft or unauthorized removal of official coining dies, stamps, or apparatus from sovereign mints. Marks the final section of Chapter X. Renumbered from IPC Section 245.",
     "tags": [
       "stealing mint tool",
@@ -315,9 +366,15 @@
       "mint security"
     ],
     "verified": false,
-    "source": "BNS Section 188; IPC Section 245",
+    "source": "BNS §188, Act 45 of 2023, p. 54",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 54,
+      "comparison_pages": [
+        20
+      ]
+    }
   }
 ]

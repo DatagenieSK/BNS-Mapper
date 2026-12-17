@@ -48,3 +48,25 @@ if (process.argv.includes('--check-dates')) {
   assert(review.checked <= now && now < review.next, 'Manual review due. Check the Gazette, update DATA-SOURCES.md and js/review.js after review.');
 }
 console.log('Legal notices, 106(2), review metadata and scoped deletion passed.');
+
+const omitted = new Set(data('omitted_ipc').map(row => row.ipc));
+for (const row of sections) {
+  const {gazette_page, comparison_pages} = row.audit;
+  assert(gazette_page >= 1 && gazette_page <= 102, row.id);
+  assert(comparison_pages.length && comparison_pages.every(p => p >= 1 && p <= 38), row.id);
+  assert(row.ipc.every(code => !omitted.has(code)), row.id);
+  assert(sectionNotice(row).includes('250883.pdf#page=' + gazette_page), row.id);
+  assert(!/CHAPTER [IVX]|EXTRAORDINARY/.test(row.new_text), row.id);
+}
+const bns = n => sections.find(s => s.id === 'bns-' + n);
+for (const [n, codes] of Object.entries({
+  97:['369'], 141:['366B'], 152:['None'], 292:['290'], 295:['293'],
+  313:['401'], 316:['405','406','407','408','409'], 355:['510'], 357:['491']
+})) assert.deepEqual(bns(n).ipc, codes);
+assert.equal(bns(107).punishment.imprisonment_max_months, 120);
+assert.equal(bns(143).punishment.death, false);
+assert.equal(bns(308).punishment.life_imprisonment, false);
+assert.equal(bns(314).punishment.imprisonment_min_months, 6);
+assert.equal(bns(314).punishment.imprisonment_max_months, 24);
+assert.equal(bns(326).punishment.life_imprisonment, true);
+console.log('Gazette and comparison page references passed for all 358 sections.');

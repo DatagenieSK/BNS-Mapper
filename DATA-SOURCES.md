@@ -1,5 +1,13 @@
 # Source and review register
 
+## Enactment comparison on 17 December 2026
+
+Each BNS record includes the opening PDF page in [Act 45 of 2023](https://egazette.gov.in/WriteReadData/2023/250883.pdf) and the corresponding [BPR&D table](https://bprd.mha.gov.in/uploads/pdf/COMPARISON%20SUMMARY%20BNS%20to%20IPC%20.pdf) pages. The comparison uses section numbers, combines subclauses, expands ranges and removes duplicate IPC numbers. Section 70 adds the related historical 376DA and section 189 adds IPC 143 for the membership penalty. These are editorial additions. Section 152 has no direct match. Repeal and savings in section 358 have no equivalent offence.
+
+English extracts were assembled by PDF coordinates with normalised spacing and chapter headings removed. Section 106 is limited to subsection (1) because of [S.O. 850(E)](https://egazette.gov.in/WriteReadData/2024/252353.pdf#page=2). Penalty fields contain excerpts or study summaries. Ellipses separate selected passages. Read the whole section for conditions, exceptions, alternative sentences and repeat convictions. The explorer covers a subset and a maximum can apply only to an aggravated form.
+
+This is an automated source comparison. PDF extraction can introduce errors. Independent legal review, later amendments, historical IPC text, procedural classifications and professional translation review remain open. The verification flag stays false pending that review. Interface checks cover seven locales. Statutory extracts remain in English.
+
 ## Scope
 
 All entries are study aids. A citation identifies where to check a statement. It does not establish that the project independently verified the mapping, that reproducing a third party's version is authorised, or that the text is current.

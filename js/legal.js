@@ -29,6 +29,7 @@ export function sectionNotice(item) {
   const exception = ['bns-106', 'ipc-304a'].includes(item.id);
   return `<aside class="law-note" role="note">
     ${notice('summary', 'strong')} · ${notice('pending')}
+    ${item.audit ? `<p>${notice('extract')} · ${link(review.savings.split('#')[0] + '#page=' + item.audit.gazette_page, 'BNS §' + Number(item.bns[0]) + ' · ' + item.audit.gazette_page)} · ${item.audit.comparison_pages.map(page => link(review.portal + '#page=' + page, 'BPR&D · ' + page)).join(' ')}</p>` : ''}
     ${exception ? notice('exception', 'p') + link(review.order, 'S.O. 850(E)') + link(review.section106, 'BNS §106') : ''}
     <a href="#/sources">${notice('history')}</a>
   </aside>`;

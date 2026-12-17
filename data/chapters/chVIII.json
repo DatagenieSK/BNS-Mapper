@@ -11,9 +11,9 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetting mutiny in the Army, Navy or Air Force, or attempting to seduce any officer or soldier from duty, with life imprisonment or up to 10 years and fine.",
-    "new_text": "Penalizes abetting mutiny by any officer, soldier, sailor or airman in the armed forces of India, or attempting to seduce such person from allegiance or duty.",
+    "new_text": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India or attempts to seduce any such officer, soldier, sailor or airman from his allegiance or his duty, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine (IPC Section 131).",
-    "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine (BNS Section 159).",
+    "punishment_new": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India or attempts to seduce any such officer, soldier, sailor or airman from his allegiance or his duty, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Guards military discipline and national defence by penalizing civilian or external attempts to instigate mutiny or subvert troop loyalty. Renumbered from IPC Section 131.",
     "tags": [
       "mutiny",
@@ -22,10 +22,16 @@
       "military discipline"
     ],
     "verified": false,
-    "source": "BNS Section 159; IPC Section 131",
+    "source": "BNS §159, Act 45 of 2023, p. 49",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-160",
@@ -39,20 +45,26 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetment of mutiny where mutiny is committed in consequence with death or life imprisonment or up to 10 years and fine.",
-    "new_text": "Whoever abets the commission of mutiny, if mutiny is committed in consequence of that abetment, shall be punished with death or imprisonment for life, or imprisonment up to ten years, and fine.",
+    "new_text": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, shall, if mutiny be committed in consequence of that abetment, be punished with death or with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Death, or imprisonment for life, or imprisonment up to 10 years, and fine (IPC Section 132).",
-    "punishment_new": "Death, or imprisonment for life, or imprisonment up to 10 years, and fine (BNS Section 160).",
-    "explanation": "Mandates capital punishment or life imprisonment where civilian or external instigation successfully causes an active military mutiny to erupt. Renumbered from IPC Section 132.",
+    "punishment_new": "Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, shall, if mutiny be committed in consequence of that abetment, be punished with death or with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 132. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "consummated mutiny",
       "armed insurrection",
       "capital punishment"
     ],
     "verified": false,
-    "source": "BNS Section 160; IPC Section 132",
+    "source": "BNS §160, Act 45 of 2023, p. 49",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-161",
@@ -66,20 +78,26 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetting an assault by an armed forces member on a superior officer in execution of office with imprisonment up to 3 years and fine.",
-    "new_text": "Whoever abets an assault by an officer, soldier, sailor or airman on his superior officer being in the execution of his office, shall be punished with imprisonment up to three years, and fine.",
+    "new_text": "Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 3 years, and fine (IPC Section 133).",
-    "punishment_new": "Imprisonment of either description up to three years, and fine (BNS Section 161).",
-    "explanation": "Upholds hierarchical command authority by punishing anyone who incites armed personnel to assault superior officers on duty. Renumbered from IPC Section 133.",
+    "punishment_new": "Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 133. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "superior officer",
       "command structure",
       "assault on officer"
     ],
     "verified": false,
-    "source": "BNS Section 161; IPC Section 133",
+    "source": "BNS §161, Act 45 of 2023, p. 49",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-162",
@@ -93,20 +111,26 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetting such assault on a superior officer where the assault is committed in consequence with imprisonment up to 7 years and fine.",
-    "new_text": "Whoever abets an assault by an officer, soldier, sailor or airman on his superior officer in execution of office, if such assault is committed in consequence, shall be punished with imprisonment up to seven years, and fine.",
+    "new_text": "Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall, if such assault be committed in consequence of that abetment be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 7 years, and fine (IPC Section 134).",
-    "punishment_new": "Imprisonment of either description up to seven years, and fine (BNS Section 162).",
-    "explanation": "Elevates the punishment ceiling to seven years when the abetted physical attack upon a superior commanding officer actually takes place. Renumbered from IPC Section 134.",
+    "punishment_new": "Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall, if such assault be committed in consequence of that abetment be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 134. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "assault committed",
       "command subordination",
       "consequential liability"
     ],
     "verified": false,
-    "source": "BNS Section 162; IPC Section 134",
+    "source": "BNS §162, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-163",
@@ -120,9 +144,9 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetting the desertion of any soldier, sailor or airman from the armed forces with imprisonment up to 2 years or fine or both.",
-    "new_text": "Whoever abets the desertion of any officer, soldier, sailor or airman in the Army, Navy or Air Force of India, shall be punished with imprisonment up to two years, or with fine, or with both.",
+    "new_text": "Whoever abets the desertion of any officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 135).",
-    "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 163).",
+    "punishment_new": "Whoever abets the desertion of any officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Criminalizes inducing military personnel to abandon their posts or desert service. Renumbered from IPC Section 135.",
     "tags": [
       "desertion",
@@ -130,10 +154,16 @@
       "abandoning post"
     ],
     "verified": false,
-    "source": "BNS Section 163; IPC Section 135",
+    "source": "BNS §163, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-164",
@@ -147,9 +177,9 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized harbouring or concealing an armed forces deserter knowing them to be a deserter with imprisonment up to 2 years or fine or both, with spousal exception.",
-    "new_text": "Whoever, knowing or having reason to believe that an officer, soldier, sailor or airman has deserted, harbours or conceals such deserter, shall be punished with imprisonment up to two years, or fine, or both, with an exception for spouses.",
+    "new_text": "Whoever, except as hereinafter excepted, knowing or having reason to believe that an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, has deserted, harbours such officer, soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both. Exception . — This provision does not extend to the case in which the harbour is given by the spouse of the deserter.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both (IPC Section 136).",
-    "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 164).",
+    "punishment_new": "Whoever, except as hereinafter excepted, knowing or having reason to believe that an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, has deserted, harbours such officer, soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine or with both.",
     "explanation": "Penalizes sheltering military deserters while maintaining the marital exemption shielding a husband or wife harbouring their spouse. Renumbered from IPC Section 136.",
     "tags": [
       "harbouring deserter",
@@ -157,10 +187,16 @@
       "marital exception"
     ],
     "verified": false,
-    "source": "BNS Section 164; IPC Section 136",
+    "source": "BNS §164, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-165",
@@ -174,10 +210,10 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized the master of a merchant vessel on board which a deserter is concealed through negligence with a penalty fine up to ₹500.",
-    "new_text": "The master or person in charge of a merchant vessel, on board of which any deserter from the armed forces is concealed through negligence or want of care, shall be liable to a penalty which may extend to three thousand rupees.",
+    "new_text": "The master or person in charge of a merchant vessel, on board of which any deserter from the Army, Navy or Air Force of the Government of India is concealed, shall, though ignorant of such concealment, be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel.",
     "punishment_old": "Penalty fine up to ₹500 (IPC Section 137).",
-    "punishment_new": "Penalty fine which may extend to three thousand rupees (BNS Section 165).",
-    "explanation": "Imposes strict maritime oversight upon commercial vessel masters, raising the maximum negligence penalty sixfold from ₹500 to ₹3,000. Renumbered from IPC Section 137.",
+    "punishment_new": "The master or person in charge of a merchant vessel, on board of which any deserter from the Army, Navy or Air Force of the Government of India is concealed, shall, though ignorant of such concealment, be liable to a penalty not exceeding three thousand rupees, if he might have known of such concealment but for some neglect of his duty as such master or person in charge, or but for some want of discipline on board of the vessel.",
+    "explanation": "Compare the scope of this section with IPC 137. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "merchant vessel",
       "shipmaster negligence",
@@ -185,10 +221,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 165; IPC Section 137",
+    "source": "BNS §165, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-166",
@@ -202,9 +244,9 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized abetting an act of insubordination if insubordination is committed in consequence with imprisonment up to 6 months or fine or both.",
-    "new_text": "Whoever abets what he knows to be an act of insubordination by an officer, soldier, sailor or airman, shall, if such insubordination be committed in consequence, be punished with imprisonment up to six months, or fine, or both.",
+    "new_text": "Whoever abets what he knows to be an act of insubordination by an officer, soldier, sailor or airman, in the Army, Navy or Air Force, of the Government of India, shall, if such act of insubordination be committed in consequence of that abetment, be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine, or both (IPC Section 138).",
-    "punishment_new": "Imprisonment of either description up to six months, or with fine, or with both (BNS Section 166).",
+    "punishment_new": "Whoever abets what he knows to be an act of insubordination by an officer, soldier, sailor or airman, in the Army, Navy or Air Force, of the Government of India, shall, if such act of insubordination be committed in consequence of that abetment, be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Penalizes outside incitement leading to military disobedience or defiance of standing operational orders. Renumbered from IPC Section 138.",
     "tags": [
       "insubordination",
@@ -212,10 +254,16 @@
       "abetting disobedience"
     ],
     "verified": false,
-    "source": "BNS Section 166; IPC Section 138",
+    "source": "BNS §166, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    }
   },
   {
     "id": "bns-167",
@@ -229,9 +277,9 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Exempted persons subject to the Army Act, Navy Act, or Air Force Act from punishment under this chapter for offences subject to court-martial jurisdiction.",
-    "new_text": "Clarifies that no person subject to the Army Act, 1950, the Navy Act, 1957, or the Air Force Act, 1950, is subject to punishment under this Sanhita for any offence in this Chapter governed by military law.",
+    "new_text": "No person subject to the Air Force Act, 1950, the Army Act, 1950 and the Navy Act, 1957, or shall be subject to punishment under this Sanhita for any of the offences defined in this Chapter.",
     "punishment_old": "Jurisdictional demarcation; military court-martial applies.",
-    "punishment_new": "Jurisdictional demarcation; military court-martial applies.",
+    "punishment_new": "No independent sentence under this section.",
     "explanation": "Preserves the boundary between civilian penal courts and specialized military justice systems, ensuring court-martial precedence for service personnel. Renumbered from IPC Section 139.",
     "tags": [
       "court martial",
@@ -241,10 +289,16 @@
       "jurisdiction"
     ],
     "verified": false,
-    "source": "BNS Section 167; IPC Section 139",
+    "source": "BNS §167, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-168",
@@ -258,10 +312,10 @@
     "chapter": "VIII",
     "change": "renumbered",
     "old_text": "Penalized unauthorized wearing of armed forces uniform or token with intent to deceive with imprisonment up to 3 months or fine up to ₹500, or both.",
-    "new_text": "Whoever, not being a member of the Army, Navy or Air Force of India, wears any garb or carries any token resembling armed forces attire with intent that it may be believed he is such a member, shall be punished with imprisonment up to three months, or fine up to two thousand rupees, or both.",
+    "new_text": "Whoever, not being a soldier, sailor or airman in the Army, Naval or Air service of the Government of India, wears any garb or carries any token resembling any garb or token used by such a soldier, sailor or airman with the intention that it may be believed that he is such a soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 3 months, or fine up to ₹500, or both (IPC Section 140).",
-    "punishment_new": "Imprisonment of either description up to three months, or with fine which may extend to two thousand rupees, or with both (BNS Section 168).",
-    "explanation": "Penalizes civilian impersonation of armed forces personnel through unauthorized uniforms, insignias, or tokens, quadrupling the maximum fine from ₹500 to ₹2,000. Renumbered from IPC Section 140.",
+    "punishment_new": "Whoever, not being a soldier, sailor or airman in the Army, Naval or Air service of the Government of India, wears any garb or carries any token resembling any garb or token used by such a soldier, sailor or airman with the intention that it may be believed that he is such a soldier, sailor or airman, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 140. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "military uniform",
       "impersonating soldier",
@@ -269,9 +323,15 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 168; IPC Section 140",
+    "source": "BNS §168, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    }
   }
 ]

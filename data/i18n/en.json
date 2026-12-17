@@ -1117,5 +1117,7 @@
   "legal_link": "Official notification",
   "legal_label": "Translation status",
   "legal_licence": "The MIT licence covers original project software. Official texts, judgments and third-party material retain their own rights. Check the source register before reuse.",
-  "legal_updates": "Data sources and review records"
+  "legal_updates": "Data sources and review records",
+  "legal_extract": "Gazette extract · check the full provision",
+  "@Fine may apply": "Fine may apply"
 }

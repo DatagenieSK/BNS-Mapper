@@ -11,10 +11,10 @@
     "chapter": "XV",
     "change": "renumbered",
     "old_text": "An act or illegal omission causing common injury, danger or annoyance to the public or people in the vicinity.",
-    "new_text": "Defines public nuisance as an act or illegal omission causing common injury, danger or annoyance to the public.",
+    "new_text": "A person is guilty of a public nuisance who does any act or is guilty of an illegal omission which causes any common injury, danger or annoyance to the public or to the people in general who dwell or occupy property in the vicinity, or which must necessarily cause injury, obstruction, danger or annoyance to persons who may have occasion to use any public right but a common nuisance is not excused on the ground that it causes some convenience or advantage.",
     "punishment_old": "Defined only; punishment provided in Section 290 (fine up to Rs. 200)",
-    "punishment_new": "Defined provision; general punishment provided in Section 297 (fine up to Rs. 1,000)",
-    "explanation": "BNS Section 270 replaces IPC Section 268 defining public nuisance without substantial alteration of core elements. It covers acts or omissions causing common injury, danger, or annoyance to the public. General punishment is linked to Section 297.",
+    "punishment_new": "No separate sentence specified here. Check the applicable offence provision.",
+    "explanation": "Compare the scope of this section with IPC 268. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "public nuisance",
       "public health",
@@ -22,10 +22,16 @@
       "sanitation"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §270, Act 45 of 2023, p. 73",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    }
   },
   {
     "id": "bns-271",
@@ -39,10 +45,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Unlawfully or negligently doing an act known to be likely to spread infection of disease dangerous to life.",
-    "new_text": "Unlawfully or negligently doing an act known to be likely to spread infection of infectious disease dangerous to life.",
+    "new_text": "Whoever unlawfully or negligently does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine, or both",
-    "explanation": "BNS Section 271 replaces IPC Section 269 for negligent transmission of life-threatening infectious disease. The provision modernizes epidemic control enforcement while retaining the six-month penalty ceiling. Fines have been revised to contemporary standards.",
+    "punishment_new": "Whoever unlawfully or negligently does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 269. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "epidemic",
       "infection",
@@ -51,10 +57,16 @@
       "quarantine"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §271, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-272",
@@ -68,10 +80,10 @@
     "chapter": "XV",
     "change": "renumbered",
     "old_text": "Malignantly doing any act known to be likely to spread the infection of any disease dangerous to life.",
-    "new_text": "Malignantly doing an act known to be likely to spread infection of any disease dangerous to life.",
+    "new_text": "Whoever malignantly does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
-    "explanation": "BNS Section 272 corresponds to IPC Section 270 covering deliberate and malicious propagation of dangerous disease. The mens rea requires malice rather than mere negligence, attracting heavier imprisonment up to 2 years.",
+    "punishment_new": "Whoever malignantly does any act which is, and which he knows or has reason to believe to be, likely to spread the infection of any disease dangerous to life, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 270. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "malignant act",
       "infection",
@@ -80,10 +92,16 @@
       "epidemic"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §272, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-273",
@@ -97,10 +115,10 @@
     "chapter": "XV",
     "change": "renumbered",
     "old_text": "Knowingly disobeying quarantine rules established by government for vessels or places of infection.",
-    "new_text": "Knowingly disobeying quarantine regulations or isolation rules established by government.",
+    "new_text": "Whoever knowingly disobeys any rule made by the Government for putting any mode of transport into a state of quarantine, or for regulating the intercourse of any such transport in a state of quarantine or for regulating the intercourse between places where an infectious disease prevails and other places, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine, or both",
-    "explanation": "BNS Section 273 replaces IPC Section 271 punishing breach of official quarantine and isolation orders. The provision penalizes willful disregard of epidemic containment protocols established by public authorities.",
+    "punishment_new": "Whoever knowingly disobeys any rule made by the Government for putting any mode of transport into a state of quarantine, or for regulating the intercourse of any such transport in a state of quarantine or for regulating the intercourse between places where an infectious disease prevails and other places, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 271. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "quarantine",
       "isolation",
@@ -109,10 +127,16 @@
       "containment"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §273, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-274",
@@ -126,10 +150,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Adulterating food or drink so as to make it noxious, intending or knowing it will be sold as food or drink.",
-    "new_text": "Adulterating any article of food or drink to make it noxious, intending to sell or knowing it is likely to be sold.",
+    "new_text": "Whoever adulterates any article of food or drink, so as to make such article noxious as food or drink, intending to sell such article as food or drink, or knowing it to be likely that the same will be sold as food or drink, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 274 penalizes making food or drink noxious by adulteration for commercial sale, replacing IPC Section 272. The monetary fine ceiling has been elevated to reflect modern economic standards.",
+    "punishment_new": "Whoever adulterates any article of food or drink, so as to make such article noxious as food or drink, intending to sell such article as food or drink, or knowing it to be likely that the same will be sold as food or drink, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 272. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "food adulteration",
       "public health",
@@ -137,10 +161,16 @@
       "toxic food"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §274, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-275",
@@ -154,10 +184,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Selling or offering or exposing for sale noxious food or drink knowing or having reason to believe it is noxious.",
-    "new_text": "Selling, offering or exposing for sale any food or drink known or believed to be unfit or noxious.",
+    "new_text": "Whoever sells, or offers or exposes for sale, as food or drink, any article which has been rendered or has become noxious, or is in a state unfit for food or drink, knowing or having reason to believe that the same is noxious as food or drink, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 275 replaces IPC Section 273 punishing vendors who market noxious or spoiled food and beverage. It enforces food safety standards alongside consumer protection statutes.",
+    "punishment_new": "Whoever sells, or offers or exposes for sale, as food or drink, any article which has been rendered or has become noxious, or is in a state unfit for food or drink, knowing or having reason to believe that the same is noxious as food or drink, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 273. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "noxious food",
       "contaminated drink",
@@ -165,10 +195,16 @@
       "public health"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §275, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-276",
@@ -182,10 +218,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Adulterating drugs or medical preparations so as to lessen their efficacy, change their operation, or make them noxious.",
-    "new_text": "Adulterating any drug or medical preparation to reduce efficacy, alter operation, or make it noxious.",
+    "new_text": "Whoever adulterates any drug or medical preparation in such a manner as to lessen the efficacy or change the operation of such drug or medical preparation, or to make it noxious, intending that it shall be sold or used for, or knowing it to be likely that it will be sold or used for, any medicinal purpose, as if it had not undergone such adulteration, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 276 replaces IPC Section 274 for adulterating medicinal drugs and pharmaceutical preparations. The maximum term of imprisonment has been enhanced to 1 year to deter counterfeit and spurious pharmaceuticals.",
+    "punishment_new": "Whoever adulterates any drug or medical preparation in such a manner as to lessen the efficacy or change the operation of such drug or medical preparation, or to make it noxious, intending that it shall be sold or used for, or knowing it to be likely that it will be sold or used for, any medicinal purpose, as if it had not undergone such adulteration, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 274. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "drug adulteration",
       "pharmaceuticals",
@@ -193,10 +229,16 @@
       "public health"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §276, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-277",
@@ -210,10 +252,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Knowingly selling, offering, or issuing adulterated drugs for medicinal use.",
-    "new_text": "Knowingly selling, exposing, issuing or distributing adulterated drugs for medicinal use.",
+    "new_text": "Whoever, knowing any drug or medical preparation to have been adulterated in such a manner as to lessen its efficacy, to change its operation, or to render it noxious, sells the same, or offers or exposes it for sale, or issues it from any dispensary for medicinal purposes as unadulterated, or causes it to be used for medicinal purposes by any person not knowing of the adulteration, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees , or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 277 replaces IPC Section 275 penalizing the commercial dispensing or sale of adulterated medicines. The enhanced punishment of up to 1 year imprisonment reinforces stricter medicine distribution controls.",
+    "punishment_new": "Whoever, knowing any drug or medical preparation to have been adulterated in such a manner as to lessen its efficacy, to change its operation, or to render it noxious, sells the same, or offers or exposes it for sale, or issues it from any dispensary for medicinal purposes as unadulterated, or causes it to be used for medicinal purposes by any person not knowing of the adulteration, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees , or with both.",
+    "explanation": "Compare the scope of this section with IPC 275. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "spurious drugs",
       "pharmacy",
@@ -221,10 +263,16 @@
       "public health"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §277, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-278",
@@ -238,10 +286,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Knowingly selling, offering or issuing any drug or medical preparation as a different drug or preparation.",
-    "new_text": "Knowingly selling or dispensing any drug as a different drug or medical preparation.",
+    "new_text": "Whoever knowingly sells, or offers or exposes for sale, or issues from a dispensary for medicinal purposes, any drug or medical preparation, as a different drug or medical preparation, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 1 year, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 278 replaces IPC Section 276 for fraudulent substitution of medicines upon sale. Knowingly substituting one drug for another poses grave patient danger and now carries up to 1 year imprisonment.",
+    "punishment_new": "Whoever knowingly sells, or offers or exposes for sale, or issues from a dispensary for medicinal purposes, any drug or medical preparation, as a different drug or medical preparation, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 276. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "drug substitution",
       "medical fraud",
@@ -249,10 +297,16 @@
       "pharmacy"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §278, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-279",
@@ -266,10 +320,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Corrupting or fouling the water of any public spring or reservoir so as to render it less fit for ordinary use.",
-    "new_text": "Corrupting or fouling the water of any public spring, reservoir, or water source rendering it less fit for use.",
+    "new_text": "Whoever voluntarily corrupts or fouls the water of any public spring or reservoir, so as to render it less fit for the purpose for which it is ordinarily used, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 3 months, or fine up to Rs. 500, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 279 replaces IPC Section 277 punishing pollution or fouling of public water sources. The term of imprisonment has been doubled to 6 months and fine increased to deter environmental and drinking water contamination.",
+    "punishment_new": "Whoever voluntarily corrupts or fouls the water of any public spring or reservoir, so as to render it less fit for the purpose for which it is ordinarily used, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 277. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "water pollution",
       "public reservoir",
@@ -277,10 +331,16 @@
       "environment"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §279, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-280",
@@ -294,9 +354,9 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Vitiating the atmosphere in any place so as to make it noxious to the health of persons in general.",
-    "new_text": "Vitiating the atmosphere in any locality so as to make it noxious to public health or residents.",
+    "new_text": "Whoever voluntarily vitiates the atmosphere in any place so as to make it noxious to the health of persons in general dwelling or carrying on business in the neighbourhood or passing along a public way, shall be punished with fine which may extend to one thousand rupees.",
     "punishment_old": "Fine up to Rs. 500",
-    "punishment_new": "Fine up to Rs. 1,000",
+    "punishment_new": "Whoever voluntarily vitiates the atmosphere in any place so as to make it noxious to the health of persons in general dwelling or carrying on business in the neighbourhood or passing along a public way, shall be punished with fine which may extend to one thousand rupees.",
     "explanation": "BNS Section 280 replaces IPC Section 278 penalizing atmospheric air pollution that creates a health hazard. It penalizes polluting emissions and noxious air discharge affecting residents and passers-by.",
     "tags": [
       "air pollution",
@@ -305,10 +365,16 @@
       "public health"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §280, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-281",
@@ -322,9 +388,9 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Driving or riding on any public way so rashly or negligently as to endanger human life or cause hurt or injury.",
-    "new_text": "Driving or riding any vehicle on a public way rashly or negligently endangering human life or likely to cause hurt.",
+    "new_text": "Whoever drives any vehicle, or rides, on any public way in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any other person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
+    "punishment_new": "Whoever drives any vehicle, or rides, on any public way in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any other person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
     "explanation": "BNS Section 281 replaces IPC Section 279 for rash and negligent driving on public thoroughfares. It remains one of the most frequently invoked traffic offence sections in criminal litigation.",
     "tags": [
       "rash driving",
@@ -333,10 +399,16 @@
       "negligence"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §281, Act 45 of 2023, p. 74",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-282",
@@ -350,10 +422,10 @@
     "chapter": "XV",
     "change": "renumbered",
     "old_text": "Navigating any vessel rashly or negligently so as to endanger human life or cause hurt or injury.",
-    "new_text": "Navigating any vessel rashly or negligently endangering human life or likely to cause hurt.",
+    "new_text": "Whoever navigates any vessel in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any other person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 10,000, or both",
-    "explanation": "BNS Section 282 replaces IPC Section 280 for reckless navigation of water vessels. The fine ceiling has been updated to Rs. 10,000 to deter reckless boating and maritime navigation.",
+    "punishment_new": "Whoever navigates any vessel in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any other person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 280. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "navigation",
       "maritime safety",
@@ -361,10 +433,16 @@
       "boating negligence"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §282, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-283",
@@ -378,10 +456,10 @@
     "chapter": "XV",
     "change": "renumbered",
     "old_text": "Exhibiting any false light, mark or buoy, intending or knowing it is likely to mislead any navigator.",
-    "new_text": "Exhibiting any false light, mark or buoy intending or knowing it is likely to mislead a navigator.",
+    "new_text": "Whoever exhibits any false light, mark or buoy, intending or knowing it to be likely that such exhibition will mislead any navigator, shall be punished with imprisonment of either description for a term which may extend to seven years, and with fine which shall not be less than ten thousand rupees.",
     "punishment_old": "Imprisonment up to 7 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 7 years, or fine, or both",
-    "explanation": "BNS Section 283 replaces IPC Section 281 penalizing the deceptive display of navigation lights, buoys, or sea marks. Intentionally misleading mariners carries severe imprisonment up to 7 years due to the danger of shipwrecks.",
+    "punishment_new": "Whoever exhibits any false light, mark or buoy, intending or knowing it to be likely that such exhibition will mislead any navigator, shall be punished with imprisonment of either description for a term which may extend to seven years, and with fine which shall not be less than ten thousand rupees.",
+    "explanation": "Compare the scope of this section with IPC 281. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "maritime beacon",
       "false light",
@@ -389,10 +467,16 @@
       "shipwreck"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §283, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-284",
@@ -406,10 +490,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Knowingly or negligently conveying any person by water for hire in an unsafe or overloaded vessel.",
-    "new_text": "Knowingly or negligently conveying any passenger by water for hire in an overloaded or unsafe vessel.",
+    "new_text": "Whoever knowingly or negligently conveys, or causes to be conveyed for hire, any person by water in any vessel, when that vessel is in such a state or so loaded as to endanger the life of that person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 284 replaces IPC Section 282 penalizing ferry and boat operators who overload vessels or operate unseaworthy craft for commercial passenger transit. The fine limit has been elevated to Rs. 5,000.",
+    "punishment_new": "Whoever knowingly or negligently conveys, or causes to be conveyed for hire, any person by water in any vessel, when that vessel is in such a state or so loaded as to endanger the life of that person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 282. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "ferry safety",
       "overloaded boat",
@@ -417,10 +501,16 @@
       "public safety"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §284, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-285",
@@ -434,10 +524,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Causing danger, obstruction or injury to any person in any public way or public line of navigation.",
-    "new_text": "Causing danger, obstruction or injury to any person in a public way or public line of navigation.",
+    "new_text": "Whoever, by doing any act, or by omitting to take order with any property in his possession or under his charge, causes danger, obstruction or injury to any person in any public way or public line of navigation, shall be punished with fine which may extend to five thousand rupees.",
     "punishment_old": "Fine up to Rs. 200",
-    "punishment_new": "Fine up to Rs. 5,000",
-    "explanation": "BNS Section 285 replaces IPC Section 283 penalizing unauthorized road or waterway blockades. The maximum fine has been raised significantly from Rs. 200 to Rs. 5,000 to deter unlawful public encroachments.",
+    "punishment_new": "Whoever, by doing any act, or by omitting to take order with any property in his possession or under his charge, causes danger, obstruction or injury to any person in any public way or public line of navigation, shall be punished with fine which may extend to five thousand rupees.",
+    "explanation": "Compare the scope of this section with IPC 283. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "public obstruction",
       "road blockade",
@@ -445,10 +535,16 @@
       "public way"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §285, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-286",
@@ -462,10 +558,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Doing any rash or negligent act with a poisonous substance, or failing to guard against danger from it.",
-    "new_text": "Rash or negligent handling of poisonous substance, or failing to take sufficient care to guard against danger.",
+    "new_text": "Whoever does, with any poisonous substance, any act in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any person or knowingly or negligently omits to take such order with any poisonous substance in his possession as is sufficient to guard against any probable danger to human life from such poisonous substance, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 286 replaces IPC Section 284 penalizing reckless storage or handling of toxic and poisonous chemicals. The updated monetary fine ceiling strengthens accountability for industrial and chemical safety.",
+    "punishment_new": "Whoever does, with any poisonous substance, any act in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any person or knowingly or negligently omits to take such order with any poisonous substance in his possession as is sufficient to guard against any probable danger to human life from such poisonous substance, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 284. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "poison",
       "toxic chemical",
@@ -473,10 +569,16 @@
       "chemical safety"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §286, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    }
   },
   {
     "id": "bns-287",
@@ -490,9 +592,9 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Acting rashly or negligently with fire or combustible matter so as to endanger human life or property.",
-    "new_text": "Rash or negligent conduct with fire or combustible matter endangering life or property, or failing to guard against fire.",
+    "new_text": "Whoever does, with fire or any combustible matter, any act so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury to any other person or knowingly or negligently omits to take such order with any fire or any combustible matter in his possession as is sufficient to guard against any probable danger to human life from such fire or combustible matter, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to two thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 2,000, or both",
+    "punishment_new": "Whoever does, with fire or any combustible matter, any act so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury to any other person or knowingly or negligently omits to take such order with any fire or any combustible matter in his possession as is sufficient to guard against any probable danger to human life from such fire or combustible matter, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to two thousand rupees, or with both.",
     "explanation": "BNS Section 287 replaces IPC Section 285 penalizing negligent handling of fire, inflammable liquids, or combustible materials. It addresses fire hazards endangering human safety and surrounding structures.",
     "tags": [
       "fire safety",
@@ -501,10 +603,16 @@
       "fire hazard"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §287, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-288",
@@ -518,10 +626,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Acting rashly or negligently with explosive substance so as to endanger human life or cause hurt.",
-    "new_text": "Rash or negligent conduct with explosive substance endangering life or failing to guard against danger.",
+    "new_text": "Whoever does, with any explosive substance, any act so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury to any other person, or knowingly or negligently omits to take such order with any explosive substance in his possession as is sufficient to guard against any probable danger to human life from that substance, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 288 replaces IPC Section 286 penalizing reckless handling, transit, or storage of explosives and fireworks. Penalties combine imprisonment up to 6 months with enhanced fine provisions.",
+    "punishment_new": "Whoever does, with any explosive substance, any act so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury to any other person, or knowingly or negligently omits to take such order with any explosive substance in his possession as is sufficient to guard against any probable danger to human life from that substance, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 286. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "explosives",
       "fireworks",
@@ -529,10 +637,16 @@
       "public safety"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §288, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-289",
@@ -546,9 +660,9 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Acting rashly or negligently with machinery under one's care or failing to guard against danger to life.",
-    "new_text": "Rash or negligent conduct with machinery or failing to take reasonable precautions against danger to human life.",
+    "new_text": "Whoever does, with any machinery, any act so rashly or negligently as to endanger human life or to be likely to cause hurt or injury to any other person or knowingly or negligently omits to take such order with any machinery in his possession or under his care as is sufficient to guard against any probable danger to human life from such machinery, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
+    "punishment_new": "Whoever does, with any machinery, any act so rashly or negligently as to endanger human life or to be likely to cause hurt or injury to any other person or knowingly or negligently omits to take such order with any machinery in his possession or under his care as is sufficient to guard against any probable danger to human life from such machinery, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "BNS Section 289 replaces IPC Section 287 governing factory and machinery maintenance negligence. Owners and operators must implement adequate safeguards to prevent worker and bystander injury.",
     "tags": [
       "machinery",
@@ -557,10 +671,16 @@
       "occupational hazard"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §289, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-290",
@@ -570,13 +690,13 @@
     "ipc": [
       "288"
     ],
-    "title": "Negligent conduct with respect to pulling down, repairing or constructing buildings",
+    "title": "Negligent conduct with respect to pulling down, repairing or constructing buildings, etc",
     "chapter": "XV",
     "change": "modified",
     "old_text": "Negligently or knowingly omitting to take order with any building being pulled down or repaired, endangering human life.",
-    "new_text": "Negligently omitting to take proper order in pulling down, repairing or constructing buildings endangering life.",
+    "new_text": "Whoever, in pulling down, repairing or constructing any building, knowingly or negligently omits to take such measures with that building as is sufficient to guard against any probable danger to human life from the fall of that building, or of any part thereof, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
+    "punishment_new": "Whoever, in pulling down, repairing or constructing any building, knowingly or negligently omits to take such measures with that building as is sufficient to guard against any probable danger to human life from the fall of that building, or of any part thereof, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "BNS Section 290 replaces IPC Section 288 governing construction, demolition, and building renovation hazards. It explicitly covers modern structural construction alongside pulling down or repairing dilapidated buildings.",
     "tags": [
       "construction safety",
@@ -585,10 +705,16 @@
       "building collapse"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §290, Act 45 of 2023, p. 75",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-291",
@@ -602,10 +728,10 @@
     "chapter": "XV",
     "change": "modified",
     "old_text": "Knowingly or negligently omitting to take order with an animal in possession so as to guard against danger.",
-    "new_text": "Knowingly or negligently omitting to take precautions with any animal in one's possession endangering human life.",
+    "new_text": "Whoever knowingly or negligently omits to take such measures with any animal in his possession as is sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt from such animal, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 291 replaces IPC Section 289 for negligent supervision of dangerous pets or animals. Owners who fail to restrain aggressive animals causing public danger face imprisonment up to 6 months or fine up to Rs. 5,000.",
+    "punishment_new": "Whoever knowingly or negligently omits to take such measures with any animal in his possession as is sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt from such animal, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 289. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "animal negligence",
       "dangerous animals",
@@ -613,10 +739,16 @@
       "public safety"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §291, Act 45 of 2023, p. 76",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-292",
@@ -624,27 +756,28 @@
       "292"
     ],
     "ipc": [
-      "291"
+      "290"
     ],
-    "title": "Continuance of nuisance after injunction to discontinue",
+    "title": "Punishment for public nuisance in cases not otherwise provided for",
     "chapter": "XV",
-    "change": "renumbered",
-    "old_text": "Repeating or continuing a public nuisance after having been enjoined by a public servant not to repeat or continue it.",
-    "new_text": "Continuing or repeating a public nuisance after receiving lawful injunction or order to discontinue it.",
-    "punishment_old": "Imprisonment up to 6 months, or fine, or both",
-    "punishment_new": "Imprisonment up to 6 months, or fine, or both",
-    "explanation": "BNS Section 292 replaces IPC Section 291 for persisting in a public nuisance despite formal magisterial injunctions. Disregarding lawful restraining orders elevates nuisance to a criminal misdemeanor punishable with up to 6 months imprisonment.",
-    "tags": [
-      "nuisance injunction",
-      "magisterial order",
-      "repeat nuisance",
-      "public order"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 290.",
+    "new_text": "Whoever commits a public nuisance in any case not otherwise punishable by this Sanhita shall be punished with fine which may extend to one thousand rupees.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Fine up to ₹1,000.",
+    "explanation": "Compare the scope of this section with IPC 290. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §292, Act 45 of 2023, p. 76",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-293",
@@ -652,27 +785,28 @@
       "293"
     ],
     "ipc": [
-      "292"
+      "291"
     ],
-    "title": "Sale, etc., of obscene books, etc.",
+    "title": "Continuance of nuisance after injunction to discontinue",
     "chapter": "XV",
     "change": "modified",
-    "old_text": "Selling, distributing, printing or publicly exhibiting obscene books, pamphlets, representations or figures.",
-    "new_text": "Selling, distributing, publishing, or circulating obscene books, writings, drawings, representations or figures.",
-    "punishment_old": "First conviction: up to 2 years and fine up to Rs. 2,000; repeat: up to 5 years and fine up to Rs. 5,000",
-    "punishment_new": "First conviction: up to 2 years and fine up to Rs. 5,000; repeat: up to 5 years and fine up to Rs. 10,000",
-    "explanation": "BNS Section 293 replaces IPC Section 292 governing obscenity in published materials, books, and artistic representations. Fines for first and repeat convictions have been updated while preserving statutory exceptions for religious or genuine artistic bona fides.",
-    "tags": [
-      "obscenity",
-      "obscene publications",
-      "public decency",
-      "censorship"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 291.",
+    "new_text": "Whoever repeats or continues a public nuisance, having been enjoined by any public servant who has lawful authority to issue such injunction not to repeat or continue such nuisance, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees , or with both.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Simple imprisonment up to 6 months, a fine up to ₹5,000, or both.",
+    "explanation": "Compare the scope of this section with IPC 291. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §293, Act 45 of 2023, p. 76",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-294",
@@ -680,27 +814,28 @@
       "294"
     ],
     "ipc": [
-      "293"
+      "292"
     ],
-    "title": "Sale, etc., of obscene objects to child or young person",
+    "title": "Sale, etc., of obscene books, etc",
     "chapter": "XV",
     "change": "modified",
-    "old_text": "Selling, distributing or exhibiting obscene objects to any person under the age of twenty years.",
-    "new_text": "Selling, distributing, circulating or offering obscene objects to any person under eighteen years of age.",
-    "punishment_old": "First conviction: up to 3 years and fine up to Rs. 2,000; repeat: up to 7 years and fine up to Rs. 5,000",
-    "punishment_new": "First conviction: up to 3 years and fine up to Rs. 5,000; repeat: up to 7 years and fine up to Rs. 10,000",
-    "explanation": "BNS Section 294 replaces IPC Section 293 aligning the threshold age with the universal minority age of 18 years (previously 20 years under IPC). It prescribes strict punishment up to 3 years for first conviction and up to 7 years for repeats.",
-    "tags": [
-      "child protection",
-      "minor protection",
-      "obscene objects",
-      "youth decency"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 292.",
+    "new_text": "(1) For the purposes of sub-section (2), a book, pamphlet, paper, writing, drawing, painting, representation, figure or any other object, including display of any content in electronic form shall be deemed to be obscene if it is lascivious or appeals to the prurient interest or if its effect, or (where it comprises two or more distinct items) the effect of any one of its items, is, if taken as a whole, such as to tend to deprave and corrupt persons who are likely, having regard to all relevant circumstances, to read, see or hear the matter contained or embodied in it. (2) Whoever— (a) sells, lets to hire, distributes, publicly exhibits or in any manner puts into circulation, or for purposes of sale, hire, distribution, public exhibition or circulation, makes, produces or has in his possession any obscene book, pamphlet, paper, drawing, painting, representation or figure or any other obscene object whatsoever in whatever manner; or (b) imports, exports or conveys any obscene object for any of the purposes aforesaid, or knowing or having reason to believe that such object will be sold, let to hire, distributed or publicly exhibited or in any manner put into circulation; or (c) takes part in or receives profits from any business in the course of which he knows or has reason to believe that any such obscene objects are, for any of the purposes aforesaid, made produced, purchased, kept, imported, exported, conveyed, publicly exhibited or in any manner put into circulation; or (d) advertises or makes known by any means whatsoever that any person is engaged or is ready to engage in any act which is an offence under this section, or that any such obscene object can be procured from or through any person; or (e) offers or attempts to do any act which is an offence under this section, shall be punished on first conviction with imprisonment of either description for a term which may extend to two years, and with fine which may extend to five thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and also with fine which may extend to ten thousand rupees. Exception. —This section does not extend to— (a) any book, pamphlet, paper, writing, drawing, painting, representation or figure— (i) the publication of which is proved to be justified as being for the public good on the ground that such book, pamphlet, paper, writing, drawing, painting, representation or figure is in the interest of science, literature, art or learning or other objects of general concern; or (ii) which is kept or used bona fide for religious purposes; (b) any representation sculptured, engraved, painted or otherwise represented on or in— (i) any ancient monument within the meaning of the Ancient Monuments and Archaeological Sites and Remains Act, 1958; or (ii) any temple, or on any car used for the conveyance of idols, or kept or used for any religious purpose.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "First conviction, up to 2 years and a fine up to ₹5,000. Subsequent conviction, up to 5 years and a fine up to ₹10,000.",
+    "explanation": "Compare the scope of this section with IPC 292. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §294, Act 45 of 2023, p. 76",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-295",
@@ -708,27 +843,28 @@
       "295"
     ],
     "ipc": [
-      "294"
+      "293"
     ],
-    "title": "Obscene acts and songs",
+    "title": "Sale, etc., of obscene objects to child",
     "chapter": "XV",
-    "change": "renumbered",
-    "old_text": "Doing any obscene act in a public place, or singing obscene songs or ballads in or near any public place.",
-    "new_text": "Doing an obscene act in a public place, or singing or reciting obscene songs or words in public causing annoyance.",
-    "punishment_old": "Imprisonment up to 3 months, or fine, or both",
-    "punishment_new": "Imprisonment up to 3 months, or fine, or both",
-    "explanation": "BNS Section 295 replaces IPC Section 294 punishing obscene acts or indecent songs performed in public places causing annoyance. The essential requirement of proving public annoyance remains intact.",
-    "tags": [
-      "obscene act",
-      "obscene songs",
-      "public annoyance",
-      "decency"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 293.",
+    "new_text": "Whoever sells, lets to hire, distributes, exhibits or circulates to any child any such obscene object as is referred to in section 294, or offers or attempts so to do, shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and with fine which may extend to two thousand rupees, and, in the event of a second or subsequent conviction, with imprisonment of either description for a term which may extend to seven years, and also with fine which may extend to five thousand rupees.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "First conviction, up to 3 years and a fine up to ₹2,000. Subsequent conviction, up to 7 years and a fine up to ₹5,000.",
+    "explanation": "Compare the scope of this section with IPC 293. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §295, Act 45 of 2023, p. 77",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-296",
@@ -736,27 +872,28 @@
       "296"
     ],
     "ipc": [
-      "294A"
+      "294"
     ],
-    "title": "Keeping lottery office",
+    "title": "Obscene acts and songs",
     "chapter": "XV",
     "change": "modified",
-    "old_text": "Keeping any lottery office or publishing proposals regarding unapproved lotteries.",
-    "new_text": "Keeping any lottery office or advertising unauthorized lotteries or gambling draws.",
-    "punishment_old": "Imprisonment up to 6 months, or fine, or both; publishing proposals: fine up to Rs. 1,000",
-    "punishment_new": "Imprisonment up to 6 months, or fine, or both; publishing proposals: fine up to Rs. 5,000",
-    "explanation": "BNS Section 296 replaces IPC Section 294A regulating unauthorized lottery offices and promotional lottery literature. State-authorized lotteries remain exempted while unauthorized commercial draws face up to 6 months imprisonment.",
-    "tags": [
-      "lottery",
-      "gambling",
-      "unauthorized lottery",
-      "public morals"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 294.",
+    "new_text": "Whoever, to the annoyance of others,— (a) does any obscene act in any public place; or (b) sings, recites or utters any obscene song, ballad or words, in or near any public place, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Up to 3 months, a fine up to ₹1,000, or both.",
+    "explanation": "Compare the scope of this section with IPC 294. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §296, Act 45 of 2023, p. 77",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    }
   },
   {
     "id": "bns-297",
@@ -764,26 +901,27 @@
       "297"
     ],
     "ipc": [
-      "290"
+      "294A"
     ],
-    "title": "Punishment for public nuisance in cases not otherwise provided for",
+    "title": "Keeping lottery office",
     "chapter": "XV",
     "change": "modified",
-    "old_text": "Punishment for public nuisance in any case not otherwise punishable by this Code.",
-    "new_text": "General punishment for public nuisance in any case not specifically provided for under this Sanhita.",
-    "punishment_old": "Fine up to Rs. 200",
-    "punishment_new": "Fine up to Rs. 1,000",
-    "explanation": "BNS Section 297 replaces IPC Section 290 as the omnibus sentencing clause for public nuisances not covered by specific penal provisions. The maximum fine is increased fivefold from Rs. 200 to Rs. 1,000.",
-    "tags": [
-      "public nuisance",
-      "omnibus punishment",
-      "general nuisance",
-      "fine"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 294A.",
+    "new_text": "(1) Whoever keeps any office or place for the purpose of drawing any lottery not being a State lottery or a lottery authorised by the State Government, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (2) Whoever publishes any proposal to pay any sum, or to deliver any goods, or to do or forbear from doing anything for the benefit of any person, on any event or contingency relative or applicable to the drawing of any ticket, lot, number or figure in any such lottery, shall be punished with fine which may extend to five thousand rupees.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(1) Whoever keeps any office or place for the purpose of drawing any lottery not being a State lottery or a lottery authorised by the State Government, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. … (2) Whoever publishes any proposal to pay any sum, or to deliver any goods, or to do or forbear from doing anything for the benefit of any person, on any event or contingency relative or applicable to the drawing of any ticket, lot, number or figure in any such lottery, shall be punished with fine which may extend to five thousand rupees.",
+    "explanation": "Compare the scope of this section with IPC 294A. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §297, Act 45 of 2023, p. 77",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    }
   }
 ]

@@ -49,14 +49,39 @@
       "chapter": {
         "type": "string",
         "enum": [
-          "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
-          "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI",
+          "XVII",
+          "XVIII",
+          "XIX",
+          "XX"
         ],
         "description": "BNS Chapter Roman numeral (I to XX)"
       },
       "change": {
         "type": "string",
-        "enum": ["renumbered", "modified", "merged", "split", "new", "omitted"],
+        "enum": [
+          "renumbered",
+          "modified",
+          "merged",
+          "split",
+          "new",
+          "omitted"
+        ],
         "description": "Nature of the transition from IPC to BNS"
       },
       "old_text": {
@@ -105,52 +130,152 @@
         "description": "Official Gazette citation"
       },
       "punishment": {
-        "type": ["object", "null"],
+        "type": [
+          "object",
+          "null"
+        ],
         "description": "Structured punishment metadata for BNS provision",
         "properties": {
-          "imprisonment_min_months": { "type": ["number", "null"], "minimum": 0 },
-          "imprisonment_max_months": { "type": ["number", "null"], "minimum": 0 },
-          "life_imprisonment": { "type": "boolean" },
-          "death": { "type": "boolean" },
+          "imprisonment_min_months": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "imprisonment_max_months": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "life_imprisonment": {
+            "type": "boolean"
+          },
+          "death": {
+            "type": "boolean"
+          },
           "fine": {
             "type": "string",
-            "enum": ["none", "with_fine", "fine_only", "unspecified"]
+            "enum": [
+              "none",
+              "with_fine",
+              "fine_only",
+              "unspecified"
+            ]
           },
           "rigorous": {
             "type": "string",
-            "enum": ["rigorous", "simple", "either", "unspecified"]
+            "enum": [
+              "rigorous",
+              "simple",
+              "either",
+              "unspecified"
+            ]
           },
-          "text": { "type": "string" },
+          "text": {
+            "type": "string"
+          },
           "ipc_comparison": {
-            "type": ["string", "null"],
-            "enum": ["increased", "decreased", "same", "new", "substantive", null]
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "increased",
+              "decreased",
+              "same",
+              "new",
+              "substantive",
+              null
+            ]
           },
-          "note": { "type": ["string", "null"] },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "variants": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["label", "imprisonment_min_months", "imprisonment_max_months", "life_imprisonment", "death", "fine", "rigorous", "text"],
+              "required": [
+                "label",
+                "imprisonment_min_months",
+                "imprisonment_max_months",
+                "life_imprisonment",
+                "death",
+                "fine",
+                "rigorous",
+                "text"
+              ],
               "properties": {
-                "label": { "type": "string" },
-                "imprisonment_min_months": { "type": ["number", "null"], "minimum": 0 },
-                "imprisonment_max_months": { "type": ["number", "null"], "minimum": 0 },
-                "life_imprisonment": { "type": "boolean" },
-                "death": { "type": "boolean" },
+                "label": {
+                  "type": "string"
+                },
+                "imprisonment_min_months": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "imprisonment_max_months": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "life_imprisonment": {
+                  "type": "boolean"
+                },
+                "death": {
+                  "type": "boolean"
+                },
                 "fine": {
                   "type": "string",
-                  "enum": ["none", "with_fine", "fine_only", "unspecified"]
+                  "enum": [
+                    "none",
+                    "with_fine",
+                    "fine_only",
+                    "unspecified"
+                  ]
                 },
                 "rigorous": {
                   "type": "string",
-                  "enum": ["rigorous", "simple", "either", "unspecified"]
+                  "enum": [
+                    "rigorous",
+                    "simple",
+                    "either",
+                    "unspecified"
+                  ]
                 },
-                "text": { "type": "string" },
+                "text": {
+                  "type": "string"
+                },
                 "ipc_comparison": {
-                  "type": ["string", "null"],
-                  "enum": ["increased", "decreased", "same", "new", "substantive", null]
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "increased",
+                    "decreased",
+                    "same",
+                    "new",
+                    "substantive",
+                    null
+                  ]
                 },
-                "note": { "type": ["string", "null"] }
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
               },
               "additionalProperties": false
             }
@@ -159,39 +284,114 @@
         "additionalProperties": false
       },
       "classification": {
-        "type": ["object", "null"],
+        "type": [
+          "object",
+          "null"
+        ],
         "description": "BNSS First Schedule procedural classification",
         "properties": {
-          "cognizable": { "type": ["boolean", "null"] },
-          "bailable": { "type": ["boolean", "null"] },
+          "cognizable": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "bailable": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
           "compoundable": {
-            "type": ["string", "null"],
-            "enum": ["yes", "with_permission", "no", null]
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "yes",
+              "with_permission",
+              "no",
+              null
+            ]
           },
           "triable_by": {
-            "type": ["string", "null"],
-            "enum": ["magistrate", "sessions", "any_magistrate", null]
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "magistrate",
+              "sessions",
+              "any_magistrate",
+              null
+            ]
           },
-          "source": { "type": "string" },
-          "note": { "type": ["string", "null"] },
+          "source": {
+            "type": "string"
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "variants": {
             "type": "array",
             "items": {
               "type": "object",
-              "required": ["label", "cognizable", "bailable", "compoundable", "triable_by"],
+              "required": [
+                "label",
+                "cognizable",
+                "bailable",
+                "compoundable",
+                "triable_by"
+              ],
               "properties": {
-                "label": { "type": "string" },
-                "cognizable": { "type": ["boolean", "null"] },
-                "bailable": { "type": ["boolean", "null"] },
+                "label": {
+                  "type": "string"
+                },
+                "cognizable": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "bailable": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
                 "compoundable": {
-                  "type": ["string", "null"],
-                  "enum": ["yes", "with_permission", "no", null]
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "yes",
+                    "with_permission",
+                    "no",
+                    null
+                  ]
                 },
                 "triable_by": {
-                  "type": ["string", "null"],
-                  "enum": ["magistrate", "sessions", "any_magistrate", null]
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "enum": [
+                    "magistrate",
+                    "sessions",
+                    "any_magistrate",
+                    null
+                  ]
                 },
-                "note": { "type": ["string", "null"] }
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
               },
               "additionalProperties": false
             }
@@ -200,13 +400,22 @@
         "additionalProperties": false
       },
       "related": {
-        "type": ["array", "null"],
+        "type": [
+          "array",
+          "null"
+        ],
         "description": "Related BNS, BNSS, or BSA sections",
         "items": {
           "type": "object",
-          "required": ["id", "relation", "note"],
+          "required": [
+            "id",
+            "relation",
+            "note"
+          ],
           "properties": {
-            "id": { "type": "string" },
+            "id": {
+              "type": "string"
+            },
             "relation": {
               "type": "string",
               "enum": [
@@ -219,11 +428,41 @@
                 "evidence"
               ]
             },
-            "note": { "type": "string" },
-            "reviewed": { "type": "boolean" },
-            "suggested": { "type": "boolean" }
+            "note": {
+              "type": "string"
+            },
+            "reviewed": {
+              "type": "boolean"
+            },
+            "suggested": {
+              "type": "boolean"
+            }
           },
           "additionalProperties": false
+        }
+      },
+      "audit": {
+        "type": "object",
+        "required": [
+          "gazette_page",
+          "comparison_pages"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "gazette_page": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 102
+          },
+          "comparison_pages": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 38
+            }
+          }
         }
       }
     },

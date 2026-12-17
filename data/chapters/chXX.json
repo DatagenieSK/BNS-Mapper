@@ -5,27 +5,27 @@
       "358"
     ],
     "ipc": [
-      "Omitted"
+      "None"
     ],
     "title": "Repeal and savings",
     "chapter": "XX",
-    "change": "new",
-    "old_text": "No direct equivalent; the Indian Penal Code, 1860 (Act 45 of 1860) had no self-repeal clause.",
-    "new_text": "Repeals the Indian Penal Code (45 of 1860), while saving prior operation, rights, liabilities, ongoing investigations, proceedings, and penalties.",
-    "punishment_old": "Not applicable",
-    "punishment_new": "Not applicable (Statutory repeal and savings provision)",
-    "explanation": "BNS Section 358 formally repeals the Indian Penal Code, 1860. The comprehensive savings clause ensures that offences committed prior to the commencement date remain investigable and triable under the substantive provisions of the IPC.",
-    "tags": [
-      "repeal",
-      "savings clause",
-      "transition",
-      "IPC repeal",
-      "commencement"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. No direct counterpart in the comparison table.",
+    "new_text": "(1) The Indian Penal Code is hereby repealed. (2) Notwithstanding the repeal of the Code referred to in sub-section (1), it shall not affect,— (a) the previous operation of the Code so repealed or anything duly done or suffered thereunder; or (b) any right, privilege, obligation or liability acquired, accrued or incurred under the Code so repealed; or (c) any penalty, or punishment incurred in respect of any offences committed against the Code so repealed; or (d) any investigation or remedy in respect of any such penalty, or punishment; or (e) any proceeding, investigation or remedy in respect of any such penalty or punishment as aforesaid, and any such proceeding or remedy may be instituted, continued or enforced, and any such penalty may be imposed as if that Code had not been repealed. (3) Notwithstanding such repeal, anything done or any action taken under the said Code shall be deemed to have been done or taken under the corresponding provisions of this Sanhita. (4) The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act,1897 with regard to the effect of the repeal.",
+    "punishment_old": "No direct comparison.",
+    "punishment_new": "No independent sentence under this section.",
+    "explanation": "Check the savings clauses before applying the repeal to earlier acts or pending proceedings.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §358, Act 45 of 2023, p. 102",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 102,
+      "comparison_pages": [
+        37
+      ]
+    }
   }
 ]

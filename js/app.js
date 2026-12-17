@@ -94,6 +94,8 @@ async function bootstrap() {
       ipcSections = chapterResults.flat();
     }
 
+    if (ipcSections.length !== 358) throw new Error('Incomplete BNS chapter data');
+
     if (omittedRes.ok) {
       const omittedRaw = await omittedRes.json();
       const omittedFormatted = omittedRaw.map(om => ({
@@ -114,19 +116,6 @@ async function bootstrap() {
         isOmittedIpc: true
       }));
       ipcSections = [...ipcSections, ...omittedFormatted];
-    }
-
-    // Fallback if chapter files are not yet fully available
-    if (!ipcSections || ipcSections.length === 0) {
-      const fallbackRes = await fetch('./data/sections.json');
-      if (fallbackRes.ok) {
-        const raw = await fallbackRes.json();
-        ipcSections = raw.map(s => ({
-          ...s,
-          bns: Array.isArray(s.bns) ? s.bns : [s.bns],
-          ipc: Array.isArray(s.ipc) ? s.ipc : [s.ipc]
-        }));
-      }
     }
 
     if (bnssRes.ok) bnssSections = await bnssRes.json();

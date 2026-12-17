@@ -11,10 +11,10 @@
     "chapter": "V",
     "change": "modified",
     "old_text": "A man is said to commit rape who penetrates his penis into the vagina, mouth, urethra or anus of a woman or makes her to do so; or inserts any object or body part; or manipulates any body part; or applies his mouth to the vagina, anus, or urethra, under circumstances including against her will, without her consent, with consent obtained by putting her in fear of death or hurt, or when she is under 18 years of age.",
-    "new_text": "A man is said to commit rape if he penetrates his penis into the vagina, urethra, or anus of a woman or makes her do so; or inserts any object or body part not being the penis; or manipulates any body part to cause penetration; or applies his mouth to sexual organs, without consent or under statutory disqualifications (including fear of death/hurt, false belief of marriage, intoxication, unsound mind, or woman under 18 years).",
+    "new_text": "A man is said to commit “rape” if he— (a) penetrates his penis, to any extent, into the vagina, mouth, urethra or anus of a woman or makes her to do so with him or any other person; or (b) inserts, to any extent, any object or a part of the body, not being the penis, into the vagina, the urethra or anus of a woman or makes her to do so with him or any other person; or (c) manipulates any part of the body of a woman so as to cause penetration into the vagina, urethra, anus or any part of body of such woman or makes her to do so with him or any other person; or (d) applies his mouth to the vagina, anus, urethra of a woman or makes her to do so with him or any other person, under the circumstances falling under any of the following seven descriptions:— (i) against her will; (ii) without her consent; (iii) with her consent, when her consent has been obtained by putting her or any person in whom she is interested, in fear of death or of hurt; (iv) with her consent, when the man knows that he is not her husband and that her consent is given because she believes that he is another man to whom she is or believes herself to be lawfully married; (v) with her consent when, at the time of giving such consent, by reason of unsoundness of mind or intoxication or the administration by him personally or through another of any stupefying or unwholesome substance, she is unable to understand the nature and consequences of that to which she gives consent; (vi) with or without her consent, when she is under eighteen years of age; (vii) when she is unable to communicate consent. Explanation 1. — For the purposes of this section, “vagina” shall also include labia majora. Explanation 2. — Consent means an unequivocal voluntary agreement when the woman by words, gestures or any form of verbal or non-verbal communication, communicates willingness to participate in the specific sexual act: Provided that a woman who does not physically resist to the act of penetration shall not by the reason only of that fact, be regarded as consenting to the sexual activity. Exception 1. –– A medical procedure or intervention shall not constitute rape. Exception 2. –– Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape.",
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 376.",
-    "punishment_new": "Substantive definition; punishment prescribed under BNS Section 64.",
-    "explanation": "Defines the offence of rape, retaining the expansive four-clause definition introduced post-2013 while placing Offences Against Women and Children prominently at the front of the code in Chapter V. The age of consent is maintained at 18 years.",
+    "punishment_new": "No separate sentence specified here. Check the applicable offence provision.",
+    "explanation": "Compare the scope of this section with IPC 375. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "rape",
       "sexual offences",
@@ -23,10 +23,16 @@
       "chapter v priority"
     ],
     "verified": false,
-    "source": "BNS Section 63; IPC Section 375",
+    "source": "BNS §63, Act 45 of 2023, p. 23",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 23,
+      "comparison_pages": [
+        8
+      ]
+    }
   },
   {
     "id": "bns-64",
@@ -40,10 +46,10 @@
     "chapter": "V",
     "change": "modified",
     "old_text": "Whoever commits rape shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine; aggravated categories under subsection (2) carried minimums of ten years up to natural life.",
-    "new_text": "Whoever commits rape shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine (sub-section 1); aggravated rape by police officers, public servants, armed forces, or in custody carries minimum 10 years up to natural life (sub-section 2).",
+    "new_text": "(1) Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine. (2) Whoever,— (a) being a police officer, commits rape,— (i) within the limits of the police station to which such police officer is appointed; or (ii) in the premises of any station house; or (iii) on a woman in such police officer’s custody or in the custody of a police officer subordinate to such police officer; or (b) being a public servant, commits rape on a woman in such public servant’s custody or in the custody of a public servant subordinate to such public servant; or (c) being a member of the armed forces deployed in an area by the Central Government or a State Government commits rape in such area; or (d) being on the management or on the staff of a jail, remand home or other place of custody established by or under any law for the time being in force or of a women’s or children’s institution, commits rape on any inmate of such jail, remand home, place or institution; or (e) being on the management or on the staff of a hospital, commits rape on a woman in that hospital; or (f) being a relative, guardian or teacher of, or a person in a position of trust or authority towards the woman, commits rape on such woman; or (g) commits rape during communal or sectarian violence; or (h) commits rape on a woman knowing her to be pregnant; or (i) commits rape, on a woman incapable of giving consent; or (j) being in a position of control or dominance over a woman, commits rape on such woman; or (k) commits rape on a woman suffering from mental or physical disability; or (l) while committing rape causes grievous bodily harm or maims or disfigures or endangers the life of a woman; or (m) commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine. Explanation. —For the purposes of this sub-section,— (a) “armed forces” means the naval, army and air forces and includes any member of the Armed Forces constituted under any law for the time being in force, including the paramilitary forces and any auxiliary forces that are under the control of the Central Government or the State Government; (b) “hospital” means the precincts of the hospital and includes the precincts of any institution for the reception and treatment of persons during convalescence or of persons requiring medical attention or rehabilitation; (c) “police officer” shall have the same meaning as assigned to the expression “police” under the Police Act, 1861; (d) “women’s or children’s institution” means an institution, whether called an orphanage or a home for neglected women or children or a widow’s home or an institution called by any other name, which is established and maintained for the reception and care of women or children.",
     "punishment_old": "Rigorous imprisonment not less than 10 years up to life, and fine; aggravated rape min 10 years to natural life.",
-    "punishment_new": "Rigorous imprisonment not less than 10 years up to life, and fine; aggravated rape min 10 years to natural life; fine directed to victim's medical expenses and rehabilitation.",
-    "explanation": "Provides mandatory baseline sentencing for rape and aggravated custodial rape. Specifically mandates that fines collected shall be just and reasonable to cover the victim's medical expenses and rehabilitation.",
+    "punishment_new": "(1) Whoever, except in the cases provided for in sub-section (2), commits rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine. … (2) Whoever,— (a) being a police officer, commits rape,— (i) within the limits of the police station to which such police officer is appointed; or (ii) in the premises of any station house; or (iii) on a woman in such police officer’s custody or in the custody of a police officer subordinate to such police officer; or (b) being a public servant, commits rape on a woman in such public servant’s custody or in the custody of a public servant subordinate to such public servant; or (c) being a member of the armed forces deployed in an area by the Central Government or a State Government commits rape in such area; or (d) being on the management or on the staff of a jail, remand home or other place of custody established by or under any law for the time being in force or of a women’s or children’s institution, commits rape on any inmate of such jail, remand home, place or institution; or (e) being on the management or on the staff of a hospital, commits rape on a woman in that hospital; or (f) being a relative, guardian or teacher of, or a person in a position of trust or authority towards the woman, commits rape on such woman; or (g) commits rape during communal or sectarian violence; or (h) commits rape on a woman knowing her to be pregnant; or (i) commits rape, on a woman incapable of giving consent; or (j) being in a position of control or dominance over a woman, commits rape on such woman; or (k) commits rape on a woman suffering from mental or physical disability; or (l) while committing rape causes grievous bodily harm or maims or disfigures or endangers the life of a woman; or (m) commits rape repeatedly on the same woman, shall be punished with rigorous imprisonment for a term which shall not be less than ten years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 376. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "rape punishment",
       "aggravated rape",
@@ -51,10 +57,16 @@
       "mandatory minimum"
     ],
     "verified": false,
-    "source": "BNS Section 64; IPC Section 376",
+    "source": "BNS §64, Act 45 of 2023, p. 23",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 23,
+      "comparison_pages": [
+        8
+      ]
+    }
   },
   {
     "id": "bns-65",
@@ -69,10 +81,10 @@
     "chapter": "V",
     "change": "merged",
     "old_text": "IPC Section 376(3) punished rape on a woman under 16 years with rigorous imprisonment not less than 20 years up to life; IPC Section 376AB punished rape on a woman under 12 years with rigorous imprisonment not less than 20 years up to natural life, or death.",
-    "new_text": "Sub-section (1): Whoever commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for not less than twenty years up to life (remainder of natural life) and fine. Sub-section (2): Whoever commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment not less than twenty years up to natural life, or death.",
+    "new_text": "(1) Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim. (2) Whoever, commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine or with death: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim.",
     "punishment_old": "Under 16: min 20 years to natural life; Under 12: min 20 years to natural life or death.",
-    "punishment_new": "Under 16 (65(1)): min 20 years to natural life and fine; Under 12 (65(2)): min 20 years to natural life or death, with fine payable to victim.",
-    "explanation": "Consolidates special child rape provisions (former IPC 376(3) and 376AB) into a single structured section with two severity tiers. Retains capital punishment for rape of girls under twelve years of age.",
+    "punishment_new": "(1) Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim. … (2) Whoever, commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine or with death: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim.",
+    "explanation": "Compare the scope of this section with IPC 376, 376AB. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "child rape",
       "minor victim",
@@ -81,10 +93,16 @@
       "mandatory minimum"
     ],
     "verified": false,
-    "source": "BNS Section 65; IPC Sections 376(3), 376AB",
+    "source": "BNS §65, Act 45 of 2023, p. 25",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        8
+      ]
+    }
   },
   {
     "id": "bns-66",
@@ -98,10 +116,10 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever commits an offence punishable under section 376 and in the course of such commission inflicts an injury which causes the death of the woman or causes the woman to be in a persistent vegetative state, shall be punished with rigorous imprisonment not less than twenty years up to natural life, or with death.",
-    "new_text": "Whoever commits an offence punishable under sub-section (1) or (2) of section 64 and in the course of such commission inflicts an injury which causes the death of the woman or causes her to be in a persistent vegetative state, shall be punished with rigorous imprisonment for not less than twenty years up to natural life, or with death.",
+    "new_text": "Whoever, commits an offence punishable under sub-section (1) or sub-section (2) of section 64 and in the course of such commission inflicts an injury which causes the death of the woman or causes the woman to be in a persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, or with death.",
     "punishment_old": "Rigorous imprisonment not less than 20 years up to natural life, or with death.",
-    "punishment_new": "Rigorous imprisonment not less than 20 years up to natural life, or with death.",
-    "explanation": "Mandates life imprisonment (remainder of natural life) or the death penalty where rape results in death or a persistent vegetative state. Renumbered from IPC Section 376A without diluting penalty.",
+    "punishment_new": "Whoever, commits an offence punishable under sub-section (1) or sub-section (2) of section 64 and in the course of such commission inflicts an injury which causes the death of the woman or causes the woman to be in a persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, or with death.",
+    "explanation": "Compare the scope of this section with IPC 376A. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "fatal injury",
       "vegetative state",
@@ -109,10 +127,16 @@
       "aggravated offence"
     ],
     "verified": false,
-    "source": "BNS Section 66; IPC Section 376A",
+    "source": "BNS §66, Act 45 of 2023, p. 25",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        8
+      ]
+    }
   },
   {
     "id": "bns-67",
@@ -126,20 +150,26 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever has sexual intercourse with his own wife, who is living separately from him under a decree of separation or under any custom or usage, without her consent, shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine.",
-    "new_text": "Whoever has sexual intercourse with his own wife, who is living separately from him under a decree of separation or under any custom or usage, without her consent, shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine.",
+    "new_text": "Whoever has sexual intercourse with his own wife, who is living separately, whether under a decree of separation or otherwise, without her consent, shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine. Explanation.— In this section, “sexual intercourse” shall mean any of the acts mentioned in clauses (a) to (d) of section 63.",
     "punishment_old": "Imprisonment not less than 2 years but which may extend to 7 years, and fine.",
-    "punishment_new": "Imprisonment not less than 2 years but which may extend to 7 years, and fine.",
-    "explanation": "Punishes non-consensual sexual intercourse by a husband upon his separated wife during a decree of separation or customary separation. Renumbered from IPC Section 376B.",
+    "punishment_new": "Whoever has sexual intercourse with his own wife, who is living separately, whether under a decree of separation or otherwise, without her consent, shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 376B. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "marital separation",
       "non-consensual intercourse",
       "spousal protection"
     ],
     "verified": false,
-    "source": "BNS Section 67; IPC Section 376B",
+    "source": "BNS §67, Act 45 of 2023, p. 25",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-68",
@@ -153,9 +183,9 @@
     "chapter": "V",
     "change": "modified",
     "old_text": "Whoever, being in a position of authority or in a fiduciary relationship, or being a public servant, or superintendent or manager of a jail, remand home or women's or children's institution, or hospital, abuses such authority or position to induce or seduce any woman to have sexual intercourse, shall be punished.",
-    "new_text": "Whoever, being in a position of authority or in a fiduciary relationship, or being a public servant, or superintendent or manager of a jail, remand home or other place of custody, or hospital, abuses such authority or position to induce or seduce any woman in his custody or care to have sexual intercourse (not amounting to rape), shall be punished with rigorous imprisonment.",
+    "new_text": "Whoever, being— (a) in a position of authority or in a fiduciary relationship; or (b) a public servant; or (c) superintendent or manager of a jail, remand home or other place of custody established by or under any law for the time being in force, or a women’s or children’s institution; or (d) on the management of a hospital or being on the staff of a hospital, abuses such position or fiduciary relationship to induce or seduce any woman either in his custody or under his charge or present in the premises to have sexual intercourse with him, such sexual intercourse not amounting to the offence of rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than five years, but which may extend to ten years, and shall also be liable to fine. Explanation 1. — In this section, “sexual intercourse” shall mean any of the acts mentioned in clauses (a) to (d) of section 63. Explanation 2. — For the purposes of this section, Explanation 1 to section 63 shall also be applicable. Explanation 3. — “Superintendent”, in relation to a jail, remand home or other place of custody or a women’s or children’s institution, includes a person holding any other office in such jail, remand home, place or institution by virtue of which such person can exercise any authority or control over its inmates. Explanation 4. — The expressions “hospital” and “women’s or children’s institution” shall respectively have the same meanings as in clauses (b) and (d) of the Explanation to sub-section (2) of section 64.",
     "punishment_old": "Rigorous imprisonment not less than 5 years but which may extend to 10 years, and fine.",
-    "punishment_new": "Rigorous imprisonment not less than 5 years but which may extend to 10 years, and fine.",
+    "punishment_new": "Whoever, being— (a) in a position of authority or in a fiduciary relationship; or (b) a public servant; or (c) superintendent or manager of a jail, remand home or other place of custody established by or under any law for the time being in force, or a women’s or children’s institution; or (d) on the management of a hospital or being on the staff of a hospital, abuses such position or fiduciary relationship to induce or seduce any woman either in his custody or under his charge or present in the premises to have sexual intercourse with him, such sexual intercourse not amounting to the offence of rape, shall be punished with rigorous imprisonment of either description for a term which shall not be less than five years, but which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Penalizes custodial and fiduciary sexual exploitation where consent is vitiated through official power, hierarchical domination, or institutional oversight. Renumbered from IPC Section 376C with clarified language.",
     "tags": [
       "custodial abuse",
@@ -164,10 +194,16 @@
       "authority"
     ],
     "verified": false,
-    "source": "BNS Section 68; IPC Section 376C",
+    "source": "BNS §68, Act 45 of 2023, p. 25",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-69",
@@ -177,14 +213,14 @@
     "ipc": [
       "None"
     ],
-    "title": "Sexual intercourse by employing deceitful means, etc.",
+    "title": "Sexual intercourse by employing deceitful means, etc",
     "chapter": "V",
     "change": "new",
     "old_text": "None (No standalone section in IPC; prosecuted under IPC Section 375/90 as rape under misconception of fact or under IPC Section 417 for cheating).",
-    "new_text": "Whoever, by deceitful means or by making a promise to marry a woman without any intention of fulfilling the same, and has sexual intercourse with her, such sexual intercourse not amounting to the offence of rape, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Deceitful means include the false promise of employment or promotion, or marrying after suppressing identity.",
+    "new_text": "Whoever, by deceitful means or by making promise to marry to a woman without any intention of fulfilling the same, has sexual intercourse with her, such sexual intercourse not amounting to the offence of rape, shall be punished with imprisonment of either description for a term which may extend to ten years and shall also be liable to fine. Explanation.— “deceitful means” shall include inducement for, or false promise of employment or promotion, or marrying by suppressing identity.",
     "punishment_old": "Not codified as a distinct penal offence; litigated under rape (IPC 375/376) or cheating (IPC 417).",
-    "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
-    "explanation": "A major statutory innovation in the BNS addressing false promises of marriage and deceitful identity manipulation. It separates consensual relationships founded on bad-faith promises or disguised religious/personal identity from traditional violent rape, prescribing a targeted maximum penalty of ten years.",
+    "punishment_new": "Whoever, by deceitful means or by making promise to marry to a woman without any intention of fulfilling the same, has sexual intercourse with her, such sexual intercourse not amounting to the offence of rape, shall be punished with imprisonment of either description for a term which may extend to ten years and shall also be liable to fine.",
+    "explanation": "Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "new offence",
       "deceitful means",
@@ -193,10 +229,16 @@
       "landmark change"
     ],
     "verified": false,
-    "source": "BNS Section 69 (New Provision)",
+    "source": "BNS §69, Act 45 of 2023, p. 26",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-70",
@@ -212,10 +254,10 @@
     "chapter": "V",
     "change": "merged",
     "old_text": "IPC Section 376D punished gang rape with rigorous imprisonment not less than 20 years up to natural life; IPC Section 376DA punished gang rape of girl under 16 with natural life; IPC Section 376DB punished gang rape of girl under 12 with natural life or death.",
-    "new_text": "Sub-section (1): Where a woman is raped by one or more persons acting in furtherance of a common intention, each person is deemed guilty of gang rape and punished with rigorous imprisonment not less than twenty years up to life (natural life) and fine. Sub-section (2): Where a woman under eighteen years of age is gang raped, each person shall be punished with imprisonment for life (remainder of natural life) and fine, or with death.",
+    "new_text": "(1) Where a woman is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, and with fine: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim. (2) Where a woman under eighteen years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine, or with death: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim.",
     "punishment_old": "General: min 20 years to natural life; Under 16: natural life; Under 12: natural life or death.",
-    "punishment_new": "General (70(1)): min 20 years to natural life and fine; Minor under 18 (70(2)): imprisonment for remainder of natural life and fine, or death.",
-    "explanation": "Merges disparate IPC gang rape provisions into two cohesive tiers. Significantly, Section 70(2) expands capital punishment / natural life imprisonment to cover the gang rape of any minor female under eighteen years of age (raising the threshold from 12/16 under former IPC sections).",
+    "punishment_new": "(1) Where a woman is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, and with fine: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim. … (2) Where a woman under eighteen years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine, or with death: Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim: Provided further that any fine imposed under this sub-section shall be paid to the victim.",
+    "explanation": "Compare the age threshold in subsection (2) with both IPC 376DA and 376DB. The BPR&D row lists 376DB only.",
     "tags": [
       "gang rape",
       "minor victim",
@@ -225,10 +267,16 @@
       "major reform"
     ],
     "verified": false,
-    "source": "BNS Section 70; IPC Sections 376D, 376DA, 376DB",
+    "source": "BNS §70, Act 45 of 2023, p. 26",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-71",
@@ -242,10 +290,10 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever has been previously convicted of an offence punishable under section 376, 376A, 376AB, 376D, 376DA or 376DB and is subsequently convicted of an offence punishable under any of the said sections shall be punished with imprisonment for life (remainder of natural life) or with death.",
-    "new_text": "Whoever has been previously convicted of an offence punishable under section 64, 65, 66, or 70 and is subsequently convicted of an offence punishable under any of the said sections shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, or with death.",
+    "new_text": "Whoever has been previously convicted of an offence punishable under section 64 or section 65 or section 66 or section 70 and is subsequently convicted of an offence punishable under any of the said sections shall be punished with imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, or with death.",
     "punishment_old": "Imprisonment for remainder of natural life, or death.",
-    "punishment_new": "Imprisonment for remainder of natural life, or death.",
-    "explanation": "Imposes mandatory life imprisonment (natural life) or capital punishment for habitual or recidivist offenders convicted of multiple severe sexual offences. Renumbered from IPC Section 376E.",
+    "punishment_new": "Whoever has been previously convicted of an offence punishable under section 64 or section 65 or section 66 or section 70 and is subsequently convicted of an offence punishable under any of the said sections shall be punished with imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, or with death.",
+    "explanation": "Compare the scope of this section with IPC 376E. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "repeat offender",
       "recidivism",
@@ -253,10 +301,16 @@
       "capital punishment"
     ],
     "verified": false,
-    "source": "BNS Section 71; IPC Section 376E",
+    "source": "BNS §71, Act 45 of 2023, p. 26",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-72",
@@ -266,13 +320,13 @@
     "ipc": [
       "228A"
     ],
-    "title": "Disclosure of identity of victim of certain offences, etc.",
+    "title": "Disclosure of identity of victim of certain offences, etc",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever prints or publishes the name or any matter which may make known the identity of any person against whom an offence under section 376, 376A, 376B, 376C, 376D or 376E is alleged or found to have been committed shall be punished with imprisonment up to two years and fine.",
-    "new_text": "Whoever prints or publishes the name or any matter which may make known the identity of any person against whom an offence under section 64, 65, 66, 67, 68, 69, 70 or 71 is alleged or found to have been committed shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine.",
+    "new_text": "(1) Whoever prints or publishes the name or any matter which may make known the identity of any person against whom an offence under section 64 or section 65 or section 66 or section 67 or section 68 or section 69 or section 70 or section 71 is alleged or found to have been committed (hereafter in this section referred to as the victim) shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine. (2) Nothing in sub-section (1) extends to any printing or publication of the name or any matter which may make known the identity of the victim if such printing or publication is— (a) by or under the order in writing of the officer-in-charge of the police station or the police officer making the investigation into such offence acting in good faith for the purposes of such investigation; or (b) by, or with the authorisation in writing of, the victim; or (c) where the victim is dead or a child or of unsound mind, by, or with the authorisation in writing of, the next of kin of the victim: Provided that no such authorisation shall be given by the next of kin to anybody other than the chairman or the secretary, by whatever name called, of any recognised welfare institution or organisation. Explanation.— For the purposes of this sub-section, “recognised welfare institution or organisation” means a social welfare institution or organisation recognised in this behalf by the Central Government or the State Government.",
     "punishment_old": "Imprisonment of either description up to 2 years and fine.",
-    "punishment_new": "Imprisonment of either description up to 2 years and fine.",
+    "punishment_new": "(1) Whoever prints or publishes the name or any matter which may make known the identity of any person against whom an offence under section 64 or section 65 or section 66 or section 67 or section 68 or section 69 or section 70 or section 71 is alleged or found to have been committed (hereafter in this section referred to as the victim) shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine.",
     "explanation": "Strictly prohibits disclosing the identity of victims of sexual crimes, shielding privacy and protecting dignity. Renumbered from IPC Section 228A and moved into Chapter V.",
     "tags": [
       "victim privacy",
@@ -281,10 +335,16 @@
       "confidentiality"
     ],
     "verified": false,
-    "source": "BNS Section 72; IPC Section 228A",
+    "source": "BNS §72, Act 45 of 2023, p. 26",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-73",
@@ -294,13 +354,13 @@
     "ipc": [
       "228A"
     ],
-    "title": "Printing or publishing any matter relating to court proceedings without permission",
+    "title": "Printing or publishing any matter relating to Court proceedings without permission",
     "chapter": "V",
     "change": "split",
     "old_text": "IPC Section 228A(3) penalized printing or publishing any matter in relation to in-camera judicial proceedings with respect to sexual offences without previous permission of the court.",
-    "new_text": "Whoever prints or publishes any matter in relation to any proceeding before a court with respect to an offence referred to in section 72 without previous permission of such court shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine.",
+    "new_text": "Whoever prints or publishes any matter in relation to any proceeding before a Court with respect to an offence referred to in section 72 without the previous permission of such Court shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine. Explanation.— The printing or publication of the judgment of any High Court or the Supreme Court does not amount to an offence within the meaning of this section.",
     "punishment_old": "Imprisonment up to 2 years and fine under IPC Section 228A(3).",
-    "punishment_new": "Imprisonment of either description up to 2 years and fine.",
+    "punishment_new": "Whoever prints or publishes any matter in relation to any proceeding before a Court with respect to an offence referred to in section 72 without the previous permission of such Court shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine.",
     "explanation": "Carved out from IPC Section 228A(3) into a dedicated standalone section penalizing unauthorized publication of in-camera or sensitive court proceedings relating to sexual assault cases.",
     "tags": [
       "in-camera proceedings",
@@ -309,10 +369,16 @@
       "victim privacy"
     ],
     "verified": false,
-    "source": "BNS Section 73; IPC Section 228A(3)",
+    "source": "BNS §73, Act 45 of 2023, p. 27",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-74",
@@ -328,7 +394,7 @@
     "old_text": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.",
     "new_text": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment not less than 1 year up to 5 years, and fine.",
-    "punishment_new": "Imprisonment not less than 1 year up to 5 years, and fine.",
+    "punishment_new": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.",
     "explanation": "Penalizes physical assault or criminal force targeted against a woman with intent to outrage her modesty. Renumbered from IPC Section 354.",
     "tags": [
       "outraging modesty",
@@ -336,10 +402,16 @@
       "assault on woman"
     ],
     "verified": false,
-    "source": "BNS Section 74; IPC Section 354",
+    "source": "BNS §74, Act 45 of 2023, p. 27",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-75",
@@ -353,10 +425,10 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "A man committing physical contact and advances involving unwelcome sexual overtures; demand or request for sexual favours; showing pornography against a woman's will; or making sexually coloured remarks shall be guilty of sexual harassment.",
-    "new_text": "A man committing physical contact and advances involving unwelcome and explicit sexual overtures; a demand or request for sexual favours; showing pornography against the will of a woman; or making sexually coloured remarks shall be guilty of the offence of sexual harassment.",
+    "new_text": "(1) A man committing any of the following acts:— (i) physical contact and advances involving unwelcome and explicit sexual overtures; or (ii) a demand or request for sexual favours; or (iii) showing pornography against the will of a woman; or (iv) making sexually coloured remarks, shall be guilty of the offence of sexual harassment. (2) Any man who commits the offence specified in clause (i) or clause (ii) or clause (iii) of sub-section (1) shall be punished with rigorous imprisonment for a term which may extend to three years, or with fine, or with both. (3) Any man who commits the offence specified in clause (iv) of sub-section (1) shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
     "punishment_old": "Physical contact / demand / pornography: rigorous imprisonment up to 3 years or fine or both; sexually coloured remarks: imprisonment up to 1 year or fine or both.",
-    "punishment_new": "Physical contact / demand / pornography: rigorous imprisonment up to 3 years or fine or both; sexually coloured remarks: imprisonment up to 1 year or fine or both.",
-    "explanation": "Defines and punishes the four statutory forms of sexual harassment. Retains the two sentencing categories from IPC Section 354A.",
+    "punishment_new": "(2) Any man who commits the offence specified in clause (i) or clause (ii) or clause (iii) of sub-section (1) shall be punished with rigorous imprisonment for a term which may extend to three years, or with fine, or with both. … (3) Any man who commits the offence specified in clause (iv) of sub-section (1) shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 354A. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "sexual harassment",
       "unwelcome advances",
@@ -364,10 +436,16 @@
       "verbal harassment"
     ],
     "verified": false,
-    "source": "BNS Section 75; IPC Section 354A",
+    "source": "BNS §75, Act 45 of 2023, p. 27",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-76",
@@ -381,9 +459,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Any man who assaults or uses criminal force to any woman or abets such act with the intention of disrobing or compelling her to be naked, shall be punished with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine.",
-    "new_text": "Any man who assaults or uses criminal force to any woman or abets such act with the intention of disrobing or compelling her to be naked, shall be punished with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine.",
+    "new_text": "Whoever assaults or uses criminal force to any woman or abets such act with the intention of disrobing or compelling her to be naked, shall be punished with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment not less than 3 years but which may extend to 7 years, and fine.",
-    "punishment_new": "Imprisonment not less than 3 years but which may extend to 7 years, and fine.",
+    "punishment_new": "Whoever assaults or uses criminal force to any woman or abets such act with the intention of disrobing or compelling her to be naked, shall be punished with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine.",
     "explanation": "Criminalizes acts of stripping, disrobing, or compelling a woman to be naked in public or private. Renumbered from IPC Section 354B.",
     "tags": [
       "disrobing",
@@ -392,10 +470,16 @@
       "modesty"
     ],
     "verified": false,
-    "source": "BNS Section 76; IPC Section 354B",
+    "source": "BNS §76, Act 45 of 2023, p. 27",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-77",
@@ -409,9 +493,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Any man who watches, or captures the image of a woman engaging in a private act in circumstances where she would usually expect not being observed, or disseminates such image, shall be punished.",
-    "new_text": "Any man who watches, or captures the image of a woman engaging in a private act in circumstances where she would usually expect not being observed, or disseminates such image, shall be punished.",
+    "new_text": "Whoever watches, or captures the image of a woman engaging in a private act in circumstances where she would usually have the expectation of not being observed either by the perpetrator or by any other person at the behest of the perpetrator or disseminates such image shall be punished on first conviction with imprisonment of either description for a term which shall not be less than one year, but which may extend to three years, and shall also be liable to fine, and be punished on a second or subsequent conviction, with imprisonment of either description for a term which shall not be less than three years, but which may extend to seven years, and shall also be liable to fine. Explanation 1. — For the purposes of this section, “private act” includes an act of watching carried out in a place which, in the circumstances, would reasonably be expected to provide privacy and where the victim’s genitals, posterior or breasts are exposed or covered only in underwear; or the victim is using a lavatory; or the victim is doing a sexual act that is not of a kind ordinarily done in public. Explanation 2. — Where the victim consents to the capture of the images or any act, but not to their dissemination to third persons and where such image or act is disseminated, such dissemination shall be considered an offence under this section.",
     "punishment_old": "First conviction: imprisonment 1 to 3 years and fine; second or subsequent conviction: imprisonment 3 to 7 years and fine.",
-    "punishment_new": "First conviction: imprisonment 1 to 3 years and fine; second or subsequent conviction: imprisonment 3 to 7 years and fine.",
+    "punishment_new": "Whoever watches, or captures the image of a woman engaging in a private act in circumstances where she would usually have the expectation of not being observed either by the perpetrator or by any other person at the behest of the perpetrator or disseminates such image shall be punished on first conviction with imprisonment of either description for a term which shall not be less than one year, but which may extend to three years, and shall also be liable to fine, and be punished on a second or subsequent conviction, with imprisonment of either description for a term which shall not be less than three years, but which may extend to seven years, and shall also be liable to fine.",
     "explanation": "Penalizes surreptitious recording, surveillance, or digital distribution of intimate private acts where privacy is reasonably expected. Renumbered from IPC Section 354C.",
     "tags": [
       "voyeurism",
@@ -420,10 +504,16 @@
       "intimate images"
     ],
     "verified": false,
-    "source": "BNS Section 77; IPC Section 354C",
+    "source": "BNS §77, Act 45 of 2023, p. 27",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-78",
@@ -437,9 +527,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Any man who follows a woman and contacts, or attempts to contact such woman repeatedly despite a clear indication of disinterest; or monitors the use by a woman of the internet, email or any other form of electronic communication, commits the offence of stalking.",
-    "new_text": "Any man who follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest; or monitors the use by a woman of the internet, email or any other form of electronic communication, commits the offence of stalking.",
+    "new_text": "(1) Any man who— (i) follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman; or (ii) monitors the use by a woman of the internet, e-mail or any other form of electronic communication, commits the offence of stalking: Provided that such conduct shall not amount to stalking if the man who pursued it proves that— (i) it was pursued for the purpose of preventing or detecting crime and the man accused of stalking had been entrusted with the responsibility of prevention and detection of crime by the State; or (ii) it was pursued under any law or to comply with any condition or requirement imposed by any person under any law; or (iii) in the particular circumstances such conduct was reasonable and justified. (2) Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and be punished on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
     "punishment_old": "First conviction: imprisonment up to 3 years and fine; second or subsequent conviction: imprisonment up to 5 years and fine.",
-    "punishment_new": "First conviction: imprisonment up to 3 years and fine; second or subsequent conviction: imprisonment up to 5 years and fine.",
+    "punishment_new": "(2) Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and be punished on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
     "explanation": "Covers physical following as well as cyberstalking and online surveillance of a woman despite expressed disinterest. Renumbered from IPC Section 354D.",
     "tags": [
       "stalking",
@@ -448,10 +538,16 @@
       "harassment"
     ],
     "verified": false,
-    "source": "BNS Section 78; IPC Section 354D",
+    "source": "BNS §78, Act 45 of 2023, p. 28",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-79",
@@ -461,13 +557,13 @@
     "ipc": [
       "509"
     ],
-    "title": "Word, gesture or act intended to insult the modesty of a woman",
+    "title": "Word, gesture or act intended to insult modesty of a woman",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever, intending to insult the modesty of any woman, utters any word, makes any sound or gesture, or exhibits any object, intending that such word or sound shall be heard, or that such gesture or object shall be seen, or intrudes upon the privacy of such woman, shall be punished with simple imprisonment up to three years, and with fine.",
-    "new_text": "Whoever, intending to insult the modesty of any woman, utters any words, makes any sound or gesture, or exhibits any object in any form, intending that such word or sound shall be heard, or that such gesture or object shall be seen, or intrudes upon the privacy of such woman, shall be punished with simple imprisonment for a term which may extend to three years, and also with fine.",
+    "new_text": "Whoever, intending to insult the modesty of any woman, utters any words, makes any sound or gesture, or exhibits any object in any form, intending that such word or sound shall be heard, or that such gesture or object shall be seen, by such woman, or intrudes upon the privacy of such woman, shall be punished with simple imprisonment for a term which may extend to three years, and also with fine.",
     "punishment_old": "Simple imprisonment for a term which may extend to 3 years, and with fine.",
-    "punishment_new": "Simple imprisonment for a term which may extend to 3 years, and with fine.",
+    "punishment_new": "Whoever, intending to insult the modesty of any woman, utters any words, makes any sound or gesture, or exhibits any object in any form, intending that such word or sound shall be heard, or that such gesture or object shall be seen, by such woman, or intrudes upon the privacy of such woman, shall be punished with simple imprisonment for a term which may extend to three years, and also with fine.",
     "explanation": "Penalizes verbal abuse, obscene gestures, lewd gestures, and intrusions upon privacy intended to insult female modesty. Renumbered from IPC Section 509 and moved into Chapter V.",
     "tags": [
       "insulting modesty",
@@ -476,10 +572,16 @@
       "privacy intrusion"
     ],
     "verified": false,
-    "source": "BNS Section 79; IPC Section 509",
+    "source": "BNS §79, Act 45 of 2023, p. 28",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-80",
@@ -493,10 +595,10 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage, and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death shall be called dowry death.",
-    "new_text": "Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage, and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death shall be called dowry death.",
+    "new_text": "(1) Where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry, such death shall be called “dowry death”, and such husband or relative shall be deemed to have caused her death. Explanation.— For the purposes of this sub-section, “dowry” shall have the same meaning as in section 2 of the Dowry Prohibition Act, 1961. (2) Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life.",
     "punishment_old": "Imprisonment for a term which shall not be less than 7 years but which may extend to imprisonment for life.",
-    "punishment_new": "Imprisonment for a term which shall not be less than 7 years but which may extend to imprisonment for life.",
-    "explanation": "Maintains the 7-year statutory window and cruelty presumption for dowry deaths. Renumbered from IPC Section 304B directly into Chapter V under marriage-related offences.",
+    "punishment_new": "(2) Whoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life.",
+    "explanation": "Compare the scope of this section with IPC 304B. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "dowry death",
       "marriage offences",
@@ -504,10 +606,16 @@
       "mandatory minimum"
     ],
     "verified": false,
-    "source": "BNS Section 80; IPC Section 304B",
+    "source": "BNS §80, Act 45 of 2023, p. 28",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    }
   },
   {
     "id": "bns-81",
@@ -517,13 +625,13 @@
     "ipc": [
       "493"
     ],
-    "title": "Cohabitation caused by a man deceitfully inducing a belief of lawful marriage",
+    "title": "Cohabitation caused by man deceitfully inducing belief of lawful marriage",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Every man who by deceit causes any woman who is not lawfully married to him to believe that she is lawfully married to him and to cohabit or have sexual intercourse with him in that belief, shall be punished with imprisonment up to ten years, and shall also be liable to fine.",
     "new_text": "Every man who by deceit causes any woman who is not lawfully married to him to believe that she is lawfully married to him and to cohabit or have sexual intercourse with him in that belief, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
-    "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
+    "punishment_new": "Every man who by deceit causes any woman who is not lawfully married to him to believe that she is lawfully married to him and to cohabit or have sexual intercourse with him in that belief, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Penalizes deceitfully misleading a woman into believing she is legally married so as to induce cohabitation or sexual relations. Renumbered from IPC Section 493.",
     "tags": [
       "mock marriage",
@@ -531,10 +639,16 @@
       "cohabitation deceit"
     ],
     "verified": false,
-    "source": "BNS Section 81; IPC Section 493",
+    "source": "BNS §81, Act 45 of 2023, p. 28",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-82",
@@ -549,9 +663,9 @@
     "chapter": "V",
     "change": "merged",
     "old_text": "IPC Section 494 punished bigamy with imprisonment up to 7 years and fine; IPC Section 495 punished bigamy with concealment of former marriage with imprisonment up to 10 years and fine.",
-    "new_text": "Sub-section (1): Whoever marries having a husband or wife living, where such marriage is void by reason of taking place during the life of such spouse, shall be punished with imprisonment up to seven years and fine. Sub-section (2): Whoever commits the offence under sub-section (1) having concealed from the person with whom subsequent marriage is contracted the fact of the former marriage, shall be punished with imprisonment up to ten years and fine.",
+    "new_text": "(1) Whoever, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. Exception.— This sub-section does not extend to any person whose marriage with such husband or wife has been declared void by a Court of competent jurisdiction, nor to any person who contracts a marriage during the life of a former husband or wife, if such husband or wife, at the time of the subsequent marriage, shall have been continually absent from such person for the space of seven years, and shall not have been heard of by such person as being alive within that time provided the person contracting such subsequent marriage shall, before such marriage takes place, inform the person with whom such marriage is contracted of the real state of facts so far as the same are within his or her knowledge. (2) Whoever commits the offence under sub-section (1) having concealed from the person with whom the subsequent marriage is contracted, the fact of the former marriage, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Standard bigamy (IPC 494): up to 7 years and fine; with concealment (IPC 495): up to 10 years and fine.",
-    "punishment_new": "Standard bigamy (82(1)): imprisonment up to 7 years and fine; with concealment (82(2)): imprisonment up to 10 years and fine.",
+    "punishment_new": "(1) Whoever, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. … (2) Whoever commits the offence under sub-section (1) having concealed from the person with whom the subsequent marriage is contracted, the fact of the former marriage, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Merges IPC Sections 494 and 495 into a single cohesive bigamy section with two subsections distinguishing open bigamous remarriage from fraudulent bigamy involving concealment.",
     "tags": [
       "bigamy",
@@ -560,10 +674,16 @@
       "monogamy"
     ],
     "verified": false,
-    "source": "BNS Section 82; IPC Sections 494, 495",
+    "source": "BNS §82, Act 45 of 2023, p. 28",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-83",
@@ -579,7 +699,7 @@
     "old_text": "Whoever, dishonestly or with a fraudulent intention, goes through the ceremony of being married, knowing that he is not thereby lawfully married, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "new_text": "Whoever, dishonestly or with a fraudulent intention, goes through the ceremony of being married, knowing that he is not thereby lawfully married, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment of either description up to 7 years, and fine.",
-    "punishment_new": "Imprisonment of either description up to 7 years, and fine.",
+    "punishment_new": "Whoever, dishonestly or with a fraudulent intention, goes through the ceremony of being married, knowing that he is not thereby lawfully married, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "explanation": "Penalizes mock, bogus, or legally invalid marriage ceremonies performed dishonestly with fraudulent intent. Renumbered from IPC Section 496.",
     "tags": [
       "fraudulent marriage",
@@ -587,10 +707,16 @@
       "matrimonial fraud"
     ],
     "verified": false,
-    "source": "BNS Section 83; IPC Section 496",
+    "source": "BNS §83, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-84",
@@ -604,9 +730,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever takes or entices away any woman who is and whom he knows or has reason to believe to be the wife of any other man, from that man, or from any person having the care of her on behalf of that man, with intent that she may have illicit intercourse with any person, or conceals or detains with that intent any such woman, shall be punished.",
-    "new_text": "Whoever takes or entices away any woman who is and whom he knows or has reason to believe to be the wife of any other man, with intent that she may have illicit intercourse with any person, or conceals or detains with that intent any such woman, shall be punished with imprisonment up to two years, or with fine, or with both.",
+    "new_text": "Whoever takes or entices away any woman who is and whom he knows or has reason to believe to be the wife of any other man, with intent that she may have illicit intercourse with any person, or conceals or detains with that intent any such woman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
-    "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
+    "punishment_new": "Whoever takes or entices away any woman who is and whom he knows or has reason to believe to be the wife of any other man, with intent that she may have illicit intercourse with any person, or conceals or detains with that intent any such woman, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Penalizes enticing, abducting, or detaining a married woman for the purpose of illicit intercourse. Renumbered from IPC Section 498.",
     "tags": [
       "enticement",
@@ -614,10 +740,16 @@
       "illicit intercourse"
     ],
     "verified": false,
-    "source": "BNS Section 84; IPC Section 498",
+    "source": "BNS §84, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-85",
@@ -633,7 +765,7 @@
     "old_text": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine (with definition of cruelty embedded in the explanation).",
     "new_text": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.",
     "punishment_old": "Imprisonment for a term which may extend to 3 years and fine.",
-    "punishment_new": "Imprisonment for a term which may extend to 3 years and fine.",
+    "punishment_new": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.",
     "explanation": "Preserves the criminal sanction against matrimonial cruelty by a husband or his relatives. In the BNS, the substantive offence is codified in Section 85, while the definition of cruelty is split into dedicated Section 86.",
     "tags": [
       "matrimonial cruelty",
@@ -642,10 +774,16 @@
       "dowry harassment"
     ],
     "verified": false,
-    "source": "BNS Section 85; IPC Section 498A",
+    "source": "BNS §85, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-86",
@@ -659,9 +797,9 @@
     "chapter": "V",
     "change": "split",
     "old_text": "In IPC Section 498A, cruelty was defined in an appended Explanation covering wilful conduct likely to drive the woman to commit suicide or cause grave injury, or harassment to coerce unlawful property demands.",
-    "new_text": "For the purposes of section 85, cruelty means: (a) any wilful conduct which is of such a nature as is likely to drive the woman to commit suicide or to cause grave injury or danger to life, limb or health (whether mental or physical); or (b) harassment of the woman where such harassment is with a view to coercing her or any person related to her to meet any unlawful demand for any property or valuable security.",
+    "new_text": "For the purposes of section 85, “cruelty” means— (a) any wilful conduct which is of such a nature as is likely to drive the woman to commit suicide or to cause grave injury or danger to life, limb or health (whether mental or physical) of the woman; or (b) harassment of the woman where such harassment is with a view to coercing her or any person related to her to meet any unlawful demand for any property or valuable security or is on account of failure by her or any person related to her to meet such demand.",
     "punishment_old": "Definition clause forming part of IPC Section 498A.",
-    "punishment_new": "Definitional provision governing Section 85.",
+    "punishment_new": "No separate sentence specified here. Check the applicable offence provision.",
     "explanation": "Elevates the Explanation clause of former IPC Section 498A into a dedicated statutory section defining both physical/mental cruelty and unlawful dowry coercion.",
     "tags": [
       "cruelty definition",
@@ -670,10 +808,16 @@
       "statutory definition"
     ],
     "verified": false,
-    "source": "BNS Section 86; IPC Section 498A Explanation",
+    "source": "BNS §86, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-87",
@@ -683,13 +827,13 @@
     "ipc": [
       "366"
     ],
-    "title": "Kidnapping, abducting or inducing woman to compel her marriage, etc.",
+    "title": "Kidnapping, abducting or inducing woman to compel her marriage, etc",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever kidnaps or abducts any woman with intent that she may be compelled, or knowing it to be likely that she will be compelled, to marry any person against her will, or in order that she may be forced or seduced to illicit intercourse, shall be punished with imprisonment up to ten years and fine.",
-    "new_text": "Whoever kidnaps or abducts any woman with intent that she may be compelled, or knowing it to be likely that she will be compelled, to marry any person against her will, or in order that she may be forced or seduced to illicit intercourse, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever kidnaps or abducts any woman with intent that she may be compelled, or knowing it to be likely that she will be compelled, to marry any person against her will, or in order that she may be forced or seduced to illicit intercourse, or knowing it to be likely that she will be forced or seduced to illicit intercourse, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and whoever, by means of criminal intimidation as defined in this Sanhita or of abuse of authority or any other method of compulsion, induces any woman to go from any place with intent that she may be, or knowing that it is likely that she will be, forced or seduced to illicit intercourse with another person shall also be punishable as aforesaid.",
     "punishment_old": "Imprisonment of either description up to 10 years and fine.",
-    "punishment_new": "Imprisonment of either description up to 10 years and fine.",
+    "punishment_new": "Whoever kidnaps or abducts any woman with intent that she may be compelled, or knowing it to be likely that she will be compelled, to marry any person against her will, or in order that she may be forced or seduced to illicit intercourse, or knowing it to be likely that she will be forced or seduced to illicit intercourse, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and whoever, by means of criminal intimidation as defined in this Sanhita or of abuse of authority or any other method of compulsion, induces any woman to go from any place with intent that she may be, or knowing that it is likely that she will be, forced or seduced to illicit intercourse with another person shall also be punishable as aforesaid.",
     "explanation": "Penalizes kidnapping or abduction executed to coerce a woman into involuntary marriage or forced sexual intercourse. Renumbered from IPC Section 366.",
     "tags": [
       "kidnapping",
@@ -698,10 +842,16 @@
       "coerced marriage"
     ],
     "verified": false,
-    "source": "BNS Section 87; IPC Section 366",
+    "source": "BNS §87, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-88",
@@ -715,9 +865,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever voluntarily causes a woman with child to miscarry, shall, if such miscarriage be not caused in good faith for the purpose of saving the life of the woman, be punished with imprisonment up to three years or fine or both; and if the woman be quick with child, with imprisonment up to seven years and fine.",
-    "new_text": "Whoever voluntarily causes a woman with child to miscarry, shall, if such miscarriage be not caused in good faith for the purpose of saving the life of the woman, be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both; and if the woman be quick with child, with imprisonment up to seven years, and shall also be liable to fine.",
+    "new_text": "Whoever voluntarily causes a woman with child to miscarry, shall, if such miscarriage be not caused in good faith for the purpose of saving the life of the woman, be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both; and, if the woman be quick with child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. Explanation.— A woman who causes herself to miscarry, is within the meaning of this section.",
     "punishment_old": "Imprisonment up to 3 years or fine or both; if woman is quick with child, up to 7 years and fine.",
-    "punishment_new": "Imprisonment up to 3 years or fine or both; if woman is quick with child, up to 7 years and fine.",
+    "punishment_new": "Whoever voluntarily causes a woman with child to miscarry, shall, if such miscarriage be not caused in good faith for the purpose of saving the life of the woman, be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both; and, if the woman be quick with child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "explanation": "Criminalizes non-therapeutic miscarriage not performed in good faith to save the mother's life. Renumbered from IPC Section 312.",
     "tags": [
       "miscarriage",
@@ -726,10 +876,16 @@
       "medical exception"
     ],
     "verified": false,
-    "source": "BNS Section 88; IPC Section 312",
+    "source": "BNS §88, Act 45 of 2023, p. 29",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-89",
@@ -743,20 +899,26 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever commits the offence defined in the last preceding section without the consent of the woman, whether the woman is quick with child or not, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
-    "new_text": "Whoever commits the offence defined in section 88 without the consent of the woman, whether the woman is quick with child or not, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever commits the offence under section 88 without the consent of the woman, whether the woman is quick with child or not, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
-    "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine.",
-    "explanation": "Penalizes forcing or administering an abortion upon a woman without her free consent, subjecting the offender to life imprisonment. Renumbered from IPC Section 313.",
+    "punishment_new": "Whoever commits the offence under section 88 without the consent of the woman, whether the woman is quick with child or not, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 313. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "forced miscarriage",
       "without consent",
       "life imprisonment"
     ],
     "verified": false,
-    "source": "BNS Section 89; IPC Section 313",
+    "source": "BNS §89, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-90",
@@ -770,20 +932,26 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever, with intent to cause the miscarriage of a woman with child, does any act which causes the death of such woman, shall be punished with imprisonment up to ten years and fine; and if done without the consent of the woman, with imprisonment for life or up to ten years.",
-    "new_text": "Whoever, with intent to cause the miscarriage of a woman with child, does any act which causes the death of such woman, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and if the act is done without the consent of the woman, shall be punished with imprisonment for life, or with the punishment above mentioned.",
+    "new_text": "(1) Whoever, with intent to cause the miscarriage of a woman with child, does any act which causes the death of such woman, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (2) Where the act referred to in sub-section (1) is done without the consent of the woman, shall be punishable either with imprisonment for life, or with the punishment specified in said sub-section. Explanation.— It is not essential to this offence that the offender should know that the act is likely to cause death.",
     "punishment_old": "With consent: imprisonment up to 10 years and fine; without consent: imprisonment for life, or up to 10 years and fine.",
-    "punishment_new": "With consent: imprisonment up to 10 years and fine; without consent: imprisonment for life, or up to 10 years and fine.",
-    "explanation": "Imposes severe punishment when an illegal abortion causes the death of the pregnant mother, with life imprisonment mandated if performed without her consent. Renumbered from IPC Section 314.",
+    "punishment_new": "(1) Whoever, with intent to cause the miscarriage of a woman with child, does any act which causes the death of such woman, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (2) Where the act referred to in sub-section (1) is done without the consent of the woman, shall be punishable either with imprisonment for life, or with the punishment specified in said sub-section.",
+    "explanation": "Compare the scope of this section with IPC 314. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "maternal death",
       "fatal miscarriage",
       "unconsented abortion"
     ],
     "verified": false,
-    "source": "BNS Section 90; IPC Section 314",
+    "source": "BNS §90, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-91",
@@ -793,13 +961,13 @@
     "ipc": [
       "315"
     ],
-    "title": "Act done with intent to prevent child being born alive or to cause it to die after birth",
+    "title": "Act done with intent to prevent child being born alive or to cause to die after birth",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever before the birth of any child does any act with the intention of thereby preventing that child from being born alive or causing it to die after its birth, and does by such act prevent that child from being born alive, or causes it to die after its birth, shall, if such act be not caused in good faith for saving the life of the mother, be punished with imprisonment up to ten years, or fine, or both.",
     "new_text": "Whoever before the birth of any child does any act with the intention of thereby preventing that child from being born alive or causing it to die after its birth, and does by such act prevent that child from being born alive, or causes it to die after its birth, shall, if such act be not caused in good faith for the purpose of saving the life of the mother, be punished with imprisonment of either description for a term which may extend to ten years, or with fine, or with both.",
     "punishment_old": "Imprisonment of either description up to 10 years, or with fine, or with both.",
-    "punishment_new": "Imprisonment of either description up to 10 years, or with fine, or with both.",
+    "punishment_new": "Whoever before the birth of any child does any act with the intention of thereby preventing that child from being born alive or causing it to die after its birth, and does by such act prevent that child from being born alive, or causes it to die after its birth, shall, if such act be not caused in good faith for the purpose of saving the life of the mother, be punished with imprisonment of either description for a term which may extend to ten years, or with fine, or with both.",
     "explanation": "Protects unborn infants from acts intended to prevent live birth or cause neonatal death, with exceptions strictly limited to bona fide maternal lifesaving interventions. Renumbered from IPC Section 315.",
     "tags": [
       "child destruction",
@@ -808,10 +976,16 @@
       "foetal protection"
     ],
     "verified": false,
-    "source": "BNS Section 91; IPC Section 315",
+    "source": "BNS §91, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-92",
@@ -825,20 +999,26 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever does any act under such circumstances, that if he thereby caused death he would be guilty of culpable homicide, and does by such act cause the death of a quick unborn child, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
-    "new_text": "Whoever does any act under such circumstances, that if he thereby caused death he would be guilty of culpable homicide, and does by such act cause the death of a quick unborn child, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever does any act under such circumstances, that if he thereby caused death he would be guilty of culpable homicide, and does by such act cause the death of a quick unborn child, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Illustration . A, knowing that he is likely to cause the death of a pregnant woman, does an act which, if it caused the death of the woman, would amount to culpable homicide. The woman is injured, but does not die; but the death of an unborn quick child with which she is pregnant is thereby caused. A is guilty of the offence defined in this section.",
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
-    "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
-    "explanation": "Punishes acts that would amount to culpable homicide if the mother died, where the act instead terminates the life of a quick unborn foetus. Renumbered from IPC Section 316.",
+    "punishment_new": "Whoever does any act under such circumstances, that if he thereby caused death he would be guilty of culpable homicide, and does by such act cause the death of a quick unborn child, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 316. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "quick unborn child",
       "culpable homicide",
       "foeticide"
     ],
     "verified": false,
-    "source": "BNS Section 92; IPC Section 316",
+    "source": "BNS §92, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-93",
@@ -848,14 +1028,14 @@
     "ipc": [
       "317"
     ],
-    "title": "Exposure and abandonment of child under twelve years by parent or person having care of it",
+    "title": "Exposure and abandonment of child under twelve years of age, by parent or person having care of it",
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment up to seven years, or fine, or both.",
-    "new_text": "Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.",
+    "new_text": "Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Explanation.— This section is not intended to prevent the trial of the offender for murder or culpable homicide, as the case may be, if the child die in consequence of the exposure.",
     "punishment_old": "Imprisonment of either description up to 7 years, or with fine, or with both.",
-    "punishment_new": "Imprisonment of either description up to 7 years, or with fine, or with both.",
-    "explanation": "Penalizes parents or guardians who desert or expose children under twelve years of age with intent to abandon them completely. Renumbered from IPC Section 317.",
+    "punishment_new": "Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 317. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "child abandonment",
       "parental duty",
@@ -863,10 +1043,16 @@
       "child protection"
     ],
     "verified": false,
-    "source": "BNS Section 93; IPC Section 317",
+    "source": "BNS §93, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    }
   },
   {
     "id": "bns-94",
@@ -880,9 +1066,9 @@
     "chapter": "V",
     "change": "renumbered",
     "old_text": "Whoever, by secretly burying or otherwise disposing of the dead body of a child whether such child died before or after or during its birth, intentionally conceals or endeavours to conceal the birth of such child, shall be punished with imprisonment up to two years, or fine, or both.",
-    "new_text": "Whoever, by secretly burying or otherwise disposing of the dead body of a child whether such child died before or after or during its birth, intentionally conceals or endeavours to conceal the birth of such child, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+    "new_text": "Whoever, by secretly burying or otherwise disposing of the dead body of a child whether such child die before or after or during its birth, intentionally conceals or endeavours to conceal the birth of such child, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both.",
-    "punishment_new": "Imprisonment of either description up to 2 years, or with fine, or with both.",
+    "punishment_new": "Whoever, by secretly burying or otherwise disposing of the dead body of a child whether such child die before or after or during its birth, intentionally conceals or endeavours to conceal the birth of such child, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Penalizes secret disposal or burial of a deceased infant's body with the intent to hide its birth. Renumbered from IPC Section 318.",
     "tags": [
       "concealment of birth",
@@ -890,10 +1076,16 @@
       "neonatal disposal"
     ],
     "verified": false,
-    "source": "BNS Section 94; IPC Section 318",
+    "source": "BNS §94, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    }
   },
   {
     "id": "bns-95",
@@ -907,10 +1099,10 @@
     "chapter": "V",
     "change": "new",
     "old_text": "None (Under IPC, adults exploiting children were charged as abettors or under special acts like Juvenile Justice Act, with no specific penal code provision for child deployment in crime).",
-    "new_text": "Whoever hires, employs or engages any child to commit an offence shall be punished with imprisonment of either description which shall not be less than three years but which may extend to ten years, and with fine; and if the offence be committed shall also be punished with the punishment provided for that offence as if the offence has been committed by such person himself. Hiring or engaging a child for sexual exploitation or pornography is expressly covered.",
+    "new_text": "Whoever hires, employs or engages any child to commit an offence shall be punished with imprisonment of either description which shall not be less than three years but which may extend to ten years, and with fine; and if the offence be committed shall also be punished with the punishment provided for that offence as if the offence has been committed by such person himself. Explanation.— Hiring, employing, engaging or using a child for sexual exploitation or pornography is covered within the meaning of this section.",
     "punishment_old": "Not specifically codified in IPC as a standalone offence.",
-    "punishment_new": "Rigorous/simple imprisonment not less than 3 years but up to 10 years and fine; plus punishment for the substantive offence as if committed by the adult himself.",
-    "explanation": "A pioneering child protection provision introduced in the BNS directly criminalizing adults who hire, engage, or exploit children to execute crimes or engage in sexual exploitation/child pornography. The adult faces severe minimum sentences and double liability as the principal offender.",
+    "punishment_new": "Whoever hires, employs or engages any child to commit an offence shall be punished with imprisonment of either description which shall not be less than three years but which may extend to ten years, and with fine; and if the offence be committed shall also be punished with the punishment provided for that offence as if the offence has been committed by such person himself.",
+    "explanation": "Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "new offence",
       "child exploitation",
@@ -919,10 +1111,16 @@
       "landmark change"
     ],
     "verified": false,
-    "source": "BNS Section 95 (New Provision)",
+    "source": "BNS §95, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    }
   },
   {
     "id": "bns-96",
@@ -936,10 +1134,10 @@
     "chapter": "V",
     "change": "modified",
     "old_text": "Whoever, by any means whatsoever, induces any minor girl under the age of eighteen years to go from any place or to do any act with intent that such girl may be, or knowing that it is likely that she will be, forced or seduced to illicit intercourse with another person, shall be punishable with imprisonment up to ten years and fine.",
-    "new_text": "Whoever, by any means whatsoever, induces any child to go from any place or to do any act with intent that such child may be, or knowing that it is likely that such child will be, forced or seduced to illicit intercourse with another person, shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever, by any means whatsoever, induces any child to go from any place or to do any act with intent that such child may be, or knowing that it is likely that such child will be, forced or seduced to illicit intercourse with another person shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 10 years and fine.",
-    "punishment_new": "Imprisonment up to 10 years and fine.",
-    "explanation": "Modifies former IPC Section 366A by replacing gender-restricted 'minor girl' with the gender-neutral term 'child' (under eighteen years of age), providing universal protection to all minors against sexual procuration.",
+    "punishment_new": "Whoever, by any means whatsoever, induces any child to go from any place or to do any act with intent that such child may be, or knowing that it is likely that such child will be, forced or seduced to illicit intercourse with another person shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 366A. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "procuration",
       "child protection",
@@ -947,10 +1145,16 @@
       "anti-trafficking"
     ],
     "verified": false,
-    "source": "BNS Section 96; IPC Section 366A",
+    "source": "BNS §96, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    }
   },
   {
     "id": "bns-97",
@@ -958,27 +1162,28 @@
       "97"
     ],
     "ipc": [
-      "366B"
+      "369"
     ],
-    "title": "Importation of child from foreign country",
+    "title": "Kidnapping or abducting child under ten years of age with intent to steal from its person",
     "chapter": "V",
     "change": "modified",
-    "old_text": "Whoever imports into India from any country outside India any girl under the age of twenty-one years with intent that she may be, or knowing it to be likely that she will be, forced or seduced to illicit intercourse with another person, shall be punishable with imprisonment up to ten years and fine.",
-    "new_text": "Whoever imports into India from any country outside India or from the State of Jammu and Kashmir any child under the age of eighteen years with intent that such child may be, or knowing it to be likely that such child will be, forced or seduced to illicit intercourse with another person, shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine.",
-    "punishment_old": "Imprisonment up to 10 years and fine (applied to girl under 21).",
-    "punishment_new": "Imprisonment up to 10 years and fine (standardized to child under 18 years).",
-    "explanation": "Standardizes the age threshold to 'child' (under eighteen years of age) and extends gender-neutral coverage against international trafficking for sexual exploitation. Modified from IPC Section 366B.",
-    "tags": [
-      "cross-border trafficking",
-      "child import",
-      "anti-trafficking",
-      "gender neutral"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 369.",
+    "new_text": "Whoever kidnaps or abducts any child under the age of ten years with the intention of taking dishonestly any movable property from the person of such child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Up to 7 years and liability to a fine.",
+    "explanation": "The child must be under ten and the intent must be to steal from the child. Compare section 141 for importation.",
+    "tags": [],
     "verified": false,
-    "source": "BNS Section 97; IPC Section 366B",
+    "source": "BNS §97, Act 45 of 2023, p. 30",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    }
   },
   {
     "id": "bns-98",
@@ -988,13 +1193,13 @@
     "ipc": [
       "372"
     ],
-    "title": "Selling child for purposes of prostitution, etc.",
+    "title": "Selling child for purposes of prostitution, etc",
     "chapter": "V",
     "change": "modified",
     "old_text": "Whoever sells, lets to hire, or otherwise disposes of any person under the age of eighteen years with intent that such person shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, shall be punished with imprisonment up to ten years and fine.",
-    "new_text": "Whoever sells, lets to hire, or otherwise disposes of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever sells, lets to hire, or otherwise disposes of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Explanation 1. — When a female under the age of eighteen years is sold, let for hire, or otherwise disposed of to a prostitute or to any person who keeps or manages a brothel, the person so disposing of such female shall, until the contrary is proved, be presumed to have disposed of her with the intent that she shall be used for the purpose of prostitution. Explanation 2. — For the purposes of this section “illicit intercourse” means sexual intercourse between persons not united by marriage or by any union or tie which, though not amounting to a marriage, is recognised by the personal law or custom of the community to which they belong or, where they belong to different communities, of both such communities, as constituting between them a quasi -marital relation.",
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
-    "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
+    "punishment_new": "Whoever sells, lets to hire, or otherwise disposes of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "Penalizes selling or hiring children for prostitution or immoral exploitation, with statutory presumptions regarding possession. Modified from IPC Section 372 using unified 'child' nomenclature.",
     "tags": [
       "child selling",
@@ -1003,10 +1208,16 @@
       "child protection"
     ],
     "verified": false,
-    "source": "BNS Section 98; IPC Section 372",
+    "source": "BNS §98, Act 45 of 2023, p. 31",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 31,
+      "comparison_pages": [
+        11
+      ]
+    }
   },
   {
     "id": "bns-99",
@@ -1016,13 +1227,13 @@
     "ipc": [
       "373"
     ],
-    "title": "Buying child for purposes of prostitution, etc.",
+    "title": "Buying child for purposes of prostitution, etc",
     "chapter": "V",
     "change": "modified",
     "old_text": "Whoever buys, hires or otherwise obtains possession of any person under the age of eighteen years with intent that such person shall at any age be employed or used for the purpose of prostitution or illicit intercourse, shall be punished with imprisonment up to ten years and fine.",
-    "new_text": "Whoever buys, hires or otherwise obtains possession of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "new_text": "Whoever buys, hires or otherwise obtains possession of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which shall not be less than seven years but which may extend to fourteen years, and shall also be liable to fine. Explanation 1. — Any prostitute or any person keeping or managing a brothel, who buys, hires or otherwise obtains possession of a female under the age of eighteen years shall, until the contrary is proved, be presumed to have obtained possession of such female with the intent that she shall be used for the purpose of prostitution. Explanation 2. — “Illicit intercourse” has the same meaning as in section 98.",
     "punishment_old": "Imprisonment of either description up to 10 years, and fine.",
-    "punishment_new": "Imprisonment of either description up to 10 years, and fine.",
+    "punishment_new": "Whoever buys, hires or otherwise obtains possession of any child with intent that such child shall at any age be employed or used for the purpose of prostitution or illicit intercourse with any person or for any unlawful and immoral purpose, or knowing it to be likely that such child will at any age be employed or used for any such purpose, shall be punished with imprisonment of either description for a term which shall not be less than seven years but which may extend to fourteen years, and shall also be liable to fine.",
     "explanation": "Penalizes purchasing, hiring, or taking custody of any child for prostitution or unlawful sexual exploitation, maintaining strict presumptions against brothel keepers. Modified from IPC Section 373.",
     "tags": [
       "child buying",
@@ -1031,9 +1242,15 @@
       "child custody"
     ],
     "verified": false,
-    "source": "BNS Section 99; IPC Section 373",
+    "source": "BNS §99, Act 45 of 2023, p. 31",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 31,
+      "comparison_pages": [
+        11
+      ]
+    }
   }
 ]

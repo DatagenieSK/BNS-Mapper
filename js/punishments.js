@@ -61,7 +61,7 @@ export const punishmentsExplorer = {
     if (p.death) return 'Death / Life';
     if (p.life_imprisonment) return 'Life Imprisonment';
     if (typeof p.imprisonment_max_months === 'number') {
-      if (p.imprisonment_max_months === 0) return 'Community service';
+      if (p.imprisonment_max_months === 0) return p.fine === 'fine_only' ? 'Fine Only' : 'Community service';
       if (p.imprisonment_max_months < 12) return `${p.imprisonment_max_months} month${p.imprisonment_max_months === 1 ? '' : 's'}`;
       const yrs = p.imprisonment_max_months / 12;
       return `${Number.isInteger(yrs) ? yrs : yrs.toFixed(1)} year${yrs === 1 ? '' : 's'}`;
@@ -74,7 +74,7 @@ export const punishmentsExplorer = {
     if (!fine) return 'Not available';
     const map = {
       none: 'No fine',
-      with_fine: 'With fine',
+      with_fine: 'Fine may apply',
       fine_only: 'Fine only',
       unspecified: 'Unspecified'
     };

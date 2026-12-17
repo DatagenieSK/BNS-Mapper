@@ -11,9 +11,9 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Defined 'candidate' as a person nominated at any election, and 'electoral right' as the right to stand, withdraw, vote or refrain from voting.",
-    "new_text": "Defines 'candidate' as a person who has been nominated as a candidate at any election, and 'electoral right' as the right to stand, or not to stand as, or to withdraw from being, a candidate, or to vote or refrain from voting at an election.",
+    "new_text": "For the purposes of this Chapter— (a) “candidate” means a person who has been nominated as a candidate at any election; (b) “electoral right” means the right of a person to stand, or not to stand as, or to withdraw from being, a candidate or to vote or refrain from voting at an election.",
     "punishment_old": "Definitional provision (IPC Section 171A).",
-    "punishment_new": "Definitional provision (BNS Section 169).",
+    "punishment_new": "No separate sentence specified here. Check the applicable offence provision.",
     "explanation": "Provides statutory definitions for candidate and electoral right governing all election-related penal offences. Renumbered from IPC Section 171A.",
     "tags": [
       "candidate",
@@ -22,10 +22,16 @@
       "voting rights"
     ],
     "verified": false,
-    "source": "BNS Section 169; IPC Section 171A",
+    "source": "BNS §169, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-170",
@@ -39,9 +45,9 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Defined bribery as giving gratification to induce the exercise of an electoral right or accepting such gratification, with an exception for public policy declarations.",
-    "new_text": "Defines the offence of electoral bribery (giving gratification to induce voting behavior or accepting reward), preserving the carve-out for declarations of public policy or promises of public action.",
+    "new_text": "(1) Whoever— (i) gives a gratification to any person with the object of inducing him or any other person to exercise any electoral right or of rewarding any person for having exercised any such right; or (ii) accepts either for himself or for any other person any gratification as a reward for exercising any such right or for inducing or attempting to induce any other person to exercise any such right, commits the offence of bribery: Provided that a declaration of public policy or a promise of public action shall not be an offence under this section. (2) A person who offers, or agrees to give, or offers or attempts to procure, a gratification shall be deemed to give a gratification. (3) A person who obtains or agrees to accept or attempts to obtain a gratification shall be deemed to accept a gratification, and a person who accepts a gratification as a motive for doing what he does not intend to do, or as a reward for doing what he has not done, shall be deemed to have accepted the gratification as a reward.",
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171E.",
-    "punishment_new": "Substantive definition; punishment prescribed under BNS Section 173.",
+    "punishment_new": "See section 173.",
     "explanation": "Prohibits monetary or material inducements aimed at swaying voter franchise or candidate nominations. Renumbered from IPC Section 171B.",
     "tags": [
       "electoral bribery",
@@ -50,10 +56,16 @@
       "vote buying"
     ],
     "verified": false,
-    "source": "BNS Section 170; IPC Section 171B",
+    "source": "BNS §170, Act 45 of 2023, p. 50",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-171",
@@ -67,9 +79,9 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Defined undue influence as voluntarily interfering or attempting to interfere with the free exercise of any electoral right, including threats of injury or spiritual displeasure.",
-    "new_text": "Defines undue influence as voluntarily interfering or attempting to interfere with the free exercise of any electoral right, including threats of injury or divine/spiritual displeasure.",
+    "new_text": "(1) Whoever voluntarily interferes or attempts to interfere with the free exercise of any electoral right commits the offence of undue influence at an election. (2) Without prejudice to the generality of the provisions of sub-section (1), whoever— (a) threatens any candidate or voter, or any person in whom a candidate or voter is interested, with injury of any kind; or (b) induces or attempts to induce a candidate or voter to believe that he or any person in whom he is interested will become or will be rendered an object of Divine displeasure or of spiritual censure, shall be deemed to interfere with the free exercise of the electoral right of such candidate or voter, within the meaning of sub-section (1). (3) A declaration of public policy or a promise of public action or the mere exercise or a legal right without intent to interfere with an electoral right, shall not be deemed to be interference within the meaning of this section.",
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171F.",
-    "punishment_new": "Substantive definition; punishment prescribed under BNS Section 174.",
+    "punishment_new": "See section 174.",
     "explanation": "Guarantees free voter choice by criminalizing voter coercion, intimidation, social boycotts, or invoking divine displeasure. Renumbered from IPC Section 171C.",
     "tags": [
       "undue influence",
@@ -78,10 +90,16 @@
       "free franchise"
     ],
     "verified": false,
-    "source": "BNS Section 171; IPC Section 171C",
+    "source": "BNS §171, Act 45 of 2023, p. 51",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-172",
@@ -95,9 +113,9 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Defined personation as applying for a voting paper or voting in the name of any other person, whether living or dead, or applying to vote more than once.",
-    "new_text": "Whoever at an election applies for a voting paper or votes in the name of any other person, whether living, dead, or fictitious, or having voted once applies again to vote, commits personation.",
+    "new_text": "Whoever at an election applies for a voting paper on votes in the name of any other person, whether living or dead, or in a fictitious name, or who having voted once at such election applies at the same election for a voting paper in his own name, and whoever abets, procures or attempts to procure the voting by any person in any such way, commits the offence of personation at an election: Provided that nothing in this section shall apply to a person who has been authorised to vote as proxy for an elector under any law for the time being in force in so far as he votes as a proxy for such elector.",
     "punishment_old": "Substantive definition; punishment prescribed under IPC Section 171F.",
-    "punishment_new": "Substantive definition; punishment prescribed under BNS Section 174.",
+    "punishment_new": "See section 174.",
     "explanation": "Criminalizes bogus voting, impersonating deceased or absent voters, and multiple voting. Renumbered from IPC Section 171D.",
     "tags": [
       "voter personation",
@@ -106,10 +124,16 @@
       "identity fraud"
     ],
     "verified": false,
-    "source": "BNS Section 172; IPC Section 171D",
+    "source": "BNS §172, Act 45 of 2023, p. 51",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-173",
@@ -123,20 +147,26 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Punished electoral bribery with imprisonment up to 1 year, or fine, or both; bribery by treating punished with fine only.",
-    "new_text": "Whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both; bribery by treating is punished with fine only.",
+    "new_text": "Whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both: Provided that bribery by treating shall be punished with fine only. Explanation. —“Treating” means that form of bribery where the gratification consists in food, drink, entertainment, or provision.",
     "punishment_old": "Imprisonment up to 1 year, or fine, or both; treating: fine only (IPC Section 171E).",
-    "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both; treating: fine only (BNS Section 173).",
-    "explanation": "Prescribes sentencing for electoral bribery, differentiating direct bribery from petty bribery by treating (hospitality/food). Renumbered from IPC Section 171E.",
+    "punishment_new": "Whoever commits the offence of bribery shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both: Provided that bribery by treating shall be punished with fine only.",
+    "explanation": "Compare the scope of this section with IPC 171E. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "bribery punishment",
       "treating",
       "electoral corruption"
     ],
     "verified": false,
-    "source": "BNS Section 173; IPC Section 171E",
+    "source": "BNS §173, Act 45 of 2023, p. 51",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-174",
@@ -150,20 +180,26 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Punished undue influence or personation at an election with imprisonment up to 1 year, or fine, or both.",
-    "new_text": "Whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
+    "new_text": "Whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year or with fine, or with both.",
     "punishment_old": "Imprisonment up to 1 year, or fine, or both (IPC Section 171F).",
-    "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both (BNS Section 174).",
-    "explanation": "Punishes electoral intimidation and fraudulent voter impersonation with up to one year imprisonment or fine. Renumbered from IPC Section 171F.",
+    "punishment_new": "Whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 171F. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "undue influence penalty",
       "personation penalty",
       "electoral integrity"
     ],
     "verified": false,
-    "source": "BNS Section 174; IPC Section 171F",
+    "source": "BNS §174, Act 45 of 2023, p. 51",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-175",
@@ -177,9 +213,9 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Penalized publishing false statements of fact regarding the personal character or conduct of a candidate with fine.",
-    "new_text": "Whoever, with intent to affect the result of an election, makes or publishes any statement purporting to be a statement of fact which is false regarding the personal character or conduct of any candidate, shall be punished with fine.",
+    "new_text": "Whoever with intent to affect the result of an election makes or publishes any statement purporting to be a statement of fact which is false and which he either knows or believes to be false or does not believe to be true, in relation to the personal character or conduct of any candidate shall be punished with fine.",
     "punishment_old": "Fine (IPC Section 171G).",
-    "punishment_new": "Fine (BNS Section 175).",
+    "punishment_new": "Whoever with intent to affect the result of an election makes or publishes any statement purporting to be a statement of fact which is false and which he either knows or believes to be false or does not believe to be true, in relation to the personal character or conduct of any candidate shall be punished with fine.",
     "explanation": "Penalizes malicious character assassination, smears, and fabricated factual assertions directed against candidates to manipulate election outcomes. Renumbered from IPC Section 171G.",
     "tags": [
       "false statement",
@@ -188,10 +224,16 @@
       "election defamation"
     ],
     "verified": false,
-    "source": "BNS Section 175; IPC Section 171G",
+    "source": "BNS §175, Act 45 of 2023, p. 51",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-176",
@@ -205,20 +247,26 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Penalized incurring unauthorized election expenses without written candidate authority with fine up to ₹500.",
-    "new_text": "Whoever, without general or special authority in writing of a candidate, incurs or authorizes expenses on public meetings, advertisements, or circulars for promoting the election of such candidate, shall be punished with fine which may extend to five thousand rupees.",
+    "new_text": "Whoever without the general or special authority in writing of a candidate incurs or authorises expenses on account of the holding of any public meeting, or upon any advertisement, circular or publication, or in any other way whatsoever for the purpose of promoting or procuring the election of such candidate, shall be punished with fine which may extend to ten thousand rupees: Provided that if any person having incurred any such expenses not exceeding the amount of ten rupees without authority obtains within ten days from the date on which such expenses were incurred the approval in writing of the candidate, he shall be deemed to have incurred such expenses with the authority of the candidate.",
     "punishment_old": "Fine up to ₹500 (IPC Section 171H).",
-    "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 176).",
-    "explanation": "Enforces election spending transparency by penalizing unauthorized third-party political financing, increasing the maximum fine tenfold from ₹500 to ₹5,000. Renumbered from IPC Section 171H.",
+    "punishment_new": "Whoever without the general or special authority in writing of a candidate incurs or authorises expenses on account of the holding of any public meeting, or upon any advertisement, circular or publication, or in any other way whatsoever for the purpose of promoting or procuring the election of such candidate, shall be punished with fine which may extend to ten thousand rupees: Provided that if any person having incurred any such expenses not exceeding the amount of ten rupees without authority obtains within ten days from the date on which such expenses were incurred the approval in writing of the candidate, he shall be deemed to have incurred such expenses with the authority of the candidate.",
+    "explanation": "Compare the scope of this section with IPC 171H. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "unauthorized expenses",
       "campaign finance",
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 176; IPC Section 171H",
+    "source": "BNS §176, Act 45 of 2023, p. 52",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    }
   },
   {
     "id": "bns-177",
@@ -232,10 +280,10 @@
     "chapter": "IX",
     "change": "renumbered",
     "old_text": "Penalized failing to keep accounts of election expenses as legally required with fine up to ₹500.",
-    "new_text": "Whoever, being required by any law for the time being in force to keep accounts of expenses incurred at or in connection with an election, fails to keep such accounts, shall be punished with fine which may extend to five thousand rupees.",
+    "new_text": "Whoever being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine which may extend to five thousand rupees.",
     "punishment_old": "Fine up to ₹500 (IPC Section 171I).",
-    "punishment_new": "Fine which may extend to five thousand rupees (BNS Section 177).",
-    "explanation": "Penalizes candidates and agents who fail to maintain statutory campaign accounting logs, raising the maximum fine from ₹500 to ₹5,000. Renumbered from IPC Section 171I.",
+    "punishment_new": "Whoever being required by any law for the time being in force or any rule having the force of law to keep accounts of expenses incurred at or in connection with an election fails to keep such accounts shall be punished with fine which may extend to five thousand rupees.",
+    "explanation": "Compare the scope of this section with IPC 171I. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "election accounts",
       "audit failure",
@@ -243,9 +291,15 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 177; IPC Section 171I",
+    "source": "BNS §177, Act 45 of 2023, p. 52",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    }
   }
 ]

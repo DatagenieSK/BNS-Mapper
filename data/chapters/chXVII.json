@@ -12,10 +12,10 @@
     "chapter": "XVII",
     "change": "modified",
     "old_text": "Intending to take dishonestly any movable property out of possession of any person without consent, and moving that property.",
-    "new_text": "Dishonestly taking movable property without consent, with a new proviso prescribing community service for first-time petty theft under Rs. 5,000 upon restitution.",
+    "new_text": "(1) Whoever, intending to take dishonestly any movable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to commit theft. Explanation 1.—A thing so long as it is attached to the earth, not being movable property, is not the subject of theft; but it becomes capable of being the subject of theft as soon as it is severed from the earth. Explanation 2.—A moving effected by the same act which affects the severance may be a theft. Explanation 3.—A person is said to cause a thing to move by removing an obstacle which prevented it from moving or by separating it from any other thing, as well as by actually moving it. Explanation 4.—A person, who by any means causes an animal to move, is said to move that animal, and to move everything which, in consequence of the motion so caused, is moved by that animal. Explanation 5.—The consent mentioned in this section may be express or implied, and may be given either by the person in possession, or by any person having for that purpose authority either express or implied. Illustrations. (a) A cuts down a tree on Z’s ground, with the intention of dishonestly taking the tree out of Z’s possession without Z’s consent. Here, as soon as A has severed the tree in order to such taking, he has committed theft. (b) A puts a bait for dogs in his pocket, and thus induces Z’s dog to follow it. Here, if A’s intention be dishonestly to take the dog out of Z’s possession without Z’s consent. A has committed theft as soon as Z’s dog has begun to follow A. (c) A meets a bullock carrying a box of treasure. He drives the bullock in a certain direction, in order that he may dishonestly take the treasure. As soon as the bullock begins to move, A has committed theft of the treasure. (d) A being Z’s servant, and entrusted by Z with the care of Z’s plate, dishonestly runs away with the plate, without Z’s consent. A has committed theft. (e) Z, going on a journey, entrusts his plate to A, the keeper of a warehouse, till Z shall return. A carries the plate to a goldsmith and sells it. Here the plate was not in Z’s possession. It could not therefore be taken out of Z’s possession, and A has not committed theft, though he may have committed criminal breach of trust. (f) A finds a ring belonging to Z on a table in the house which Z occupies. Here the ring is in Z’s possession, and if A dishonestly removes it, A commits theft. (g) A finds a ring lying on the highroad, not in the possession of any person. A, by taking it, commits no theft, though he may commit criminal misappropriation of property. (h) A sees a ring belonging to Z lying on a table in Z’s house. Not venturing to misappropriate the ring immediately for fear of search and detection, A hides the ring in a place where it is highly improbable that it will ever be found by Z, with the intention of taking the ring from the hiding place and selling it when the loss is forgotten. Here A, at the time of first moving the ring, commits theft. (i) A delivers his watch to Z, a jeweler, to be regulated. Z carries it to his shop. A, not owing to the jeweler any debt for which the jeweler might lawfully detain the watch as a security, enters the shop openly, takes his watch by force out of Z’s hand, and carries it away. Here A, though he may have committed criminal trespass and assault, has not committed theft, in as much as what he did was not done dishonestly. (j) If A owes money to Z for repairing the watch, and if Z retains the watch lawfully as a security for the debt, and A takes the watch out of Z’s possession, with the intention of depriving Z of the property as a security for his debt, he commits theft, in as much as he takes it dishonestly. (k) Again, if A, having pawned his watch to Z, takes it out of Z’s possession without Z’s consent, not having paid what he borrowed on the watch, he commits theft, though the watch is his own property in as much as he takes it dishonestly. (l) A takes an article belonging to Z out of Z’s possession without Z’s consent, with the intention of keeping it until he obtains money from Z as a reward for its restoration. Here A takes dishonestly; A has therefore committed theft. (m) A, being on friendly terms with Z, goes into Z’s library in Z’s absence, and takes away a book without Z’s express consent for the purpose merely of reading it, and with the intention of returning it. Here, it is probable that A may have conceived that he had Z’s implied consent to use Z’s book. If this was A’s impression, A has not committed theft. (n) A asks charity from Z’s wife. She gives A money, food and clothes, which A knows to belong to Z her husband. Here it is probable that A may conceive that Z’s wife is authorised to give away alms. If this was A’s impression, A has not committed theft. (o) A is the paramour of Z’s wife. She gives a valuable property, which A knows to belong to her husband Z, and to be such property as she has no authority from Z to give. If A takes the property dishonestly, he commits theft. (p) A, in good faith, believing property belonging to Z to be A’s own property, takes that property out of Z’s possession. Here, as A does not take dishonestly, he does not commit theft. (2) Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine: Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service.",
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 3 years, or fine, or both; first-time theft under Rs. 5,000 upon return of property: community service",
-    "explanation": "BNS Section 303 consolidates IPC Section 378 (definition) and Section 379 (punishment). Significantly, it introduces community service as an alternative reformative penalty for first-time offenders who steal property valued under Rs. 5,000 upon restitution.",
+    "punishment_new": "(2) Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine: Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service.",
+    "explanation": "Check the repeat conviction rule and the separate proviso for a first conviction involving property worth less than ₹5,000. Community service requires return of the value or restoration of the property.",
     "tags": [
       "theft",
       "petty theft",
@@ -24,38 +24,15 @@
       "restitution"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §303, Act 45 of 2023, p. 78",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 36,
+      "imprisonment_max_months": 60,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "decreased",
-      "variants": [
-        {
-          "label": "303(2) General theft",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 36,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 3 years, or fine, or both"
-        },
-        {
-          "label": "303(2) Proviso: First-time < Rs. 5,000",
-          "imprisonment_min_months": 0,
-          "imprisonment_max_months": 0,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "none",
-          "rigorous": "unspecified",
-          "text": "Community service upon return/restitution of property"
-        }
-      ],
-      "text": "Imprisonment up to 3 years, or fine, or both; first-time theft under Rs. 5,000 upon return of property: community service"
+      "text": "(2) Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both and in case of second or subsequent conviction of any person under this section, he shall be punished with rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine: Provided that in cases of theft where the value of the stolen property is less than five thousand rupees, and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished with community service."
     },
     "classification": {
       "cognizable": true,
@@ -65,7 +42,13 @@
       "source": "BNSS First Schedule",
       "note": "TODO: Verify bailable/compoundable for repeat theft under 303(2) in BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 78,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-304",
@@ -79,9 +62,9 @@
     "chapter": "XVII",
     "change": "new",
     "old_text": "No specific statutory definition in IPC; prosecuted under general theft (Section 379) or hurt/robbery provisions.",
-    "new_text": "Theft is snatching if the offender suddenly, quickly, or forcibly seizes, grabs or takes away movable property from any person or possession.",
+    "new_text": "(1) Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property. (2) Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
     "punishment_old": "None (prosecuted as theft: up to 3 years)",
-    "punishment_new": "Imprisonment up to 3 years, and fine",
+    "punishment_new": "(2) Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
     "explanation": "BNS Section 304 introduces snatching as an independent codified criminal offence for the first time in Indian penal jurisprudence. It covers sudden, quick, or forcible grabbing of phones, chains, or bags, bridging the gap between simple theft and violent robbery.",
     "tags": [
       "snatching",
@@ -91,7 +74,7 @@
       "street crime"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §304, Act 45 of 2023, p. 80",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 36,
@@ -99,8 +82,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "new",
-      "text": "Imprisonment up to 3 years, and fine"
+      "text": "(2) Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -110,7 +92,13 @@
       "source": "BNSS First Schedule",
       "note": "TODO: Verify bailable/triable_by in BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-305",
@@ -120,13 +108,13 @@
     "ipc": [
       "380"
     ],
-    "title": "Theft in dwelling house, or means of transportation or place of worship, etc.",
+    "title": "Theft in a dwelling house, or means of transportation or place of worship, etc",
     "chapter": "XVII",
     "change": "modified",
     "old_text": "Theft in any building, tent or vessel used as a human dwelling or for custody of property.",
-    "new_text": "Theft in any building, tent, vessel, means of transport, or place of worship used as a dwelling or for custody of property.",
+    "new_text": "Whoever commits theft— (a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 7 years, and fine",
-    "punishment_new": "Imprisonment up to 7 years, and fine",
+    "punishment_new": "Whoever commits theft— (a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "explanation": "BNS Section 305 replaces IPC Section 380, explicitly widening the scope to include theft inside any 'means of transport' (trains, buses, aircraft) and 'place of worship' alongside residential buildings, tents, and vessels.",
     "tags": [
       "aggravated theft",
@@ -135,7 +123,7 @@
       "place of worship"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §305, Act 45 of 2023, p. 80",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 84,
@@ -143,8 +131,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 7 years, and fine"
+      "text": "Whoever commits theft— (a) in any building, tent or vessel used as a human dwelling or used for the custody of property; or (b) of any means of transport used for the transport of goods or passengers; or (c) of any article or goods from any means of transport used for the transport of goods or passengers; or (d) of idol or icon in any place of worship; or (e) of any property of the Government or of a local authority, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -153,7 +140,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-306",
@@ -167,10 +160,10 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Theft committed by a clerk or servant of property belonging to or in the possession of their master or employer.",
-    "new_text": "Theft committed by any clerk, employee or servant of property in possession of master or employer.",
+    "new_text": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment up to 7 years, and fine",
-    "punishment_new": "Imprisonment up to 7 years, and fine",
-    "explanation": "BNS Section 306 corresponds directly to IPC Section 381 punishing aggravated theft committed in breach of domestic or workplace fiduciary trust. It carries rigorous imprisonment up to 7 years and fine.",
+    "punishment_new": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 381. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "servant theft",
       "clerk theft",
@@ -178,7 +171,7 @@
       "fiduciary breach"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §306, Act 45 of 2023, p. 80",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 84,
@@ -186,8 +179,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 7 years, and fine"
+      "text": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -196,7 +188,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-307",
@@ -210,10 +208,10 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Theft having made preparation for causing death, hurt, or restraint, or fear thereof, in order to commit theft or escape.",
-    "new_text": "Theft after making preparation for causing death, hurt, or restraint to commit theft or effect escape.",
+    "new_text": "Whoever commits theft, having made preparation for causing death, or hurt, or restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing of such theft, or in order to the effecting of his escape after the committing of such theft, or in order to the retaining of property taken by such theft, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. Illustrations. (a) A commits theft on property in Z’s possession; and while committing this theft, he has a loaded pistol under his garment, having provided this pistol for the purpose of hurting Z in case Z should resist. A has committed the offence defined in this section. (b) A picks Z’s pocket, having posted several of his companions near him, in order that they may restrain Z, if Z should perceive what is passing and should resist, or should attempt to apprehend A. A has committed the offence defined in this section.",
     "punishment_old": "Rigorous imprisonment up to 10 years, and fine",
-    "punishment_new": "Rigorous imprisonment up to 10 years, and fine",
-    "explanation": "BNS Section 307 replaces IPC Section 382 penalizing theft accompanied by lethal or violent preparations. An offender carrying weapons or stun implements while committing theft incurs severe liability up to 10 years rigorous imprisonment.",
+    "punishment_new": "Whoever commits theft, having made preparation for causing death, or hurt, or restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing of such theft, or in order to the effecting of his escape after the committing of such theft, or in order to the retaining of property taken by such theft, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 382. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "armed theft",
       "theft preparation",
@@ -221,7 +219,7 @@
       "restraint"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §307, Act 45 of 2023, p. 80",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -229,8 +227,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "text": "Rigorous imprisonment up to 10 years, and fine"
+      "text": "Whoever commits theft, having made preparation for causing death, or hurt, or restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing of such theft, or in order to the effecting of his escape after the committing of such theft, or in order to the retaining of property taken by such theft, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -239,7 +236,13 @@
       "triable_by": "magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-308",
@@ -250,8 +253,8 @@
       "383",
       "384",
       "385",
-      "386",
       "387",
+      "386",
       "388",
       "389"
     ],
@@ -259,10 +262,10 @@
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Defined in Section 383; punishments graded across Sections 384 to 389 depending on fear of death, grievous hurt, or accusation.",
-    "new_text": "Consolidates extortion definition and sentencing tiers, punishing putting a person in fear of injury to dishonestly induce delivery of property.",
+    "new_text": "(1) Whoever intentionally puts any person in fear of any injury to that person, or to any other, and thereby dishonestly induces the person so put in fear to deliver to any person any property, or valuable security or anything signed or sealed which may be converted into a valuable security, commits extortion. Illustrations. (a) A threatens to publish a defamatory libel concerning Z unless Z gives him money. He thus induces Z to give him money. A has committed extortion. (b) A threatens Z that he will keep Z’s child in wrongful confinement, unless Z will sign and deliver to A a promissory note binding Z to pay certain monies to A. Z signs and delivers the note. A has committed extortion. (c) A threatens to send club-men to plough up Z’s field unless Z will sign and deliver to B a bond binding Z under a penalty to deliver certain produce to B, and thereby induces Z to sign and deliver the bond. A has committed extortion. (d) A, by putting Z in fear of grievous hurt, dishonestly induces Z to sign or affix his seal to a blank paper and deliver it to A. Z signs and delivers the paper to A. Here, as the paper so signed may be converted into a valuable security. A has committed extortion. (e) A threatens Z by sending a message through an electronic device that “Your child is in my possession, and will be put to death unless you send me one lakh rupees.” A thus induces Z to give him money. A has committed extortion. (2) Whoever commits extortion shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. (3) Whoever, in order to the committing of extortion, puts any person in fear, or attempts to put any person in fear, of any injury, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (4) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (5) Whoever commits extortion by putting any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (6) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of an accusation, against that person or any other, of having committed, or attempted to commit, an offence punishable with death or with imprisonment for life, or with imprisonment for a term which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (7) Whoever commits extortion by putting any person in fear of an accusation against that person or any other, of having committed or attempted to commit any offence punishable with death, or with imprisonment for life, or with imprisonment for a term which may extend to ten years, or of having attempted to induce any other person to commit such offence, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Basic: up to 3 years; aggravated (fear of death/grievous hurt): up to 10 years or imprisonment for life",
-    "punishment_new": "Basic: up to 7 years, or fine, or both; aggravated: up to 10 years or life imprisonment and fine",
-    "explanation": "BNS Section 308 consolidates IPC Sections 383 through 389 into a unified extortion framework. The basic penalty for extortion has been elevated from 3 years to up to 7 years, while preserving higher sentencing tiers for threats of death or heinous accusations.",
+    "punishment_new": "(2) Whoever commits extortion shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. (3) Whoever, in order to the committing of extortion, puts any person in fear, or attempts to put any person in fear, of any injury, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (4) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (5) Whoever commits extortion by putting any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (6) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of an accusation, against that person or any other, of having committed, or attempted to commit, an offence punishable with death or with imprisonment for life, or with imprisonment for a term which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (7) Whoever commits extortion by putting any person in fear of an accusation against that person or any other, of having committed or attempted to commit any offence punishable with death, or with imprisonment for life, or with imprisonment for a term which may extend to ten years, or of having attempted to induce any other person to commit such offence, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Life imprisonment in the accusation clauses describes the offence threatened. The extortion penalties are separate.",
     "tags": [
       "extortion",
       "blackmail",
@@ -271,38 +274,15 @@
       "property offence"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §308, Act 45 of 2023, p. 80",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
-      "life_imprisonment": true,
+      "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "variants": [
-        {
-          "label": "308(2) Basic extortion",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 84,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 7 years, or fine, or both"
-        },
-        {
-          "label": "308(5)-(7) Aggravated extortion",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": true,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Up to 10 years or life imprisonment, and fine"
-        }
-      ],
-      "text": "Basic: up to 7 years, or fine, or both; aggravated: up to 10 years or life imprisonment and fine"
+      "text": "(2) Whoever commits extortion shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. (3) Whoever, in order to the committing of extortion, puts any person in fear, or attempts to put any person in fear, of any injury, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (4) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (5) Whoever commits extortion by putting any person in fear of death or of grievous hurt to that person or to any other, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (6) Whoever, in order to the committing of extortion, puts or attempts to put any person in fear of an accusation, against that person or any other, of having committed, or attempted to commit, an offence punishable with death or with imprisonment for life, or with imprisonment for a term which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (7) Whoever commits extortion by putting any person in fear of an accusation against that person or any other, of having committed or attempted to commit any offence punishable with death, or with imprisonment for life, or with imprisonment for a term which may extend to ten years, or of having attempted to induce any other person to commit such offence, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -312,7 +292,13 @@
       "source": "BNSS First Schedule",
       "note": "TODO: Verify triable_by across 308 sub-sections in BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    }
   },
   {
     "id": "bns-309",
@@ -329,9 +315,9 @@
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Robbery defined in Section 390; punishments graded in Sections 392, 393 (attempt), and 394 (voluntarily causing hurt in robbery).",
-    "new_text": "Consolidates robbery definition and punishments: theft or extortion converted into robbery by causing or attempting death, hurt, or wrongful restraint.",
+    "new_text": "(1) In all robbery there is either theft or extortion. (2) Theft is robbery if, in order to the committing of the theft, or in committing the theft, or in carrying away or attempting to carry away property obtained by the theft, the offender, for that end voluntarily causes or attempts to cause to any person death or hurt or wrongful restraint, or fear of instant death or of instant hurt, or of instant wrongful restraint. (3) Extortion is robbery if the offender, at the time of committing the extortion, is in the presence of the person put in fear, and commits the extortion by putting that person in fear of instant death, of instant hurt, or of instant wrongful restraint to that person or to some other person, and, by so putting in fear, induces the person so put in fear then and there to deliver up the thing extorted. Explanation .—The offender is said to be present if he is sufficiently near to put the other person in fear of instant death, of instant hurt, or of instant wrongful restraint. Illustrations. (a) A holds Z down, and fraudulently takes Z’s money and jewels from Z’s clothes, without Z’s consent. Here A has committed theft, and, in order to the committing of that theft, has voluntarily caused wrongful restraint to Z. A has therefore committed robbery. (b) A meets Z on the high road, shows a pistol, and demands Z’s purse. Z, in consequence, surrenders his purse. Here A has extorted the purse from Z by putting him in fear of instant hurt, and being at the time of committing the extortion in his presence. A has therefore committed robbery. (c) A meets Z and Z’s child on the high road. A takes the child, and threatens to fling it down a precipice, unless Z delivers his purse. Z, in consequence, delivers his purse. Here A has extorted the purse from Z, by causing Z to be in fear of instant hurt to the child who is there present. A has therefore committed robbery on Z. (d) A obtains property from Z by saying—“Your child is in the hands of my gang, and will be put to death unless you send us ten thousand rupees”. This is extortion, and punishable as such; but it is not robbery, unless Z is put in fear of the instant death of his child. (4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years. (5) Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. (6) If any person, in committing or in attempting to commit robbery, voluntarily causes hurt, such person, and any other person jointly concerned in committing or attempting to commit such robbery, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
     "punishment_old": "Rigorous imprisonment up to 10 years (highway: 14 years); voluntarily causing hurt: life or RI up to 10 years",
-    "punishment_new": "Rigorous imprisonment up to 10 years and fine (highway sunset-to-sunrise: up to 14 years); causing hurt: up to life or 10 years",
+    "punishment_new": "(4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years. (5) Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. (6) If any person, in committing or in attempting to commit robbery, voluntarily causes hurt, such person, and any other person jointly concerned in committing or attempting to commit such robbery, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
     "explanation": "BNS Section 309 merges IPC Section 390 (definition of robbery) with penal clauses 392, 393, and 394. Robbery arises when theft or extortion involves causing or attempting death, hurt, or wrongful restraint.",
     "tags": [
       "robbery",
@@ -340,7 +326,7 @@
       "violent crime"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §309, Act 45 of 2023, p. 81",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 168,
@@ -348,40 +334,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "variants": [
-        {
-          "label": "309(4) Robbery",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "rigorous",
-          "text": "Rigorous imprisonment up to 10 years, and fine"
-        },
-        {
-          "label": "309(4) Highway between sunset & sunrise",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 168,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "rigorous",
-          "text": "Rigorous imprisonment up to 14 years, and fine"
-        },
-        {
-          "label": "309(6) Causing hurt in robbery",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": true,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "rigorous",
-          "text": "Imprisonment for life, or RI up to 10 years, and fine"
-        }
-      ],
-      "text": "Rigorous imprisonment up to 10 years and fine (highway sunset-to-sunrise: up to 14 years); causing hurt: up to life or 10 years"
+      "text": "(4) Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine; and, if the robbery be committed on the highway between sunset and sunrise, the imprisonment may be extended to fourteen years. (5) Whoever attempts to commit robbery shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. (6) If any person, in committing or in attempting to commit robbery, voluntarily causes hurt, such person, and any other person jointly concerned in committing or attempting to commit such robbery, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": true,
@@ -390,7 +343,14 @@
       "triable_by": "magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 81,
+      "comparison_pages": [
+        30,
+        31
+      ]
+    }
   },
   {
     "id": "bns-310",
@@ -400,24 +360,22 @@
     "ipc": [
       "391",
       "395",
-      "396"
+      "396",
+      "399",
+      "402",
+      "400"
     ],
     "title": "Dacoity",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Defined in Section 391 (5 or more persons committing robbery); punished under Section 395 and Section 396 (dacoity with murder).",
-    "new_text": "Consolidates definition and penalties for dacoity by five or more persons, including capital punishment where murder is committed during dacoity.",
-    "punishment_old": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death, life, or RI up to 10 years",
-    "punishment_new": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death or imprisonment for life, and fine",
-    "explanation": "BNS Section 310 unifies IPC Sections 391, 395, and 396 into a cohesive dacoity provision. Committing robbery jointly by five or more persons constitutes dacoity, and where any member commits murder in commission thereof, every participant is liable to capital punishment or life imprisonment.",
-    "tags": [
-      "dacoity",
-      "gang robbery",
-      "dacoity with murder",
-      "organized crime"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 391, 395, 396, 399, 402, 400.",
+    "new_text": "(1) When five or more persons conjointly commit or attempt to commit a robbery, or where the whole number of persons conjointly committing or attempting to commit a robbery, and persons present and aiding such commission or attempt, amount to five or more, every person so committing, attempting or aiding, is said to commit dacoity. (2) Whoever commits dacoity shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. (3) If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine. (4) Whoever makes any preparation for committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. (5) Whoever is one of five or more persons assembled for the purpose of committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. (6) Whoever belongs to a gang of persons associated for the purpose of habitually committing dacoity, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(2) Whoever commits dacoity shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (3) If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine. … (4) Whoever makes any preparation for committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (5) Whoever is one of five or more persons assembled for the purpose of committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. … (6) Whoever belongs to a gang of persons associated for the purpose of habitually committing dacoity, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 391, 395, 396, 399, 402, 400. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §310, Act 45 of 2023, p. 82",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -425,39 +383,16 @@
       "death": true,
       "fine": "with_fine",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "variants": [
-        {
-          "label": "310(2) Dacoity",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": true,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "rigorous",
-          "text": "Imprisonment for life, or RI up to 10 years, and fine"
-        },
-        {
-          "label": "310(3) Dacoity with murder",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": null,
-          "life_imprisonment": true,
-          "death": true,
-          "fine": "with_fine",
-          "rigorous": "rigorous",
-          "text": "Death, or imprisonment for life, or RI >= 10 years, and fine"
-        }
-      ],
-      "text": "Imprisonment for life or RI up to 10 years, and fine; dacoity with murder: death or imprisonment for life, and fine"
+      "text": "(2) Whoever commits dacoity shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (3) If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine. … (4) Whoever makes any preparation for committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (5) Whoever is one of five or more persons assembled for the purpose of committing dacoity, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. … (6) Whoever belongs to a gang of persons associated for the purpose of habitually committing dacoity, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "sessions",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-311",
@@ -467,14 +402,14 @@
     "ipc": [
       "397"
     ],
-    "title": "Robbery or dacoity, with attempt to cause death or grievous hurt",
+    "title": "Robbery, or dacoity, with attempt to cause death or grievous hurt",
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Using any deadly weapon, or causing grievous hurt, or attempting to cause death or grievous hurt while committing robbery or dacoity.",
-    "new_text": "Using any deadly weapon or causing grievous hurt or attempting death while committing robbery or dacoity.",
+    "new_text": "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the imprisonment with which such offender shall be punished shall not be less than seven years.",
     "punishment_old": "Rigorous imprisonment not less than 7 years",
-    "punishment_new": "Rigorous imprisonment not less than 7 years",
-    "explanation": "BNS Section 311 corresponds to IPC Section 397 prescribing a non-discretionary mandatory minimum sentence of 7 years rigorous imprisonment. It applies individually to any offender who uses a lethal weapon or inflicts grievous bodily trauma during robbery or dacoity.",
+    "punishment_new": "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the imprisonment with which such offender shall be punished shall not be less than seven years.",
+    "explanation": "Compare the scope of this section with IPC 397. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "mandatory minimum",
       "deadly weapon",
@@ -482,16 +417,15 @@
       "aggravated robbery"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §311, Act 45 of 2023, p. 82",
     "punishment": {
       "imprisonment_min_months": 84,
       "imprisonment_max_months": null,
       "life_imprisonment": false,
       "death": false,
-      "fine": "none",
+      "fine": "unspecified",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "text": "Rigorous imprisonment not less than 7 years"
+      "text": "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the imprisonment with which such offender shall be punished shall not be less than seven years."
     },
     "classification": {
       "cognizable": true,
@@ -500,7 +434,13 @@
       "triable_by": "sessions",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-312",
@@ -514,10 +454,10 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Attempting to commit robbery or dacoity while armed with any deadly weapon.",
-    "new_text": "Attempting to commit robbery or dacoity while armed with a deadly weapon.",
+    "new_text": "If, at the time of attempting to commit robbery or dacoity, the offender is armed with any deadly weapon, the imprisonment with which such offender shall be punished shall not be less than seven years.",
     "punishment_old": "Rigorous imprisonment not less than 7 years",
-    "punishment_new": "Rigorous imprisonment not less than 7 years",
-    "explanation": "BNS Section 312 replaces IPC Section 398 penalizing armed robbery attempts with a mandatory minimum sentence of 7 years rigorous imprisonment. Mere possession and brandishing of deadly arms during an attempt triggers this strict liability.",
+    "punishment_new": "If, at the time of attempting to commit robbery or dacoity, the offender is armed with any deadly weapon, the imprisonment with which such offender shall be punished shall not be less than seven years.",
+    "explanation": "Compare the scope of this section with IPC 398. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "armed attempt",
       "deadly weapon",
@@ -525,16 +465,15 @@
       "robbery attempt"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §312, Act 45 of 2023, p. 82",
     "punishment": {
       "imprisonment_min_months": 84,
       "imprisonment_max_months": null,
       "life_imprisonment": false,
       "death": false,
-      "fine": "none",
+      "fine": "unspecified",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "text": "Rigorous imprisonment not less than 7 years"
+      "text": "If, at the time of attempting to commit robbery or dacoity, the offender is armed with any deadly weapon, the imprisonment with which such offender shall be punished shall not be less than seven years."
     },
     "classification": {
       "cognizable": true,
@@ -543,7 +482,13 @@
       "triable_by": "sessions",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-313",
@@ -551,43 +496,36 @@
       "313"
     ],
     "ipc": [
-      "399",
-      "402"
+      "401"
     ],
-    "title": "Making preparation to commit dacoity or assembling for purpose of committing dacoity",
+    "title": "Punishment for belonging to gang of robbers, etc",
     "chapter": "XVII",
-    "change": "merged",
-    "old_text": "Section 399 punished making preparation for dacoity; Section 402 punished assembling of 5 or more persons for dacoity.",
-    "new_text": "Consolidates preparatory stages of dacoity: making preparations or assembling in a group of five or more for committing dacoity.",
-    "punishment_old": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine",
-    "punishment_new": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine",
-    "explanation": "BNS Section 313 merges IPC Section 399 and Section 402, punishing inchoate preparatory actions for dacoity. Unlike ordinary offences where mere preparation is not penal, preparation to commit dacoity attracts up to 10 years rigorous imprisonment.",
-    "tags": [
-      "dacoity preparation",
-      "unlawful assembly",
-      "gang assembly",
-      "inchoate crime"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 401.",
+    "new_text": "Whoever belongs to any gang of persons associated in habitually committing theft or robbery, and not being a gang of dacoits, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Rigorous imprisonment up to 7 years and liability to a fine.",
+    "explanation": "Compare the scope of this section with IPC 401. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §313, Act 45 of 2023, p. 83",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 120,
+      "imprisonment_max_months": 84,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "rigorous",
-      "ipc_comparison": "same",
-      "text": "Preparation: RI up to 10 years and fine; assembling: RI up to 7 years and fine"
+      "text": "Rigorous imprisonment up to 7 years and liability to a fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "sessions",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 83,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-314",
@@ -595,44 +533,36 @@
       "314"
     ],
     "ipc": [
-      "403",
-      "404"
+      "403"
     ],
     "title": "Dishonest misappropriation of property",
     "chapter": "XVII",
-    "change": "merged",
-    "old_text": "Section 403 punished dishonest misappropriation of movable property; Section 404 dealt with property possessed by a deceased person.",
-    "new_text": "Consolidates dishonest misappropriation or conversion of movable property, with aggravated punishment if property belonged to a deceased person.",
-    "punishment_old": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (clerk/servant: up to 7 years)",
-    "punishment_new": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (employee/servant: up to 7 years) and fine",
-    "explanation": "BNS Section 314 merges IPC Sections 403 and 404 into a unified section. Dishonest conversion of property innocent in origin into one's own use is penalized, with stricter penalties when targeting assets left by deceased individuals.",
-    "tags": [
-      "misappropriation",
-      "conversion of property",
-      "deceased property",
-      "dishonesty"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 403.",
+    "new_text": "Whoever dishonestly misappropriates or converts to his own use any movable property, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years and with fine. Illustrations. (a) A takes property belonging to Z out of Z’s possession, in good faith believing at the time when he takes it, that the property belongs to himself. A is not guilty of theft; but if A, after discovering his mistake, dishonestly appropriates the property to his own use, he is guilty of an offence under this section. (b) A, being on friendly terms with Z, goes into Z’s library in Z’s absence, and takes away a book without Z’s express consent. Here, if A was under the impression that he had Z’s implied consent to take the book for the purpose of reading it, A has not committed theft. But, if A afterwards sells the book for his own benefit, he is guilty of an offence under this section. (c) A and B, being, joint owners of a horse. A takes the horse out of B’s possession, intending to use it. Here, as A has a right to use the horse, he does not dishonestly misappropriate it. But, if A sells the horse and appropriates the whole proceeds to his own use, he is guilty of an offence under this section. Explanation 1.—A dishonest misappropriation for a time only is a misappropriation within the meaning of this section. Illustration. A finds a Government promissory note belonging to Z, bearing a blank endorsement. A, knowing that the note belongs to Z, pledges it with a banker as a security for a loan, intending at a future time to restore it to Z. A has committed an offence under this section. Explanation 2.—A person who finds property not in the possession of any other person, and takes such property for the purpose of protecting it for, or of restoring it to, the owner, does not take or misappropriate it dishonestly, and is not guilty of an offence; but he is guilty of the offence above defined, if he appropriates it to his own use, when he knows or has the means of discovering the owner, or before he has used reasonable means to discover and give notice to the owner and has kept the property a reasonable time to enable the owner to claim it. What are reasonable means or what is a reasonable time in such a case, is a question of fact. It is not necessary that the finder should know who is the owner of the property, or that any particular person is the owner of it; it is sufficient if, at the time of appropriating it, he does not believe it to be his own property, or in good faith believe that the real owner cannot be found. Illustrations. (a) A finds a rupee on the high road, not knowing to whom the rupee belongs, A picks up the rupee. Here A has not committed the offence defined in this section. (b) A finds a letter on the road, containing a bank-note. From the direction and contents of the letter he learns to whom the note belongs. He appropriates the note. He is guilty of an offence under this section. (c) A finds a cheque payable to bearer. He can form no conjecture as to the person who has lost the cheque. But the name of the person, who has drawn the cheque, appears. A knows that this person can direct him to the person in whose favour the cheque was drawn. A appropriates the cheque without attempting to discover the owner. He is guilty of an offence under this section. (d) A sees Z drop his purse with money in it. A picks up the purse with the intention of restoring it to Z, but afterwards appropriates it to his own use. A has committed an offence under this section. (e) A finds a purse with money, not knowing to whom it belongs; he afterwards discovers that it belongs to Z, and appropriates it to his own use. A is guilty of an offence under this section. (f) A finds a valuable ring, not knowing to whom it belongs. A sells it immediately without attempting to discover the owner. A is guilty of an offence under this section.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "6 months to 2 years and a fine.",
+    "explanation": "Compare the scope of this section with IPC 403. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §314, Act 45 of 2023, p. 83",
     "punishment": {
-      "imprisonment_min_months": null,
-      "imprisonment_max_months": 84,
+      "imprisonment_min_months": 6,
+      "imprisonment_max_months": 24,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "General: up to 2 years, or fine, or both; deceased property: up to 3 years (employee/servant: up to 7 years) and fine"
+      "text": "6 months to 2 years and a fine."
     },
-    "classification": {
-      "cognizable": false,
-      "bailable": true,
-      "compoundable": "yes",
-      "triable_by": "any_magistrate",
-      "source": "BNSS First Schedule",
-      "note": "TODO: Verify compoundable/cognizable for deceased property clauses"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 83,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-315",
@@ -640,43 +570,36 @@
       "315"
     ],
     "ipc": [
-      "405",
-      "406"
+      "404"
     ],
-    "title": "Criminal breach of trust",
+    "title": "Dishonest misappropriation of property possessed by deceased person at the time of his death",
     "chapter": "XVII",
     "change": "modified",
-    "old_text": "Criminal breach of trust defined in Section 405; punishment in Section 406.",
-    "new_text": "Consolidates definition and general punishment of criminal breach of trust where property entrusted is dishonestly misappropriated.",
-    "punishment_old": "Imprisonment up to 3 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 5 years, or fine, or both",
-    "explanation": "BNS Section 315 merges IPC Sections 405 and 406. It substantially enhances the maximum term of imprisonment for general criminal breach of trust from 3 years under the IPC to 5 years under the BNS.",
-    "tags": [
-      "criminal breach of trust",
-      "entrustment",
-      "fiduciary duty",
-      "enhanced punishment"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 404.",
+    "new_text": "Whoever dishonestly misappropriates or converts to his own use any property, knowing that such property was in the possession of a deceased person at the time of that person’s decease, and has not since been in the possession of any person legally entitled to such possession, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine, and if the offender at the time of such person’s decease was employed by him as a clerk or servant, the imprisonment may extend to seven years. Illustration. Z dies in possession of furniture and money. His servant A, before the money comes into the possession of any person entitled to such possession, dishonestly misappropriates it. A has committed the offence defined in this section.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Up to 3 years and liability to a fine. The term may reach 7 years for a clerk or servant employed by the deceased at the time of death.",
+    "explanation": "Compare the scope of this section with IPC 404. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §315, Act 45 of 2023, p. 84",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 60,
+      "imprisonment_max_months": 84,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "text": "Imprisonment up to 5 years, or fine, or both"
+      "text": "Up to 3 years and liability to a fine. The term may reach 7 years for a clerk or servant employed by the deceased at the time of death."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "yes",
-      "triable_by": "magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 84,
+      "comparison_pages": [
+        31
+      ]
+    }
   },
   {
     "id": "bns-316",
@@ -684,27 +607,23 @@
       "316"
     ],
     "ipc": [
+      "405",
+      "406",
       "407",
       "408",
       "409"
     ],
-    "title": "Criminal breach of trust by carrier, wharfinger, clerk, servant, public servant or banker",
+    "title": "Criminal breach of trust",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Section 407 (carrier/wharfinger), Section 408 (clerk/servant), and Section 409 (public servant, banker, merchant, factor, broker, attorney, agent).",
-    "new_text": "Consolidates aggravated categories of criminal breach of trust by carriers, employees, clerks, servants, public servants, bankers, and commercial agents.",
-    "punishment_old": "Carrier/servant: up to 7 years and fine; public servant/banker: life or up to 10 years and fine",
-    "punishment_new": "Carrier/employee: up to 7 years and fine; public servant/banker/agent: imprisonment for life or up to 10 years and fine",
-    "explanation": "BNS Section 316 merges IPC Sections 407, 408, and 409 into a single omnibus provision for aggravated breach of trust. Public servants and bankers face life imprisonment or up to 10 years rigorous imprisonment for misusing entrusted public or client funds.",
-    "tags": [
-      "breach of trust",
-      "public servant",
-      "banker",
-      "carrier",
-      "aggravated trust breach"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 405, 406, 407, 408, 409.",
+    "new_text": "(1) Whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to his own use that property, or dishonestly uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be discharged, or of any legal contract, express or implied, which he has made touching the discharge of such trust, or wilfully suffers any other person so to do, commits criminal breach of trust. Explanation 1 . —A person, being an employer of an establishment whether exempted under section 17 of the Employees’ Provident Funds and Miscellaneous Provisions Act, 1952 or not who deducts the employee’s contribution from the wages payable to the employee for credit to a Provident Fund or Family Pension Fund established by any law for the time being in force, shall be deemed to have been entrusted with the amount of the contribution so deducted by him and if he makes default in the payment of such contribution to the said Fund in violation of the said law, shall be deemed to have dishonestly used the amount of the said contribution in violation of a direction of law as aforesaid. Explanation 2 . —A person, being an employer, who deducts the employees’ contribution from the wages payable to the employee for credit to the Employees’ State Insurance Fund held and administered by the Employees’ State Insurance Corporation established under the Employees’ State Insurance Act, 1948 shall be deemed to have been entrusted with the amount of the contribution so deducted by him and if he makes default in the payment of such contribution to the said Fund in violation of the said Act, shall be deemed to have dishonestly used the amount of the said contribution in violation of a direction of law as aforesaid. Illustrations. (a) A, being executor to the will of a deceased person, dishonestly disobeys the law which directs him to divide the effects according to the will, and appropriates them to his own use. A has committed criminal breach of trust. (b) A is a warehouse-keeper Z going on a journey, entrusts his furniture to A, under a contract that it shall be returned on payment of a stipulated sum for warehouse room. A dishonestly sells the goods. A has committed criminal breach of trust. (c) A, residing in Kolkata, is agent for Z, residing at Delhi. There is an express or implied contract between A and Z, that all sums remitted by Z to A shall be invested by A, according to Z’s direction. Z remits one lakh of rupees to A, with directions to A to invest the same in Company’s paper. A dishonestly disobeys the directions and employs the money in his own business. A has committed criminal breach of trust. (d) But if A, in illustration (c), not dishonestly but in good faith, believing that it will be more for Z’s advantage to hold shares in the Bank of Bengal, disobeys Z’s directions, and buys shares in the Bank of Bengal, for Z, instead of buying Company’s paper, here, though Z should suffer loss, and should be entitled to bring a civil action against A, on account of that loss, yet A, not having acted dishonestly, has not committed criminal breach of trust. (e) A, a revenue-officer, is entrusted with public money and is either directed by law, or bound by a contract, express or implied, with the Government, to pay into a certain treasury all the public money which he holds. A dishonestly appropriates the money. A has committed criminal breach of trust. (f) A, a carrier, is entrusted by Z with property to be carried by land or by water. A dishonestly misappropriates the property. A has committed criminal breach of trust. (2) Whoever commits criminal breach of trust shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (3) Whoever, being entrusted with property as a carrier, wharfinger or warehouse-keeper, commits criminal breach of trust in respect of such property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (4) Whoever, being a clerk or servant or employed as a clerk or servant, and being in any manner entrusted in such capacity with property, or with any dominion over property, commits criminal breach of trust in respect of that property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. (5) Whoever, being in any manner entrusted with property, or with any dominion over property in his capacity of a public servant or in the way of his business as a banker, merchant, factor, broker, attorney or agent commits criminal breach of trust in respect of that property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "General breach of trust (2) carries up to 5 years, a fine or both. Under (3) and (4), up to 7 years and liability to a fine. Under (5), life or up to 10 years and liability to a fine.",
+    "explanation": "Check the capacity in which property was entrusted. Subsection (2) sets the general penalty and subsections (3)–(5) cover particular roles.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §316, Act 45 of 2023, p. 84",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -712,39 +631,17 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "variants": [
-        {
-          "label": "316(3)-(4) Carrier/clerk/servant",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 84,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 7 years, and fine"
-        },
-        {
-          "label": "316(5) Public servant/banker/agent",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 120,
-          "life_imprisonment": true,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment for life, or up to 10 years, and fine"
-        }
-      ],
-      "text": "Carrier/employee: up to 7 years and fine; public servant/banker/agent: imprisonment for life or up to 10 years and fine"
+      "text": "General breach of trust (2) carries up to 5 years, a fine or both. Under (3) and (4), up to 7 years and liability to a fine. Under (5), life or up to 10 years and liability to a fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 84,
+      "comparison_pages": [
+        31,
+        32
+      ]
+    }
   },
   {
     "id": "bns-317",
@@ -758,14 +655,14 @@
       "413",
       "414"
     ],
-    "title": "Stolen property, dishonestly receiving or assisting in concealment of stolen property",
+    "title": "Stolen property",
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Definition in Section 410; Section 411 (receiving), 412 (dacoity stolen property), 413 (habitual receiver), 414 (concealing/assisting).",
-    "new_text": "Consolidates stolen property definitions, receiving, disposing, concealing, habitual dealing, and handling property obtained by dacoity.",
+    "new_text": "(1) Property, the possession whereof has been transferred by theft or extortion or robbery or cheating, and property which has been criminally misappropriated or in respect of which criminal breach of trust has been committed, is designated as stolen property, whether the transfer has been made, or the misappropriation or breach of trust has been committed, within or without India, but, if such property subsequently comes into the possession of a person legally entitled to the possession thereof, it then ceases to be stolen property. (2) Whoever dishonestly receives or retains any stolen property, knowing or having reason to believe the same to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. (3) Whoever dishonestly receives or retains any stolen property, the possession whereof he knows or has reason to believe to have been transferred by the commission of dacoity, or dishonestly receives from a person, whom he knows or has reason to believe to belong or to have belonged to a gang of dacoits, property which he knows or has reason to believe to have been stolen, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. (4) Whoever habitually receives or deals in property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (5) Whoever voluntarily assists in concealing or disposing of or making away with property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "punishment_old": "Simple receiving: up to 3 years; dacoity property: life or up to 10 years; habitual: life or up to 10 years",
-    "punishment_new": "Simple receiving: up to 3 years, or fine, or both; dacoity: life or up to 10 years; habitual receiver: life or up to 10 years and fine",
-    "explanation": "BNS Section 317 integrates IPC Sections 410 to 414 into an exhaustive stolen property framework. Knowingly receiving stolen property carries up to 3 years imprisonment, rising to life imprisonment for dealing in dacoity plunder or operating as a habitual fence.",
+    "punishment_new": "(2) Whoever dishonestly receives or retains any stolen property, knowing or having reason to believe the same to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. … (3) Whoever dishonestly receives or retains any stolen property, the possession whereof he knows or has reason to believe to have been transferred by the commission of dacoity, or dishonestly receives from a person, whom he knows or has reason to believe to belong or to have belonged to a gang of dacoits, property which he knows or has reason to believe to have been stolen, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (4) Whoever habitually receives or deals in property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (5) Whoever voluntarily assists in concealing or disposing of or making away with property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 410, 411, 412, 413, 414. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "stolen property",
       "receiving stolen goods",
@@ -774,7 +671,7 @@
       "habitual receiver"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §317, Act 45 of 2023, p. 85",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -782,8 +679,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Simple receiving: up to 3 years, or fine, or both; dacoity: life or up to 10 years; habitual receiver: life or up to 10 years and fine"
+      "text": "(2) Whoever dishonestly receives or retains any stolen property, knowing or having reason to believe the same to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. … (3) Whoever dishonestly receives or retains any stolen property, the possession whereof he knows or has reason to believe to have been transferred by the commission of dacoity, or dishonestly receives from a person, whom he knows or has reason to believe to belong or to have belonged to a gang of dacoits, property which he knows or has reason to believe to have been stolen, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. … (4) Whoever habitually receives or deals in property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (5) Whoever voluntarily assists in concealing or disposing of or making away with property which he knows or has reason to believe to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
     },
     "classification": {
       "cognizable": true,
@@ -793,7 +689,13 @@
       "source": "BNSS First Schedule",
       "note": "TODO: Verify compoundable & triable_by across 317(2)-(5)"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 85,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-318",
@@ -810,10 +712,10 @@
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Cheating defined in Section 415; punished under Section 417 (simple), 418 (cheating with fiduciary knowledge), 420 (cheating and dishonestly inducing delivery).",
-    "new_text": "Consolidates cheating definitions and sentencing tiers, including cheating and dishonestly inducing delivery of property (formerly Section 420).",
+    "new_text": "(1) Whoever, by deceiving any person, fraudulently or dishonestly induces the person so deceived to deliver any property to any person, or to consent that any person shall retain any property, or intentionally induces the person so deceived to do or omit to do anything which he would not do or omit if he were not so deceived, and which act or omission causes or is likely to cause damage or harm to that person in body, mind, reputation or property, is said to cheat. Explanation. —A dishonest concealment of facts is a deception within the meaning of this section. Illustrations. (a) A, by falsely pretending to be in the Civil Service, intentionally deceives Z, and thus dishonestly induces Z to let him have on credit goods for which he does not mean to pay. A cheats. (b) A, by putting a counterfeit mark on an article, intentionally deceives Z into a belief that this article was made by a certain celebrated manufacturer, and thus dishonestly induces Z to buy and pay for the article. A cheats. (c) A, by exhibiting to Z a false sample of an article intentionally deceives Z into believing that the article corresponds with the sample, and thereby dishonestly induces Z to buy and pay for the article. A cheats. (d) A, by tendering in payment for an article a bill on a house with which A keeps no money, and by which A expects that the bill will be dishonoured, intentionally deceives Z, and thereby dishonestly induces Z to deliver the article, intending not to pay for it. A cheats. (e) A, by pledging as diamonds articles which he knows are not diamonds, intentionally deceives Z, and thereby dishonestly induces Z to lend money. A cheats. (f) A intentionally deceives Z into a belief that A means to repay any money that Z may lend to him and thereby dishonestly induces Z to lend him money, A not intending to repay it. A cheats. (g) A intentionally deceives Z into a belief that A means to deliver to Z a certain quantity of indigo plant which he does not intend to deliver, and thereby dishonestly induces Z to advance money upon the faith of such delivery. A cheats; but if A, at the time of obtaining the money, intends to deliver the indigo plant, and afterwards breaks his contract and does not deliver it, he does not cheat, but is liable only to a civil action for breach of contract. (h) A intentionally deceives Z into a belief that A has performed A’s part of a contract made with Z, which he has not performed, and thereby dishonestly induces Z to pay money. A cheats. (i) A sells and conveys an estate to B. A, knowing that in consequence of such sale he has no right to the property, sells or mortgages the same to Z, without disclosing the fact of the previous sale and conveyance to B, and receives the purchase or mortgage money from Z. A cheats. (2) Whoever cheats shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. (3) Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound, either by law, or by a legal contract, to protect, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (4) Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
     "punishment_old": "Simple cheating: up to 1 year; cheating with knowledge: up to 3 years; Section 420: up to 7 years and fine",
-    "punishment_new": "Simple cheating: up to 3 years, or fine, or both; cheating with inducement/delivery of property: up to 7 years and fine",
-    "explanation": "BNS Section 318 comprehensively consolidates IPC Section 415 (definition), Section 417 (punishment), and the iconic Section 420 (cheating and dishonestly inducing delivery of property). Offenses historically known under 'IPC 420' are now codified under BNS Section 318(4).",
+    "punishment_new": "(2) Whoever cheats shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. … (3) Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound, either by law, or by a legal contract, to protect, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. … (4) Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 415, 417, 418, 420. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "cheating",
       "fraud",
@@ -822,7 +724,7 @@
       "commercial fraud"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §318, Act 45 of 2023, p. 86",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 84,
@@ -830,30 +732,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "variants": [
-        {
-          "label": "318(2) Simple cheating",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 36,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 3 years, or fine, or both"
-        },
-        {
-          "label": "318(4) Cheating & inducing delivery of property",
-          "imprisonment_min_months": null,
-          "imprisonment_max_months": 84,
-          "life_imprisonment": false,
-          "death": false,
-          "fine": "with_fine",
-          "rigorous": "either",
-          "text": "Imprisonment up to 7 years, and fine"
-        }
-      ],
-      "text": "Simple cheating: up to 3 years, or fine, or both; cheating with inducement/delivery of property: up to 7 years and fine"
+      "text": "(2) Whoever cheats shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both. … (3) Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound, either by law, or by a legal contract, to protect, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. … (4) Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
     },
     "classification": {
       "cognizable": null,
@@ -863,7 +742,13 @@
       "source": "BNSS First Schedule",
       "note": "TODO: Verify cognizable/bailable split between 318(2) and 318(4)"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 86,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-319",
@@ -878,10 +763,10 @@
     "chapter": "XVII",
     "change": "modified",
     "old_text": "Cheating by pretending to be another person, substituting one person for another, or representing oneself as someone else.",
-    "new_text": "Consolidates definition and enhanced penalty for cheating by personating another real or imaginary person.",
+    "new_text": "(1) A person is said to cheat by personation if he cheats by pretending to be some other person, or by knowingly substituting one person for or another, or representing that he or any other person is a person other than he or such other person really is. Explanation. —The offence is committed whether the individual personated is a real or imaginary person. Illustrations. (a) A cheats by pretending to be a certain rich banker of the same name. A cheats by personation. (b) A cheats by pretending to be B, a person who is deceased. A cheats by personation. (2) Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 3 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 5 years, or fine, or both",
-    "explanation": "BNS Section 319 merges IPC Sections 416 and 419, enhancing the maximum sentence for impersonation fraud from 3 years to 5 years. It covers pretending to be another living or deceased person, or representing a fictitious identity in financial and civil transactions.",
+    "punishment_new": "(2) Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 416, 419. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "personation",
       "identity fraud",
@@ -889,7 +774,7 @@
       "enhanced penalty"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §319, Act 45 of 2023, p. 87",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 60,
@@ -897,8 +782,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "text": "Imprisonment up to 5 years, or fine, or both"
+      "text": "(2) Whoever cheats by personation shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both."
     },
     "classification": {
       "cognizable": true,
@@ -907,7 +791,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-320",
@@ -921,10 +811,10 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Dishonestly or fraudulently removing, concealing or transferring property without adequate consideration to prevent distribution to creditors.",
-    "new_text": "Dishonestly or fraudulently removing, concealing, or transferring property to prevent distribution among creditors.",
+    "new_text": "Whoever dishonestly or fraudulently removes, conceals or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
-    "explanation": "BNS Section 320 corresponds to IPC Section 421 penalizing bankruptcy fraud and asset dissipation intended to defeat creditor rights. Fraudulent conveyance of debtor assets attracts up to 2 years imprisonment or fine.",
+    "punishment_new": "Whoever dishonestly or fraudulently removes, conceals or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 421. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "creditor fraud",
       "fraudulent conveyance",
@@ -932,16 +822,15 @@
       "insolvency"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §320, Act 45 of 2023, p. 87",
     "punishment": {
-      "imprisonment_min_months": null,
+      "imprisonment_min_months": 6,
       "imprisonment_max_months": 24,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, or fine, or both"
+      "text": "Whoever dishonestly or fraudulently removes, conceals or delivers to any person, or transfers or causes to be transferred to any person, without adequate consideration, any property, intending thereby to prevent, or knowing it to be likely that he will thereby prevent, the distribution of that property according to law among his creditors or the creditors of any other person, shall be punished with imprisonment of either description for a term which shall not be less than six months but which may extend to two years, or with fine, or with both."
     },
     "classification": {
       "cognizable": false,
@@ -950,7 +839,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-321",
@@ -960,13 +855,13 @@
     "ipc": [
       "422"
     ],
-    "title": "Dishonestly or fraudulently preventing debt being made available for creditors",
+    "title": "Dishonestly or fraudulently preventing debt being available for creditors",
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Dishonestly or fraudulently preventing any debt or demand from being made available according to law for payment of debts.",
-    "new_text": "Dishonestly preventing any debt or actionable claim from being recovered or applied toward payment of creditors.",
+    "new_text": "Whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of such other person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
+    "punishment_new": "Whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of such other person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "BNS Section 321 replaces IPC Section 422 penalizing dishonest compromises or sham discharges designed to prevent debts due to an insolvent from reaching legitimate creditors.",
     "tags": [
       "debt suppression",
@@ -975,7 +870,7 @@
       "financial crime"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §321, Act 45 of 2023, p. 87",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 24,
@@ -983,8 +878,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, or fine, or both"
+      "text": "Whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of such other person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both."
     },
     "classification": {
       "cognizable": false,
@@ -993,7 +887,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-322",
@@ -1007,9 +907,9 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Dishonestly signing or executing any deed of transfer containing false statements relating to consideration or beneficiary.",
-    "new_text": "Executing or becoming party to any deed of transfer containing false recitals regarding consideration or beneficial interest.",
+    "new_text": "Whoever dishonestly or fraudulently signs, executes or becomes a party to any deed or instrument which purports to transfer or subject to any charge any property, or any interest therein, and which contains any false statement relating to the consideration for such transfer or charge, or relating to the person or persons for whose use or benefit it is really intended to operate, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
+    "punishment_new": "Whoever dishonestly or fraudulently signs, executes or becomes a party to any deed or instrument which purports to transfer or subject to any charge any property, or any interest therein, and which contains any false statement relating to the consideration for such transfer or charge, or relating to the person or persons for whose use or benefit it is really intended to operate, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "explanation": "BNS Section 322 replaces IPC Section 423 penalizing fraudulent transfer deeds containing fabricated consideration amounts or fictitious beneficiaries. It penalizes undervaluation or benami sham recitals intended to defraud creditors or authorities.",
     "tags": [
       "fraudulent deed",
@@ -1018,16 +918,15 @@
       "benami transaction"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §322, Act 45 of 2023, p. 87",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 24,
+      "imprisonment_max_months": 36,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, or fine, or both"
+      "text": "Whoever dishonestly or fraudulently signs, executes or becomes a party to any deed or instrument which purports to transfer or subject to any charge any property, or any interest therein, and which contains any false statement relating to the consideration for such transfer or charge, or relating to the person or persons for whose use or benefit it is really intended to operate, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
     },
     "classification": {
       "cognizable": false,
@@ -1036,7 +935,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-323",
@@ -1050,9 +955,9 @@
     "chapter": "XVII",
     "change": "renumbered",
     "old_text": "Dishonestly or fraudulently concealing, removing or assisting in the disposal of property to defraud creditors or courts.",
-    "new_text": "Dishonestly or fraudulently concealing or removing any property of oneself or another to defraud claimants or prevent execution.",
+    "new_text": "Whoever dishonestly or fraudulently conceals or removes any property of himself or any other person, or dishonestly or fraudulently assists in the concealment or removal thereof, or dishonestly releases any demand or claim to which he is entitled, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
+    "punishment_new": "Whoever dishonestly or fraudulently conceals or removes any property of himself or any other person, or dishonestly or fraudulently assists in the concealment or removal thereof, or dishonestly releases any demand or claim to which he is entitled, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
     "explanation": "BNS Section 323 replaces IPC Section 424 as a general safeguard against clandestine asset stripping and covert property disposal designed to evade civil decrees or creditor claims.",
     "tags": [
       "asset concealment",
@@ -1061,16 +966,15 @@
       "fraudulent removal"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §323, Act 45 of 2023, p. 88",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 24,
+      "imprisonment_max_months": 36,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, or fine, or both"
+      "text": "Whoever dishonestly or fraudulently conceals or removes any property of himself or any other person, or dishonestly or fraudulently assists in the concealment or removal thereof, or dishonestly releases any demand or claim to which he is entitled, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
     },
     "classification": {
       "cognizable": false,
@@ -1079,7 +983,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 88,
+      "comparison_pages": [
+        32
+      ]
+    }
   },
   {
     "id": "bns-324",
@@ -1089,42 +999,38 @@
     "ipc": [
       "425",
       "426",
-      "427"
+      "427",
+      "440"
     ],
     "title": "Mischief",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Mischief defined in Section 425; general punishment in Section 426 (3 months); damage over Rs. 50 in Section 427 (2 years).",
-    "new_text": "Consolidates mischief definition with updated monetary loss thresholds: damage over Rs. 20,000 up to 1 year; damage over Rs. 1,00,000 up to 2 years.",
-    "punishment_old": "Basic: up to 3 months, or fine, or both; damage Rs. 50+: up to 2 years, or fine, or both",
-    "punishment_new": "Basic: up to 6 months, or fine, or both; damage Rs. 20,000 to Rs. 1,00,000: up to 1 year; damage exceeding Rs. 1,00,000: up to 2 years, or fine, or both",
-    "explanation": "BNS Section 324 merges IPC Sections 425, 426, and 427 while modernizing archaic damage thresholds. The baseline punishment is increased to 6 months, and modern valuation tiers of Rs. 20,000 and Rs. 1,00,000 replace the colonial 50-rupee clause.",
-    "tags": [
-      "mischief",
-      "property damage",
-      "vandalism",
-      "threshold update"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 425, 426, 427, 440.",
+    "new_text": "(1) Whoever with intent to cause, or knowing that he is likely to cause, wrongful loss or damage to the public or to any person, causes the destruction of any property, or any such change in any property or in the situation thereof as destroys or diminishes its value or utility, or affects it injuriously, commits mischief. Explanation 1 . —It is not essential to the offence of mischief that the offender should intend to cause loss or damage to the owner of the property injured or destroyed. It is sufficient if he intends to cause, or knows that he is likely to cause, wrongful loss or damage to any person by injuring any property, whether it belongs to that person or not. Explanation 2 . —Mischief may be committed by an act affecting property belonging to the person who commits the act, or to that person and others jointly. Illustrations. (a) A voluntarily burns a valuable security belonging to Z intending to cause wrongful loss to Z. A has committed mischief. (b) A introduces water into an ice-house belonging to Z and thus causes the ice to melt, intending wrongful loss to Z. A has committed mischief. (c) A voluntarily throws into a river a ring belonging to Z, with the intention of thereby causing wrongful loss to Z. A has committed mischief. (d) A, knowing that his effects are about to be taken in execution in order to satisfy a debt due from him to Z, destroys those effects, with the intention of thereby preventing Z from obtaining satisfaction of the debt, and of thus causing damage to Z. A has committed mischief. (e) A having insured a ship, voluntarily causes the same to be cast away, with the intention of causing damage to the underwriters. A has committed mischief. (f) A causes a ship to be cast away, intending thereby to cause damage to Z who has lent money on bottomry on the ship. A has committed mischief. (g) A, having joint property with Z in a horse, shoots the horse, intending thereby to cause wrongful loss to Z. A has committed mischief. (h) A causes cattle to enter upon a field belonging to Z, intending to cause and knowing that he is likely to cause damage to Z’s crop. A has committed mischief. (2) Whoever commits mischief shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (3) Whoever commits mischief and thereby causes loss or damage to any property including the property of Government or Local Authority shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. (4) Whoever commits mischief and thereby causes loss or damage to the amount of twenty thousand rupees and more but less than one lakh rupees shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (5) Whoever commits mischief and thereby causes loss or damage to the amount of one lakh rupees or upwards, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (6) Whoever commits mischief, having made preparation for causing to any person death, or hurt, or wrongful restraint, or fear of death, or of hurt, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(2) Whoever commits mischief shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (3) Whoever commits mischief and thereby causes loss or damage to any property including the property of Government or Local Authority shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. (4) Whoever commits mischief and thereby causes loss or damage to the amount of twenty thousand rupees and more but less than one lakh rupees shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (5) Whoever commits mischief and thereby causes loss or damage to the amount of one lakh rupees or upwards, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (6) Whoever commits mischief, having made preparation for causing to any person death, or hurt, or wrongful restraint, or fear of death, or of hurt, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 425, 426, 427, 440. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §324, Act 45 of 2023, p. 88",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 24,
+      "imprisonment_max_months": 60,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "text": "Basic: up to 6 months, or fine, or both; damage Rs. 20,000 to Rs. 1,00,000: up to 1 year; damage exceeding Rs. 1,00,000: up to 2 years, or fine, or both"
+      "text": "(2) Whoever commits mischief shall be punished with imprisonment of either description for a term which may extend to six months, or with fine, or with both. (3) Whoever commits mischief and thereby causes loss or damage to any property including the property of Government or Local Authority shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both. (4) Whoever commits mischief and thereby causes loss or damage to the amount of twenty thousand rupees and more but less than one lakh rupees shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (5) Whoever commits mischief and thereby causes loss or damage to the amount of one lakh rupees or upwards, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both. (6) Whoever commits mischief, having made preparation for causing to any person death, or hurt, or wrongful restraint, or fear of death, or of hurt, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": false,
-      "bailable": true,
-      "compoundable": "yes",
-      "triable_by": "any_magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 88,
+      "comparison_pages": [
+        32,
+        33
+      ]
+    }
   },
   {
     "id": "bns-325",
@@ -1139,10 +1045,10 @@
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Section 428 (killing/maiming animal valued Rs. 10+: up to 2 years); Section 429 (cattle/elephant/horse or value Rs. 50+: up to 5 years).",
-    "new_text": "Consolidates offences of mischief by killing, poisoning, maiming or rendering useless any animal.",
+    "new_text": "Whoever commits mischief by killing, poisoning, maiming or rendering useless any animal shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.",
     "punishment_old": "Lesser animal: up to 2 years; cattle/valuable: up to 5 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 5 years, or fine, or both",
-    "explanation": "BNS Section 325 merges IPC Sections 428 and 429 into a unified animal protection offence. It eliminates colonial livestock valuation distinctions and prescribes uniform imprisonment extending up to 5 years or fine for killing or maiming any animal.",
+    "punishment_new": "Whoever commits mischief by killing, poisoning, maiming or rendering useless any animal shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 428, 429. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "animal cruelty",
       "killing animal",
@@ -1150,7 +1056,7 @@
       "veterinary mischief"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §325, Act 45 of 2023, p. 89",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 60,
@@ -1158,8 +1064,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 5 years, or fine, or both"
+      "text": "Whoever commits mischief by killing, poisoning, maiming or rendering useless any animal shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both."
     },
     "classification": {
       "cognizable": true,
@@ -1168,7 +1073,13 @@
       "triable_by": "magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    }
   },
   {
     "id": "bns-326",
@@ -1180,72 +1091,21 @@
       "431",
       "432",
       "433",
-      "434"
-    ],
-    "title": "Mischief by injury to public work, bridge, river, road, water supply or navigation",
-    "chapter": "XVII",
-    "change": "merged",
-    "old_text": "Covered across Sections 430 (irrigation/water), 431 (public road/bridge), 432 (inundation/drainage), 433 (light/buoy), and 434 (landmarks).",
-    "new_text": "Consolidates mischief causing damage to public infrastructure, highways, bridges, navigable rivers, flood defenses, water supply, and survey marks.",
-    "punishment_old": "5 years to 7 years depending on specific infrastructure clause",
-    "punishment_new": "Imprisonment up to 5 years, or fine, or both; aggravated public work damage: up to 7 years",
-    "explanation": "BNS Section 326 merges IPC Sections 430 through 434 into a unified public infrastructure protection provision. Sabotaging canals, roads, bridges, flood embankments, or public utility supplies carries strict imprisonment up to 5 or 7 years.",
-    "tags": [
-      "infrastructure mischief",
-      "public works",
-      "bridges",
-      "water supply",
-      "canal damage"
-    ],
-    "verified": false,
-    "source": "",
-    "punishment": {
-      "imprisonment_min_months": null,
-      "imprisonment_max_months": 84,
-      "life_imprisonment": false,
-      "death": false,
-      "fine": "with_fine",
-      "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 5 years, or fine, or both; aggravated public work damage: up to 7 years"
-    },
-    "classification": {
-      "cognizable": true,
-      "bailable": null,
-      "compoundable": "no",
-      "triable_by": "magistrate",
-      "source": "BNSS First Schedule",
-      "note": "TODO: Verify bailable status across 326 sub-clauses"
-    },
-    "related": null
-  },
-  {
-    "id": "bns-327",
-    "bns": [
-      "327"
-    ],
-    "ipc": [
+      "434",
       "435",
-      "436",
-      "437",
-      "438"
+      "436"
     ],
-    "title": "Mischief by fire or explosive substance with intent to cause damage or destroy house, vessel, etc.",
+    "title": "Mischief by injury, inundation, fire or explosive substance, etc",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Section 435 (fire to property valued Rs. 100+), 436 (fire to house/worship place), 437 (vessel damage), 438 (fire to vessel).",
-    "new_text": "Consolidates arson and explosive destruction: damage to property, place of worship, human dwelling, warehouse, or vessel.",
-    "punishment_old": "General property: up to 7 years; dwelling/worship/vessel: life or up to 10 years, and fine",
-    "punishment_new": "General property: up to 7 years and fine; dwelling house/place of worship/vessel: imprisonment for life or up to 10 years and fine",
-    "explanation": "BNS Section 327 integrates IPC Sections 435 through 438 governing arson and explosive sabotage. Arson against human dwellings, places of worship, or ships carries imprisonment for life or up to 10 years rigorous imprisonment.",
-    "tags": [
-      "arson",
-      "explosive mischief",
-      "dwelling house",
-      "fire destruction"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 430, 431, 432, 433, 434, 435, 436.",
+    "new_text": "Whoever commits mischief by,— (a) doing any act which causes, or which he knows to be likely to cause, a diminution of the supply of water for agricultural purposes, or for food or drink for human beings or for animals which are property, or for cleanliness or for carrying on any manufacture, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (b) doing any act which renders or which he knows to be likely to render any public road, bridge, navigable river or navigable channel, natural or artificial, impassable or less safe for travelling or conveying property, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (c) doing any act which causes or which he knows to be likely to cause an inundation or an obstruction to any public drainage attended with injury or damage, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (d) destroying or moving any sign or signal used for navigation of rail, aircraft or ship or other thing placed as a guide for navigators, or by any act which renders any such sign or signal less useful as a guide for navigators, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both; (e) destroying or moving any land-mark fixed by the authority of a public servant, or by any act which renders such land-mark less useful as such, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both; (f) fire or any explosive substance intending to cause, or knowing it to be likely that he will thereby cause, damage to any property including agricultural produce, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; (g) fire or any explosive substance, intending to cause, or knowing it to be likely that he will thereby cause, the destruction of any building which is ordinarily used as a place of worship or as a human dwelling or as a place for the custody of property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever commits mischief by,— (a) doing any act which causes, or which he knows to be likely to cause, a diminution of the supply of water for agricultural purposes, or for food or drink for human beings or for animals which are property, or for cleanliness or for carrying on any manufacture, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (b) doing any act which renders or which he knows to be likely to render any public road, bridge, navigable river or navigable channel, natural or artificial, impassable or less safe for travelling or conveying property, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (c) doing any act which causes or which he knows to be likely to cause an inundation or an obstruction to any public drainage attended with injury or damage, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (d) destroying or moving any sign or signal used for navigation of rail, aircraft or ship or other thing placed as a guide for navigators, or by any act which renders any such sign or signal less useful as a guide for navigators, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both; (e) destroying or moving any land-mark fixed by the authority of a public servant, or by any act which renders such land-mark less useful as such, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both; (f) fire or any explosive substance intending to cause, or knowing it to be likely that he will thereby cause, damage to any property including agricultural produce, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; (g) fire or any explosive substance, intending to cause, or knowing it to be likely that he will thereby cause, the destruction of any building which is ordinarily used as a place of worship or as a human dwelling or as a place for the custody of property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 430, 431, 432, 433, 434, 435, 436. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §326, Act 45 of 2023, p. 89",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -1253,17 +1113,54 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "General property: up to 7 years and fine; dwelling house/place of worship/vessel: imprisonment for life or up to 10 years and fine"
+      "text": "Whoever commits mischief by,— (a) doing any act which causes, or which he knows to be likely to cause, a diminution of the supply of water for agricultural purposes, or for food or drink for human beings or for animals which are property, or for cleanliness or for carrying on any manufacture, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (b) doing any act which renders or which he knows to be likely to render any public road, bridge, navigable river or navigable channel, natural or artificial, impassable or less safe for travelling or conveying property, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (c) doing any act which causes or which he knows to be likely to cause an inundation or an obstruction to any public drainage attended with injury or damage, shall be punished with imprisonment of either description for a term which may extend to five years, or with fine, or with both; (d) destroying or moving any sign or signal used for navigation of rail, aircraft or ship or other thing placed as a guide for navigators, or by any act which renders any such sign or signal less useful as a guide for navigators, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both; (e) destroying or moving any land-mark fixed by the authority of a public servant, or by any act which renders such land-mark less useful as such, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both; (f) fire or any explosive substance intending to cause, or knowing it to be likely that he will thereby cause, damage to any property including agricultural produce, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine; (g) fire or any explosive substance, intending to cause, or knowing it to be likely that he will thereby cause, the destruction of any building which is ordinarily used as a place of worship or as a human dwelling or as a place for the custody of property, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "sessions",
-      "source": "BNSS First Schedule"
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "bns-327",
+    "bns": [
+      "327"
+    ],
+    "ipc": [
+      "437",
+      "438"
+    ],
+    "title": "Mischief with intent to destroy or make unsafe a rail, aircraft, decked vessel or one of twenty tons burden",
+    "chapter": "XVII",
+    "change": "merged",
+    "old_text": "Historical references for comparison only. IPC §§ 437, 438.",
+    "new_text": "(1) Whoever commits mischief to any rail, aircraft, or a decked vessel or any vessel of a burden of twenty tons or upwards, intending to destroy or render unsafe, or knowing it to be likely that he will thereby destroy or render unsafe, that rail, aircraft or vessel, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (2) Whoever commits, or attempts to commit, by fire or any explosive substance, such mischief as is described in sub-section (1), shall be punished with imprisonment for life or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(1) Whoever commits mischief to any rail, aircraft, or a decked vessel or any vessel of a burden of twenty tons or upwards, intending to destroy or render unsafe, or knowing it to be likely that he will thereby destroy or render unsafe, that rail, aircraft or vessel, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (2) Whoever commits, or attempts to commit, by fire or any explosive substance, such mischief as is described in sub-section (1), shall be punished with imprisonment for life or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 437, 438. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
+    "verified": false,
+    "source": "BNS §327, Act 45 of 2023, p. 89",
+    "punishment": {
+      "imprisonment_min_months": null,
+      "imprisonment_max_months": 120,
+      "life_imprisonment": true,
+      "death": false,
+      "fine": "with_fine",
+      "rigorous": "either",
+      "text": "(1) Whoever commits mischief to any rail, aircraft, or a decked vessel or any vessel of a burden of twenty tons or upwards, intending to destroy or render unsafe, or knowing it to be likely that he will thereby destroy or render unsafe, that rail, aircraft or vessel, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (2) Whoever commits, or attempts to commit, by fire or any explosive substance, such mischief as is described in sub-section (1), shall be punished with imprisonment for life or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
     },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    }
   },
   {
     "id": "bns-328",
@@ -1271,25 +1168,19 @@
       "328"
     ],
     "ipc": [
-      "439",
-      "440"
+      "439"
     ],
-    "title": "Mischief with intent to destroy or make unsafe rail, aircraft or vessel, or committing mischief having made preparation for hurt",
+    "title": "Punishment for intentionally running vessel aground or ashore with intent to commit theft, etc",
     "chapter": "XVII",
-    "change": "merged",
-    "old_text": "Section 439 (running vessel ashore with intent to commit theft), Section 440 (mischief committed after preparation for death or hurt).",
-    "new_text": "Consolidates sabotaging transport vessels, aircraft, or trains to steal cargo or wrecking craft, and mischief committed with preparation for hurt or death.",
-    "punishment_old": "Section 439: up to 10 years and fine; Section 440: up to 5 years and fine",
-    "punishment_new": "Imprisonment up to 10 years, and fine",
-    "explanation": "BNS Section 328 merges IPC Sections 439 and 440. It penalizes hazardous transport sabotage, grounding or stranding vessels/aircraft to loot cargo, and property mischief executed with armed preparation to cause bodily hurt or restraint.",
-    "tags": [
-      "transport sabotage",
-      "cargo looting",
-      "armed mischief",
-      "vessel wrecking"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 439.",
+    "new_text": "Whoever intentionally runs any vessel aground or ashore, intending to commit theft of any property contained therein or to dishonestly misappropriate any such property, or with intent that such theft or misappropriation of property may be committed, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever intentionally runs any vessel aground or ashore, intending to commit theft of any property contained therein or to dishonestly misappropriate any such property, or with intent that such theft or misappropriation of property may be committed, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 439. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §328, Act 45 of 2023, p. 90",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -1297,17 +1188,16 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 10 years, and fine"
+      "text": "Whoever intentionally runs any vessel aground or ashore, intending to commit theft of any property contained therein or to dishonestly misappropriate any such property, or with intent that such theft or misappropriation of property may be committed, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "sessions",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    }
   },
   {
     "id": "bns-329",
@@ -1324,10 +1214,10 @@
     "chapter": "XVII",
     "change": "merged",
     "old_text": "Definitions in Sections 441 & 442; punishments in Section 447 (criminal trespass: 3 months) and Section 448 (house-trespass: 1 year).",
-    "new_text": "Consolidates definitions and baseline punishments for criminal trespass and house-trespass into property in possession of another.",
+    "new_text": "(1) Whoever enters into or upon property in the possession of another with intent to commit an offence or to intimidate, insult or annoy any person in possession of such property or having lawfully entered into or upon such property, unlawfully remains there with intent thereby to intimidate, insult or annoy any such person or with intent to commit an offence is said to commit criminal trespass. (2) Whoever commits criminal trespass by entering into or remaining in any building, tent or vessel used as a human dwelling or any building used as a place for worship, or as a place for the custody of property, is said to commit house-trespass. Explanation. —The introduction of any part of the criminal trespasser’s body is entering sufficient to constitute house-trespass. (3) Whoever commits criminal trespass shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both. (4) Whoever commits house-trespass shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Criminal trespass: up to 3 months, or fine up to Rs. 500, or both; house-trespass: up to 1 year, or fine up to Rs. 1,000, or both",
-    "punishment_new": "Criminal trespass: up to 3 months, or fine up to Rs. 5,000, or both; house-trespass: up to 1 year, or fine up to Rs. 5,000, or both",
-    "explanation": "BNS Section 329 merges IPC Sections 441, 442, 447, and 448 into a consolidated baseline trespass provision. Entering property with intent to commit an offence or annoy occupants carries up to 3 months imprisonment, elevated to 1 year for entering human dwellings.",
+    "punishment_new": "(3) Whoever commits criminal trespass shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both. … (4) Whoever commits house-trespass shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 441, 442, 447, 448. Read the clauses separately before applying a penalty or exception.",
     "tags": [
       "criminal trespass",
       "house trespass",
@@ -1335,7 +1225,7 @@
       "property intrusion"
     ],
     "verified": false,
-    "source": "",
+    "source": "BNS §329, Act 45 of 2023, p. 90",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 12,
@@ -1343,8 +1233,7 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "increased",
-      "text": "Criminal trespass: up to 3 months, or fine up to Rs. 5,000, or both; house-trespass: up to 1 year, or fine up to Rs. 5,000, or both"
+      "text": "(3) Whoever commits criminal trespass shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both. … (4) Whoever commits house-trespass shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both."
     },
     "classification": {
       "cognizable": true,
@@ -1353,7 +1242,13 @@
       "triable_by": "any_magistrate",
       "source": "BNSS First Schedule"
     },
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    }
   },
   {
     "id": "bns-330",
@@ -1362,43 +1257,28 @@
     ],
     "ipc": [
       "443",
-      "445",
-      "453"
+      "445"
     ],
-    "title": "Lurking house-trespass and house-breaking",
+    "title": "House-trespass and house-breaking",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Defined in Sections 443 (lurking house-trespass) and 445 (house-breaking); punished under Section 453.",
-    "new_text": "Consolidates definitions and punishment for lurking house-trespass and house-breaking by day.",
-    "punishment_old": "Imprisonment up to 2 years, and fine",
-    "punishment_new": "Imprisonment up to 2 years, and fine",
-    "explanation": "BNS Section 330 merges IPC Sections 443, 445, and 453. It defines clandestine concealment inside dwellings (lurking house-trespass) and forcible entry through windows, locks, or scaling walls (house-breaking), punishable with up to 2 years imprisonment.",
-    "tags": [
-      "lurking trespass",
-      "house breaking",
-      "forcible entry",
-      "burglary"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 443, 445.",
+    "new_text": "(1) Whoever commits house-trespass having taken precautions to conceal such house-trespass from some person who has a right to exclude or eject the trespasser from the building, tent or vessel which is the subject of the trespass, is said to commit lurking house-trespass. (2) A person is said to commit house-breaking who commits house-trespass if he effects his entrance into the house or any part of it in any of the six ways hereinafter described; or if, being in the house or any part of it for the purpose of committing an offence, or having committed an offence therein, he quits the house or any part of it in any of the following ways, namely:–– (a) if he enters or quits through a passage made by himself, or by any abettor of the house-trespass, in order to the committing of the house-trespass; (b) if he enters or quits through any passage not intended by any person, other than himself or an abettor of the offence, for human entrance; or through any passage to which he has obtained access by scaling or climbing over any wall or building; (c) if he enters or quits through any passage which he or any abettor of the house-trespass has opened, in order to the committing of the house-trespass by any means by which that passage was not intended by the occupier of the house to be opened; (d) if he enters or quits by opening any lock in order to the committing of the house-trespass, or in order to the quitting of the house after a house-trespass; (e) if he effects his entrance or departure by using criminal force or committing an assault, or by threatening any person with assault; (f) if he enters or quits by any passage which he knows to have been fastened against such entrance or departure, and to have been unfastened by himself or by an abettor of the house-trespass. Explanation. —Any out-house or building occupied with a house, and between which and such house there is an immediate internal communication, is part of the house within the meaning of this section. Illustrations. (a) A commits house-trespass by making a hole through the wall of Z’s house, and putting his hand through the aperture. This is house-breaking. (b) A commits house-trespass by creeping into a ship at a port-hole between decks. This is house-breaking. (c) A commits house-trespass by entering Z’s house through a window. This is house-breaking. (d) A commits house-trespass by entering Z’s house through the door, having opened a door which was fastened. This is house-breaking. (e) A commits house-trespass by entering Z’s house through the door, having lifted a latch by putting a wire through a hole in the door. This is house-breaking. (f) A finds the key of Z’s house door, which Z had lost, and commits house-trespass by entering Z’s house, having opened the door with that key. This is house-breaking. (g) Z is standing in his doorway. A forces a passage by knocking Z down, and commits house-trespass by entering the house. This is house-breaking. (h) Z, the door-keeper of Y, is standing in Y’s doorway. A commits house-trespass by entering the house, having deterred Z from opposing him by threatening to beat him. This is house-breaking.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "No separate sentence specified here. Check the applicable offence provision.",
+    "explanation": "Compare the scope of this section with IPC 443, 445. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
-    "punishment": {
-      "imprisonment_min_months": null,
-      "imprisonment_max_months": 24,
-      "life_imprisonment": false,
-      "death": false,
-      "fine": "with_fine",
-      "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, and fine"
-    },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "any_magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "source": "BNS §330, Act 45 of 2023, p. 90",
+    "punishment": null,
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    }
   },
   {
     "id": "bns-331",
@@ -1406,51 +1286,44 @@
       "331"
     ],
     "ipc": [
-      "449",
-      "450",
-      "451",
-      "452",
-      "454",
-      "455",
+      "453",
       "456",
+      "454",
       "457",
-      "458"
+      "455",
+      "458",
+      "459",
+      "460"
     ],
-    "title": "House-trespass or house-breaking in order to commit offence or by night",
+    "title": "Punishment for house-trespass or house-breaking",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Spanned 9 individual sections (449 to 458) grading house-trespass and house-breaking by day vs night and gravity of intended crime.",
-    "new_text": "Consolidates aggravated house-trespass and house-breaking by night, or committed to perpetrate theft, hurt, or offences punishable with death or life imprisonment.",
-    "punishment_old": "Graded from 2 years up to imprisonment for life depending on night-time, weapons, and offence intended",
-    "punishment_new": "Graded from 2 years up to imprisonment for life, and fine, depending on intended offence and night commission",
-    "explanation": "BNS Section 331 consolidates the extensive 9-section complex of IPC Sections 449 through 458 into a single rationalized hierarchy. House-breaking by night or with intent to commit capital crimes attracts the most severe penalties, up to life imprisonment.",
-    "tags": [
-      "night burglary",
-      "house breaking by night",
-      "aggravated trespass",
-      "burglary hierarchy"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 453, 456, 454, 457, 455, 458, 459, 460.",
+    "new_text": "(1) Whoever commits lurking house-trespass or house-breaking, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine. (2) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. (3) Whoever commits lurking house-trespass or house-breaking, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years. (4) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years. (5) Whoever commits lurking house-trespass, or house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault or of wrongful restraint, shall be punished with imprisonment of either description or a term which may extend to ten years, and shall also be liable to fine. (6) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine. (7) Whoever, whilst committing lurking house-trespass or house-breaking, causes grievous hurt to any person or attempts to cause death or grievous hurt to any person, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. (8) If, at the time of the committing of lurking house-trespass or house-breaking after sunset and before sunrise, any person guilty of such offence shall voluntarily cause or attempt to cause death or grievous hurt to any person, every person jointly concerned in committing such lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(1) Whoever commits lurking house-trespass or house-breaking, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine. … (2) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. … (3) Whoever commits lurking house-trespass or house-breaking, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years. … (4) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years. … (5) Whoever commits lurking house-trespass, or house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault or of wrongful restraint, shall be punished with imprisonment of either description or a term which may extend to ten years, and shall also be liable to fine. … (6) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine. … (7) Whoever, whilst committing lurking house-trespass or house-breaking, causes grievous hurt to any person or attempts to cause death or grievous hurt to any person, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (8) If, at the time of the committing of lurking house-trespass or house-breaking after sunset and before sunrise, any person guilty of such offence shall voluntarily cause or attempt to cause death or grievous hurt to any person, every person jointly concerned in committing such lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+    "explanation": "Check the time of entry, intended offence, preparation for harm and actual injury separately. Compare the night provisions with IPC 444 and 446.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §331, Act 45 of 2023, p. 91",
     "punishment": {
-      "imprisonment_min_months": 24,
+      "imprisonment_min_months": null,
       "imprisonment_max_months": null,
       "life_imprisonment": true,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Graded from 2 years up to imprisonment for life, and fine, depending on intended offence and night commission"
+      "text": "(1) Whoever commits lurking house-trespass or house-breaking, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine. … (2) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine. … (3) Whoever commits lurking house-trespass or house-breaking, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and if the offence intended to be committed is theft, the term of the imprisonment may be extended to ten years. … (4) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, in order to the committing of any offence punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine; and, if the offence intended to be committed is theft, the term of the imprisonment may be extended to fourteen years. … (5) Whoever commits lurking house-trespass, or house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault or of wrongful restraint, shall be punished with imprisonment of either description or a term which may extend to ten years, and shall also be liable to fine. … (6) Whoever commits lurking house-trespass or house-breaking after sunset and before sunrise, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to fourteen years, and shall also be liable to fine. … (7) Whoever, whilst committing lurking house-trespass or house-breaking, causes grievous hurt to any person or attempts to cause death or grievous hurt to any person, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. … (8) If, at the time of the committing of lurking house-trespass or house-breaking after sunset and before sunrise, any person guilty of such offence shall voluntarily cause or attempt to cause death or grievous hurt to any person, every person jointly concerned in committing such lurking house-trespass or house-breaking after sunset and before sunrise, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": null,
-      "source": "BNSS First Schedule",
-      "note": "TODO: Verify triable_by across 331(1)-(8) in BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 91,
+      "comparison_pages": [
+        34,
+        35
+      ]
+    }
   },
   {
     "id": "bns-332",
@@ -1458,25 +1331,21 @@
       "332"
     ],
     "ipc": [
-      "459",
-      "460"
+      "449",
+      "450",
+      "451"
     ],
-    "title": "Grievous hurt or death caused whilst committing lurking house-trespass or house-breaking",
+    "title": "House-trespass in order to commit offence",
     "chapter": "XVII",
     "change": "merged",
-    "old_text": "Section 459 (causing grievous hurt/attempting death); Section 460 (joint liability of all persons when death or grievous hurt caused in night house-breaking).",
-    "new_text": "Consolidates individual and collective liability when death or grievous hurt is caused while committing lurking house-trespass or house-breaking by night.",
-    "punishment_old": "Imprisonment for life, or imprisonment up to 10 years, and fine",
-    "punishment_new": "Imprisonment for life, or imprisonment up to 10 years, and fine",
-    "explanation": "BNS Section 332 merges IPC Sections 459 and 460. Every individual participating in a nighttime house-breaking raid is held jointly liable to life imprisonment or 10 years rigorous imprisonment if any co-intruder causes death or grievous hurt.",
-    "tags": [
-      "violent burglary",
-      "constructive liability",
-      "grievous hurt in trespass",
-      "night raid"
-    ],
+    "old_text": "Historical references for comparison only. IPC §§ 449, 450, 451.",
+    "new_text": "Whoever commits house-trespass in order to the committing of any offence–– (a) punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever commits house-trespass in order to the committing of any offence–– (a) punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years.",
+    "explanation": "Compare the scope of this section with IPC 449, 450, 451. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §332, Act 45 of 2023, p. 92",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 120,
@@ -1484,17 +1353,16 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment for life, or imprisonment up to 10 years, and fine"
+      "text": "Whoever commits house-trespass in order to the committing of any offence–– (a) punishable with death, shall be punished with imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years, and shall also be liable to fine; (b) punishable with imprisonment for life, shall be punished with imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine; (c) punishable with imprisonment, shall be punished with imprisonment of either description for a term which may extend to two years, and shall also be liable to fine: Provided that if the offence intended to be committed is theft, the term of the imprisonment may be extended to seven years."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "sessions",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    }
   },
   {
     "id": "bns-333",
@@ -1502,42 +1370,36 @@
       "333"
     ],
     "ipc": [
-      "461"
+      "452"
     ],
-    "title": "Dishonestly breaking open receptacle containing property",
+    "title": "House-trespass after preparation for hurt, assault or wrongful restraint",
     "chapter": "XVII",
-    "change": "renumbered",
-    "old_text": "Dishonestly or with intent to commit mischief breaking open or unfastening any closed receptacle containing or supposed to contain property.",
-    "new_text": "Dishonestly breaking open, unfastening or unlocking any safe, chest or closed receptacle containing or believed to contain property.",
-    "punishment_old": "Imprisonment up to 2 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 2 years, or fine, or both",
-    "explanation": "BNS Section 333 replaces IPC Section 461 penalizing opening locked safes, trunks, or security boxes without authorization. Forcibly tampering with closed storage containers carries imprisonment up to 2 years or fine.",
-    "tags": [
-      "safe breaking",
-      "locked receptacle",
-      "lock tampering",
-      "property custody"
-    ],
+    "change": "modified",
+    "old_text": "Historical references for comparison only. IPC §§ 452.",
+    "new_text": "Whoever commits house-trespass, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "Whoever commits house-trespass, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 452. Check the conditions in the enacted provision and any applicable amendments.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §333, Act 45 of 2023, p. 92",
     "punishment": {
       "imprisonment_min_months": null,
-      "imprisonment_max_months": 24,
+      "imprisonment_max_months": 84,
       "life_imprisonment": false,
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 2 years, or fine, or both"
+      "text": "Whoever commits house-trespass, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "any_magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    }
   },
   {
     "id": "bns-334",
@@ -1545,24 +1407,20 @@
       "334"
     ],
     "ipc": [
+      "461",
       "462"
     ],
-    "title": "Punishment for same offence when committed by person entrusted with custody",
+    "title": "Dishonestly breaking open receptacle containing property",
     "chapter": "XVII",
-    "change": "renumbered",
-    "old_text": "Breaking open closed receptacle by a person entrusted with custody of the closed receptacle.",
-    "new_text": "Breaking open or unfastening closed receptacle containing property by a person specifically entrusted with its custody.",
-    "punishment_old": "Imprisonment up to 3 years, or fine, or both",
-    "punishment_new": "Imprisonment up to 3 years, or fine, or both",
-    "explanation": "BNS Section 334 replaces IPC Section 462 punishing custodians, guards, or bank locker attendants who break open sealed containers entrusted to their charge. The breach of trusted custody incurs up to 3 years imprisonment.",
-    "tags": [
-      "custody breach",
-      "locker custodian",
-      "entrusted safe",
-      "safekeeping breach"
-    ],
+    "change": "merged",
+    "old_text": "Historical references for comparison only. IPC §§ 461, 462.",
+    "new_text": "(1) Whoever dishonestly or with intent to commit mischief, breaks open or unfastens any closed receptacle which contains or which he believes to contain property, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. (2) Whoever, being entrusted with any closed receptacle which contains or which he believes to contain property, without having authority to open the same, dishonestly, or with intent to commit mischief, breaks open or unfastens that receptacle, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+    "punishment_old": "Check the IPC version applicable on the relevant date.",
+    "punishment_new": "(1) Whoever dishonestly or with intent to commit mischief, breaks open or unfastens any closed receptacle which contains or which he believes to contain property, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. … (2) Whoever, being entrusted with any closed receptacle which contains or which he believes to contain property, without having authority to open the same, dishonestly, or with intent to commit mischief, breaks open or unfastens that receptacle, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+    "explanation": "Compare the scope of this section with IPC 461, 462. Read the clauses separately before applying a penalty or exception.",
+    "tags": [],
     "verified": false,
-    "source": "",
+    "source": "BNS §334, Act 45 of 2023, p. 92",
     "punishment": {
       "imprisonment_min_months": null,
       "imprisonment_max_months": 36,
@@ -1570,16 +1428,15 @@
       "death": false,
       "fine": "with_fine",
       "rigorous": "either",
-      "ipc_comparison": "same",
-      "text": "Imprisonment up to 3 years, or fine, or both"
+      "text": "(1) Whoever dishonestly or with intent to commit mischief, breaks open or unfastens any closed receptacle which contains or which he believes to contain property, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both. … (2) Whoever, being entrusted with any closed receptacle which contains or which he believes to contain property, without having authority to open the same, dishonestly, or with intent to commit mischief, breaks open or unfastens that receptacle, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both."
     },
-    "classification": {
-      "cognizable": true,
-      "bailable": false,
-      "compoundable": "no",
-      "triable_by": "any_magistrate",
-      "source": "BNSS First Schedule"
-    },
-    "related": null
+    "classification": null,
+    "related": null,
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    }
   }
 ]

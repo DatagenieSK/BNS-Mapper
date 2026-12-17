@@ -3,7 +3,7 @@
  * Caches static shell, design tokens, styles, scripts, chapters index, and chapter datasets for offline study.
  */
 
-const CACHE_NAME = 'bns-mapper-v19';
+const CACHE_NAME = 'bns-mapper-v20';
 const STATIC_ASSETS = [
   './',
   './index.html',

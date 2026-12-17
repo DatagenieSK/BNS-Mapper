@@ -11,10 +11,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized absconding to avoid service of summons with simple imprisonment up to 1 month or fine up to ₹500; if summons from court of justice, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent to issue the same, shall be punished with simple imprisonment up to one month, or fine up to ₹5,000, or both; if from a Court of Justice, with imprisonment up to six months, or fine up to ₹10,000, or both.",
+    "new_text": "Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where such summons or notice or order is to attend in person or by agent, or to produce a document or an electronic record in a Court shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "punishment_old": "General: up to 1 month or fine ₹500; Court of justice: up to 6 months or fine ₹1,000 (IPC Section 172).",
-    "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 206).",
-    "explanation": "Penalizes evading or absconding from official summons and judicial notices, increasing statutory fine limits tenfold. Renumbered from IPC Section 172.",
+    "punishment_new": "Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where such summons or notice or order is to attend in person or by agent, or to produce a document or an electronic record in a Court shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 172. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "absconding",
       "summons evasion",
@@ -22,10 +22,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 206; IPC Section 172",
+    "source": "BNS §206, Act 45 of 2023, p. 59",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        22
+      ]
+    }
   },
   {
     "id": "bns-207",
@@ -39,9 +45,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized intentionally preventing service or publication of summons with simple imprisonment up to 1 month or fine up to ₹500; from Court, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever intentionally prevents the serving on himself or another of any summons, notice or order, or prevents lawful affixing or publication thereof, shall be punished with simple imprisonment up to one month, or fine up to ₹5,000, or both; if from a Court of Justice, up to six months, or fine up to ₹10,000, or both.",
+    "new_text": "Whoever in any manner intentionally prevents the serving on himself, or on any other person, of any summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order, or intentionally prevents the lawful affixing to any place of any such summons, notice or order or intentionally removes any such summons, notice or order from any place to which it is lawfully affixed or intentionally prevents the lawful making of any proclamation, under the authority of any public servant legally competent, as such public servant, to direct such proclamation to be made,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent, or to produce a document or electronic record in a Court, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "punishment_old": "General: up to 1 month or fine ₹500; Court of justice: up to 6 months or fine ₹1,000 (IPC Section 173).",
-    "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 207).",
+    "punishment_new": "Whoever in any manner intentionally prevents the serving on himself, or on any other person, of any summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order, or intentionally prevents the lawful affixing to any place of any such summons, notice or order or intentionally removes any such summons, notice or order from any place to which it is lawfully affixed or intentionally prevents the lawful making of any proclamation, under the authority of any public servant legally competent, as such public servant, to direct such proclamation to be made,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent, or to produce a document or electronic record in a Court, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "explanation": "Criminalizes tearing down, refusing delivery, or physically obstructing process servers delivering judicial notices. Renumbered from IPC Section 173.",
     "tags": [
       "preventing service",
@@ -50,10 +56,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 207; IPC Section 173",
+    "source": "BNS §207, Act 45 of 2023, p. 59",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-208",
@@ -67,9 +79,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized intentional non-attendance in obedience to summons from public servant with simple imprisonment up to 1 month or fine up to ₹500; from Court, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever, being legally bound to attend in person or by agent in obedience to a summons, notice, or order from a public servant, intentionally omits to attend or departs before time, shall be punished with simple imprisonment up to one month, or fine up to ₹5,000, or both; if from a Court of Justice, up to six months, or fine up to ₹10,000, or both.",
+    "new_text": "Whoever, being legally bound to attend in person or by an agent at a certain place and time in obedience to a summons, notice, order, or proclamation proceeding from any public servant legally competent, as such public servant, to issue the same, intentionally omits to attend at that place or time or departs from the place where he is bound to attend before the time at which it is lawful for him to depart,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent in a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both. Illustrations. (a) A, being legally bound to appear before a High Court, in obedience to a subpoena issuing from that Court, intentionally omits to appear. A has committed the offence defined in this section. (b) A, being legally bound to appear before a District Judge, as a witness, in obedience to a summons issued by that District Judge intentionally omits to appear. A has committed the offence defined in this section.",
     "punishment_old": "General: up to 1 month or fine ₹500; Court: up to 6 months or fine ₹1,000 (IPC Section 174).",
-    "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 208).",
+    "punishment_new": "Whoever, being legally bound to attend in person or by an agent at a certain place and time in obedience to a summons, notice, order, or proclamation proceeding from any public servant legally competent, as such public servant, to issue the same, intentionally omits to attend at that place or time or departs from the place where he is bound to attend before the time at which it is lawful for him to depart,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the summons, notice, order or proclamation is to attend in person or by agent in a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "explanation": "Penalizes failing to appear before investigative officers, tax authorities, or courts pursuant to lawful summons. Renumbered from IPC Section 174.",
     "tags": [
       "non-attendance",
@@ -78,10 +90,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 208; IPC Section 174",
+    "source": "BNS §208, Act 45 of 2023, p. 59",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-209",
@@ -95,10 +113,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized failure to appear as required by proclamation under Section 82 of CrPC with imprisonment up to 3 years or fine; proclaimed offenders under serious crimes faced up to 7 years and fine.",
-    "new_text": "Whoever fails to appear at the specified place and time required by a proclamation published under sub-section (1) of section 84 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment up to three years, or fine, or both; and where proclaimed offender declaration is made under sub-section (4), with imprisonment up to seven years and fine.",
+    "new_text": "Whoever fails to appear at the specified place and the specified time as required by a proclamation published under sub-section (1) of section 84 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both, or with community service, and where a declaration has been made under sub-section (4) of that section pronouncing him as a proclaimed offender, he shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.",
     "punishment_old": "Basic proclamation: up to 3 years or fine or both; Proclaimed offender: up to 7 years and fine (IPC Section 174A).",
-    "punishment_new": "Basic proclamation: imprisonment up to 3 years, or fine, or both; Proclaimed offender: imprisonment up to 7 years, and fine (BNS Section 209).",
-    "explanation": "Punishes absconding proclaimed offenders who evade court appearances, referencing Section 84 of the newly enacted Bharatiya Nagarik Suraksha Sanhita (BNSS). Renumbered from IPC Section 174A.",
+    "punishment_new": "Whoever fails to appear at the specified place and the specified time as required by a proclamation published under sub-section (1) of section 84 of the Bharatiya Nagarik Suraksha Sanhita, 2023, shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both, or with community service, and where a declaration has been made under sub-section (4) of that section pronouncing him as a proclaimed offender, he shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.",
+    "explanation": "Compare the scope of this section with IPC 174A. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "proclaimed offender",
       "bnss section 84",
@@ -106,10 +124,16 @@
       "absconder"
     ],
     "verified": false,
-    "source": "BNS Section 209; IPC Section 174A",
+    "source": "BNS §209, Act 45 of 2023, p. 59",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-210",
@@ -123,10 +147,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized intentional omission to produce a document to a public servant with simple imprisonment up to 1 month or fine up to ₹500; to a Court, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, intentionally omits so to produce or deliver up the same, shall be punished with simple imprisonment up to one month, or fine up to ₹5,000, or both; if to a Court of Justice, up to six months, or fine up to ₹10,000, or both.",
+    "new_text": "Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, as such, intentionally omits so to produce or deliver up the same,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) and where the document or electronic record is to be produced or delivered up to a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both. Illustration. A, being legally bound to produce a document before a District Court, intentionally omits to produce the same. A has committed the offence defined in this section.",
     "punishment_old": "General: up to 1 month or fine ₹500; Court: up to 6 months or fine ₹1,000 (IPC Section 175).",
-    "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Court of Justice: up to 6 months or fine up to ₹10,000, or both (BNS Section 210).",
-    "explanation": "Penalizes withholding documents or electronic records from authorized public servants and courts, raising the fine limit tenfold. Renumbered from IPC Section 175.",
+    "punishment_new": "Whoever, being legally bound to produce or deliver up any document or electronic record to any public servant, as such, intentionally omits so to produce or deliver up the same,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) and where the document or electronic record is to be produced or delivered up to a Court with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 175. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "withholding document",
       "electronic record",
@@ -134,10 +158,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 210; IPC Section 175",
+    "source": "BNS §210, Act 45 of 2023, p. 60",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-211",
@@ -151,9 +181,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized intentional omission to give notice or information legally required with simple imprisonment up to 1 month or fine up to ₹500; regarding offence commission, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever, being legally bound to give any notice or information to any public servant, intentionally omits to give such notice or information, shall be punished with simple imprisonment up to one month, or fine up to ₹5,000, or both; if relating to the commission of an offence, up to six months, or fine up to ₹10,000, or both.",
+    "new_text": "Whoever, being legally bound to give any notice or to furnish information on any subject to any public servant, as such, intentionally omits to give such notice or to furnish such information in the manner and at the time required by law,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the notice or information required to be given respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both; (c) where the notice or information required to be given is required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023 with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
     "punishment_old": "General: up to 1 month or fine ₹500; Offence info: up to 6 months or fine ₹1,000 (IPC Section 176).",
-    "punishment_new": "General: up to 1 month or fine up to ₹5,000, or both; Offence reporting: up to 6 months or fine up to ₹10,000, or both (BNS Section 211).",
+    "punishment_new": "Whoever, being legally bound to give any notice or to furnish information on any subject to any public servant, as such, intentionally omits to give such notice or to furnish such information in the manner and at the time required by law,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both; (b) where the notice or information required to be given respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with simple imprisonment for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both; (c) where the notice or information required to be given is required by an order passed under section 394 of the Bharatiya Nagarik Suraksha Sanhita, 2023 with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
     "explanation": "Penalizes failure to notify authorities where a statutory duty to inform exists (e.g. reporting serious felonies). Renumbered from IPC Section 176.",
     "tags": [
       "failure to report",
@@ -162,10 +192,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 211; IPC Section 176",
+    "source": "BNS §211, Act 45 of 2023, p. 60",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-212",
@@ -179,9 +215,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized furnishing false information knowing it to be false with simple imprisonment up to 6 months or fine up to ₹1,000; regarding offence commission, up to 2 years or fine.",
-    "new_text": "Whoever, being legally bound to furnish information on any subject to any public servant, furnishes as true information which he knows or has reason to believe to be false, shall be punished with simple imprisonment up to six months, or fine up to ₹5,000, or both; if relating to commission of an offence, with imprisonment up to two years, or fine, or both.",
+    "new_text": "Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false,–– (a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees , or with both; (b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both. Illustrations. (a) A, a landholder, knowing of the commission of a murder within the limits of his estate, wilfully misinforms the Magistrate of the district that the death has occurred by accident in consequence of the bite of a snake. A is guilty of the offence defined in this section. (b) A, a village watchman, knowing that a considerable body of strangers has passed through his village in order to commit a dacoity in the house of Z, a wealthy merchant residing in a neighbouring place, and being legally bound to give early and punctual information of the above fact to the officer of the nearest police station, wilfully misinforms the police officer that a body of suspicious characters passed through the village with a view to commit dacoity in a certain distant place in a different direction. Here A is guilty of the offence defined in this section. Explanation .—In section 211 and in this section the word “offence” include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word “offender” includes any person who is alleged to have been guilty of any such act.",
     "punishment_old": "General: up to 6 months or fine ₹1,000; Offence related: up to 2 years or fine or both (IPC Section 177).",
-    "punishment_new": "General: up to 6 months or fine up to ₹5,000, or both; Offence related: imprisonment up to two years, or fine, or both (BNS Section 212).",
+    "punishment_new": "Whoever, being legally bound to furnish information on any subject to any public servant, as such, furnishes, as true, information on the subject which he knows or has reason to believe to be false,–– (a) shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees , or with both; (b) where the information which he is legally bound to give respects the commission of an offence, or is required for the purpose of preventing the commission of an offence, or in order to the apprehension of an offender, with imprisonment of either description for a term which may extend to two years, or with fine, or with both. … Explanation .—In section 211 and in this section the word “offence” include any act committed at any place out of India, which, if committed in India, would be punishable under any of the following sections, namely, 103, 105, 307, sub-sections (2), (3) and (4) of section 309, sub-sections (2), (3), (4) and (5) of section 310, 311, 312, clauses (f) and (g) of section 326, sub-sections (4), (6), (7) and (8) of section 331, clauses (a) and (b) of section 332 and the word “offender” includes any person who is alleged to have been guilty of any such act.",
     "explanation": "Penalizes providing deceptive or fabricated information to government officers when under a legal duty to furnish facts. Renumbered from IPC Section 177.",
     "tags": [
       "false information",
@@ -189,10 +225,16 @@
       "duty to report"
     ],
     "verified": false,
-    "source": "BNS Section 212; IPC Section 177",
+    "source": "BNS §212, Act 45 of 2023, p. 60",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-213",
@@ -206,9 +248,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized refusing to bind oneself by oath or affirmation when lawfully required with simple imprisonment up to 6 months or fine up to ₹1,000, or both.",
-    "new_text": "Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment up to six months, or with fine which may extend to five thousand rupees, or with both.",
+    "new_text": "Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Simple imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 178).",
-    "punishment_new": "Simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 213).",
+    "punishment_new": "Whoever refuses to bind himself by an oath or affirmation to state the truth, when required so to bind himself by a public servant legally competent to require that he shall so bind himself, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "Penalizes witnesses or deponents who refuse to take an oath or affirmation before judicial or quasi-judicial tribunals. Renumbered from IPC Section 178.",
     "tags": [
       "refusing oath",
@@ -217,10 +259,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 213; IPC Section 178",
+    "source": "BNS §213, Act 45 of 2023, p. 61",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-214",
@@ -234,9 +282,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized refusing to answer questions put by a public servant legally authorized to question with simple imprisonment up to 6 months or fine up to ₹1,000, or both.",
-    "new_text": "Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of legal powers, shall be punished with simple imprisonment up to six months, or fine up to five thousand rupees, or both.",
+    "new_text": "Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Simple imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 179).",
-    "punishment_new": "Simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 214).",
+    "punishment_new": "Whoever, being legally bound to state the truth on any subject to any public servant, refuses to answer any question demanded of him touching that subject by such public servant in the exercise of the legal powers of such public servant, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "Penalizes recalcitrant witnesses who refuse to answer lawful inquiries during administrative or judicial investigations (subject to Article 20(3) self-incrimination safeguards). Renumbered from IPC Section 179.",
     "tags": [
       "refusing to answer",
@@ -245,10 +293,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 214; IPC Section 179",
+    "source": "BNS §214, Act 45 of 2023, p. 61",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-215",
@@ -262,9 +316,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized refusing to sign a statement made to a public servant when legally required with simple imprisonment up to 3 months or fine up to ₹500, or both.",
-    "new_text": "Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, shall be punished with simple imprisonment up to three months, or with fine which may extend to two thousand rupees, or with both.",
+    "new_text": "Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, shall be punished with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both.",
     "punishment_old": "Simple imprisonment up to 3 months, or fine up to ₹500, or both (IPC Section 180).",
-    "punishment_new": "Simple imprisonment for a term which may extend to three months, or with fine which may extend to two thousand rupees, or with both (BNS Section 215).",
+    "punishment_new": "Whoever refuses to sign any statement made by him, when required to sign that statement by a public servant legally competent to require that he shall sign that statement, shall be punished with simple imprisonment for a term which may extend to three months, or with fine which may extend to three thousand rupees, or with both.",
     "explanation": "Penalizes refusing to sign depositions or recorded formal statements where the law mandates execution. Renumbered from IPC Section 180.",
     "tags": [
       "signing statement",
@@ -272,10 +326,16 @@
       "procedural compliance"
     ],
     "verified": false,
-    "source": "BNS Section 215; IPC Section 180",
+    "source": "BNS §215, Act 45 of 2023, p. 61",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-216",
@@ -289,9 +349,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized making false statements under oath or affirmation to a public servant with imprisonment up to 3 years and fine.",
-    "new_text": "Whoever, being legally bound by an oath or affirmation to state the truth on any subject to any public servant, makes any statement which is false, and which he knows or believes to be false, shall be punished with imprisonment up to three years, and fine.",
+    "new_text": "Whoever, being legally bound by an oath or affirmation to state the truth on any subject to any public servant or other person authorised by law to administer such oath or affirmation, makes, to such public servant or other person as aforesaid, touching that subject, any statement which is false, and which he either knows or believes to be false or does not believe to be true, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
     "punishment_old": "Imprisonment of either description up to 3 years, and fine (IPC Section 181).",
-    "punishment_new": "Imprisonment of either description up to three years, and shall also be liable to fine (BNS Section 216).",
+    "punishment_new": "Whoever, being legally bound by an oath or affirmation to state the truth on any subject to any public servant or other person authorised by law to administer such oath or affirmation, makes, to such public servant or other person as aforesaid, touching that subject, any statement which is false, and which he either knows or believes to be false or does not believe to be true, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
     "explanation": "Penalizes perjury and swearing false affidavits before public functionaries authorized to administer oaths. Renumbered from IPC Section 181.",
     "tags": [
       "false oath",
@@ -300,10 +360,16 @@
       "judicial sanctity"
     ],
     "verified": false,
-    "source": "BNS Section 216; IPC Section 181",
+    "source": "BNS §216, Act 45 of 2023, p. 61",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-217",
@@ -317,10 +383,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized giving false information to a public servant intending to cause them to use lawful power to the injury or annoyance of another with imprisonment up to 6 months or fine up to ₹1,000, or both.",
-    "new_text": "Whoever gives to any public servant any information which he knows or believes to be false, intending thereby to cause such public servant to use his lawful power to cause injury or annoyance to any person, shall be punished with imprisonment up to six months, or fine up to ten thousand rupees, or both.",
+    "new_text": "Whoever gives to any public servant any information which he knows or believes to be false, intending thereby to cause, or knowing it to be likely that he will thereby cause, such public servant— (a) to do or omit anything which such public servant ought not to do or omit if the true state of facts respecting which such information is given were known by him; or (b) to use the lawful power of such public servant to the injury or annoyance of any person, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both. Illustrations. (a) A informs a Magistrate that Z, a police officer, subordinate to such Magistrate, has been guilty of neglect of duty or misconduct, knowing such information to be false, and knowing it to be likely that the information will cause the Magistrate to dismiss Z. A has committed the offence defined in this section. (b) A falsely informs a public servant that Z has contraband salt in a secret place, knowing such information to be false, and knowing that it is likely that the consequence of the information will be a search of Z’s premises, attended with annoyance to Z. A has committed the offence defined in this section. (c) A falsely informs a policeman that he has been assaulted and robbed in the neighbourhood of a particular village. He does not mention the name of any person as one of his assailants, but knows it to be likely that in consequence of this information the police will make enquiries and institute searches in the village to the annoyance of the villagers or some of them. A has committed an offence under this section.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 182).",
-    "punishment_new": "Imprisonment of either description up to six months, or with fine which may extend to ten thousand rupees, or with both (BNS Section 217).",
-    "explanation": "Penalizes filing fabricated police complaints or malicious reports designed to weaponize law enforcement against innocent rivals, raising the fine tenfold. Renumbered from IPC Section 182.",
+    "punishment_new": "Whoever gives to any public servant any information which he knows or believes to be false, intending thereby to cause, or knowing it to be likely that he will thereby cause, such public servant— (a) to do or omit anything which such public servant ought not to do or omit if the true state of facts respecting which such information is given were known by him; or (b) to use the lawful power of such public servant to the injury or annoyance of any person, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to ten thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 182. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "false complaint",
       "malicious prosecution",
@@ -328,10 +394,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 217; IPC Section 182",
+    "source": "BNS §217, Act 45 of 2023, p. 61",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    }
   },
   {
     "id": "bns-218",
@@ -345,9 +417,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized resisting the attachment or taking of property under lawful authority of a public servant with imprisonment up to 6 months or fine up to ₹1,000, or both.",
-    "new_text": "Whoever offers any resistance to the taking of any property by the lawful authority of any public servant, knowing or having reason to believe that he is such public servant, shall be punished with imprisonment up to six months, or fine up to five thousand rupees, or both.",
+    "new_text": "Whoever offers any resistance to the taking of any property by the lawful authority of any public servant, knowing or having reason to believe that he is such public servant, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 6 months, or fine up to ₹1,000, or both (IPC Section 183).",
-    "punishment_new": "Imprisonment of either description up to six months, or with fine which may extend to five thousand rupees, or with both (BNS Section 218).",
+    "punishment_new": "Whoever offers any resistance to the taking of any property by the lawful authority of any public servant, knowing or having reason to believe that he is such public servant, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to ten thousand rupees, or with both.",
     "explanation": "Penalizes resisting bailiffs or tax collectors carrying out lawful court attachments or property seizures. Renumbered from IPC Section 183.",
     "tags": [
       "resisting attachment",
@@ -356,10 +428,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 218; IPC Section 183",
+    "source": "BNS §218, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-219",
@@ -373,9 +451,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized intentionally obstructing public auctions of property conducted under authority of a public servant with imprisonment up to 1 month or fine up to ₹500, or both.",
-    "new_text": "Whoever intentionally obstructs any sale of property offered for sale by the lawful authority of any public servant, shall be punished with imprisonment up to one month, or with fine which may extend to five thousand rupees, or with both.",
+    "new_text": "Whoever intentionally obstructs any sale of property offered for sale by the lawful authority of any public servant, as such, shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "Imprisonment up to 1 month, or fine up to ₹500, or both (IPC Section 184).",
-    "punishment_new": "Imprisonment of either description up to one month, or with fine which may extend to five thousand rupees, or with both (BNS Section 219).",
+    "punishment_new": "Whoever intentionally obstructs any sale of property offered for sale by the lawful authority of any public servant, as such, shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "Protects public revenue and judicial recovery auctions against disruptions and physical obstruction. Renumbered from IPC Section 184.",
     "tags": [
       "obstructing auction",
@@ -383,10 +461,16 @@
       "public auction"
     ],
     "verified": false,
-    "source": "BNS Section 219; IPC Section 184",
+    "source": "BNS §219, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-220",
@@ -400,9 +484,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized bidding for property when under legal incapacity, or bidding without intention to perform obligations, with imprisonment up to 1 month or fine up to ₹200, or both.",
-    "new_text": "Whoever, at any sale of property held by authority of a public servant, bids for property under legal incapacity to purchase, or bids without intending to perform the obligations incurred, shall be punished with imprisonment up to one month, or fine up to two thousand rupees, or both.",
+    "new_text": "Whoever, at any sale of property held by the lawful authority of a public servant, as such, purchases or bids for any property on account of any person, whether himself or any other, whom he knows to be under a legal incapacity to purchase that property at that sale, or bids for such property not intending to perform the obligations under which he lays himself by such bidding, shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both.",
     "punishment_old": "Imprisonment up to 1 month, or fine up to ₹200, or both (IPC Section 185).",
-    "punishment_new": "Imprisonment of either description up to one month, or with fine which may extend to two thousand rupees, or with both (BNS Section 220).",
+    "punishment_new": "Whoever, at any sale of property held by the lawful authority of a public servant, as such, purchases or bids for any property on account of any person, whether himself or any other, whom he knows to be under a legal incapacity to purchase that property at that sale, or bids for such property not intending to perform the obligations under which he lays himself by such bidding, shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both.",
     "explanation": "Penalizes sham bidding and cartel rigging at court auctions by parties legally barred or having no intention to pay. Renumbered from IPC Section 185.",
     "tags": [
       "auction rigging",
@@ -410,10 +494,16 @@
       "public auction fraud"
     ],
     "verified": false,
-    "source": "BNS Section 220; IPC Section 185",
+    "source": "BNS §220, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-221",
@@ -427,10 +517,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized voluntarily obstructing a public servant in discharge of public functions with imprisonment up to 3 months or fine up to ₹500, or both.",
-    "new_text": "Whoever voluntarily obstructs any public servant in the discharge of his public functions, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five thousand rupees, or with both.",
+    "new_text": "Whoever voluntarily obstructs any public servant in the discharge of his public functions, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand and five hundred rupees, or with both.",
     "punishment_old": "Imprisonment up to 3 months, or fine up to ₹500, or both (IPC Section 186).",
-    "punishment_new": "Imprisonment of either description up to three months, or with fine which may extend to five thousand rupees, or with both (BNS Section 221).",
-    "explanation": "Core statutory shield penalizing physical or administrative obstruction of civil servants performing lawful duties, raising the maximum fine from ₹500 to ₹5,000. Renumbered from IPC Section 186.",
+    "punishment_new": "Whoever voluntarily obstructs any public servant in the discharge of his public functions, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two thousand and five hundred rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 186. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "obstructing officer",
       "discharge of duty",
@@ -438,10 +528,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 221; IPC Section 186",
+    "source": "BNS §221, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-222",
@@ -455,9 +551,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized omitting to assist a public servant when legally bound to assist with simple imprisonment up to 1 month or fine up to ₹200; if for executing process or suppressing riot, up to 6 months or fine up to ₹500.",
-    "new_text": "Whoever, being bound by law to render or furnish assistance to any public servant in the execution of his duty, intentionally omits to give such assistance, shall be punished with simple imprisonment up to one month, or fine up to ₹2,500, or both; if assistance is demanded to execute legal process or suppress riot/affray, up to six months, or fine up to ₹5,000, or both.",
+    "new_text": "Whoever, being bound by law to render or furnish assistance to any public servant in the execution of his public duty, intentionally omits to give such assistance,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to two thousand and five hundred rupees, or with both; (b) and where such assistance be demanded of him by a public servant legally competent to make such demand for the purposes of executing any process lawfully issued by a Court or of preventing the commission of an offence, or suppressing a riot, or affray, or of apprehending a person charged with or guilty of an offence, or of having escaped from lawful custody, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "punishment_old": "General: up to 1 month or fine ₹200; Process/riot: up to 6 months or fine ₹500 (IPC Section 187).",
-    "punishment_new": "General: up to 1 month or fine up to ₹2,500, or both; Legal process / riot suppression: up to 6 months or fine up to ₹5,000, or both (BNS Section 222).",
+    "punishment_new": "Whoever, being bound by law to render or furnish assistance to any public servant in the execution of his public duty, intentionally omits to give such assistance,–– (a) shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to two thousand and five hundred rupees, or with both; (b) and where such assistance be demanded of him by a public servant legally competent to make such demand for the purposes of executing any process lawfully issued by a Court or of preventing the commission of an offence, or suppressing a riot, or affray, or of apprehending a person charged with or guilty of an offence, or of having escaped from lawful custody, shall be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
     "explanation": "Enforces civic duty to assist police and public officers in apprehending criminals or quelling riots when legally called upon. Renumbered from IPC Section 187.",
     "tags": [
       "duty to assist",
@@ -466,10 +562,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 222; IPC Section 187",
+    "source": "BNS §222, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-223",
@@ -483,10 +585,10 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized disobedience to orders promulgated by public servants (e.g. Section 144 orders) with simple imprisonment up to 1 month or fine up to ₹200; if causing danger to life/health, up to 6 months or fine up to ₹1,000.",
-    "new_text": "Whoever, knowing that an order has been promulgated by a public servant lawfully empowered to direct abstention from a certain act, disobeys such direction, shall be punished with simple imprisonment up to one month, or fine up to ₹2,500, or both; and if disobedience causes danger to human life, health or safety, or causes a riot, with imprisonment up to six months, or fine up to ₹5,000, or both.",
+    "new_text": "Whoever, knowing that, by an order promulgated by a public servant lawfully empowered to promulgate such order, he is directed to abstain from a certain act, or to take certain order with certain property in his possession or under his management, disobeys such direction,–– (a) shall, if such disobedience causes or tends to cause obstruction, annoyance or injury, or risk of obstruction, annoyance or injury, to any person lawfully employed, be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to two thousand and five hundred rupees, or with both; (b) and where such disobedience causes or tends to cause danger to human life, health or safety, or causes or tends to cause a riot or affray, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both. Explanation. —It is not necessary that the offender should intend to produce harm, or contemplate his disobedience as likely to produce harm. It is sufficient that he knows of the order which he disobeys, and that his disobedience produces, or is likely to produce, harm. Illustration. An order is promulgated by a public servant lawfully empowered to promulgate such order, directing that a religious procession shall not pass down a certain street. A knowingly disobeys the order, and thereby causes danger of riot. A has committed the offence defined in this section.",
     "punishment_old": "General: up to 1 month or fine ₹200; Endangering life/riot: up to 6 months or fine ₹1,000 (IPC Section 188).",
-    "punishment_new": "General: simple imprisonment up to 1 month, or fine up to ₹2,500, or both; Endangering life/health/riot: imprisonment up to 6 months, or fine up to ₹5,000, or both (BNS Section 223).",
-    "explanation": "Penalizes violating curfew, prohibitory assembly orders, or public health directives promulgated by district magistrates, raising statutory fine ceilings. Renumbered from IPC Section 188.",
+    "punishment_new": "Whoever, knowing that, by an order promulgated by a public servant lawfully empowered to promulgate such order, he is directed to abstain from a certain act, or to take certain order with certain property in his possession or under his management, disobeys such direction,–– (a) shall, if such disobedience causes or tends to cause obstruction, annoyance or injury, or risk of obstruction, annoyance or injury, to any person lawfully employed, be punished with simple imprisonment for a term which may extend to six months, or with fine which may extend to two thousand and five hundred rupees, or with both; (b) and where such disobedience causes or tends to cause danger to human life, health or safety, or causes or tends to cause a riot or affray, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
+    "explanation": "Compare the scope of this section with IPC 188. Check the conditions in the enacted provision and any applicable amendments.",
     "tags": [
       "curfew violation",
       "prohibitory order",
@@ -495,10 +597,16 @@
       "fine revision"
     ],
     "verified": false,
-    "source": "BNS Section 223; IPC Section 188",
+    "source": "BNS §223, Act 45 of 2023, p. 62",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-224",
@@ -512,9 +620,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized holding out any threat of injury to a public servant to induce them to do or forbear any official act with imprisonment up to 2 years or fine or both.",
-    "new_text": "Whoever holds out any threat of injury to any public servant, or to any person in whom he believes that public servant to be interested, for the purpose of inducing that public servant to do any act, or to forbear or delay any act connected with the exercise of his public functions, shall be punished with imprisonment up to two years, or with fine, or with both.",
+    "new_text": "Whoever holds out any threat of injury to any public servant, or to any person in whom he believes that public servant to be interested, for the purpose of inducing that public servant to do any act, or to forbear or delay to do any act, connected with the exercise of the public functions of such public servant, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "punishment_old": "Imprisonment of either description up to 2 years, or with fine, or with both (IPC Section 189).",
-    "punishment_new": "Imprisonment of either description up to two years, or with fine, or with both (BNS Section 224).",
+    "punishment_new": "Whoever holds out any threat of injury to any public servant, or to any person in whom he believes that public servant to be interested, for the purpose of inducing that public servant to do any act, or to forbear or delay to do any act, connected with the exercise of the public functions of such public servant, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
     "explanation": "Protects public officials against blackmail, physical threats, or harassment aimed at derailing official enforcement actions. Renumbered from IPC Section 189.",
     "tags": [
       "threat to officer",
@@ -522,10 +630,16 @@
       "coercing public servant"
     ],
     "verified": false,
-    "source": "BNS Section 224; IPC Section 189",
+    "source": "BNS §224, Act 45 of 2023, p. 63",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-225",
@@ -539,9 +653,9 @@
     "chapter": "XIII",
     "change": "renumbered",
     "old_text": "Penalized holding out threats of injury to induce any person to refrain from applying to a public servant for protection with imprisonment up to 1 year or fine or both.",
-    "new_text": "Whoever holds out any threat of injury to any person for the purpose of inducing that person to refrain or desist from making a legal application for protection against any injury to any public servant legally empowered as such to give such protection, shall be punished with imprisonment up to one year, or with fine, or with both.",
+    "new_text": "Whoever holds out any threat of injury to any person for the purpose of inducing that person to refrain or desist from making a legal application for protection against any injury to any public servant legally empowered as such to give such protection, or to cause such protection to be given, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
     "punishment_old": "Imprisonment of either description up to 1 year, or with fine, or with both (IPC Section 190).",
-    "punishment_new": "Imprisonment of either description up to one year, or with fine, or with both (BNS Section 225).",
+    "punishment_new": "Whoever holds out any threat of injury to any person for the purpose of inducing that person to refrain or desist from making a legal application for protection against any injury to any public servant legally empowered as such to give such protection, or to cause such protection to be given, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.",
     "explanation": "Guarantees citizen access to justice and administrative remedy by penalizing intimidation designed to prevent victims from approaching police or magistrates. Renumbered from IPC Section 190.",
     "tags": [
       "witness intimidation",
@@ -549,10 +663,16 @@
       "preventing complaint"
     ],
     "verified": false,
-    "source": "BNS Section 225; IPC Section 190",
+    "source": "BNS §225, Act 45 of 2023, p. 63",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    }
   },
   {
     "id": "bns-226",
@@ -566,9 +686,9 @@
     "chapter": "XIII",
     "change": "new",
     "old_text": "None (General attempt to commit suicide under IPC Section 309 was rendered practically inoperative by the Mental Healthcare Act, 2017; no specific provision existed for blackmailing public servants via suicide threats).",
-    "new_text": "Whoever attempts to commit suicide with the intent to compel or restrain any public servant from exercising his lawful power, shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service.",
+    "new_text": "Whoever attempts to commit suicide with the intent to compel or restrain any public servant from discharging his official duty shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service.",
     "punishment_old": "Not specifically codified in IPC.",
-    "punishment_new": "Simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service (BNS Section 226).",
+    "punishment_new": "Whoever attempts to commit suicide with the intent to compel or restrain any public servant from discharging his official duty shall be punished with simple imprisonment for a term which may extend to one year, or with fine, or with both, or with community service.",
     "explanation": "A major statutory innovation in the BNS. While ordinary suicide attempts are not penalized, Section 226 specifically criminalizes suicide attempts deployed as public blackmail (such as self-immolation or hunger strikes) to coerce or prevent public servants from executing lawful duties, including community service as an alternative sanction.",
     "tags": [
       "new offence",
@@ -579,9 +699,15 @@
       "landmark reform"
     ],
     "verified": false,
-    "source": "BNS Section 226 (New Provision)",
+    "source": "BNS §226, Act 45 of 2023, p. 63",
     "punishment": null,
     "classification": null,
-    "related": null
+    "related": null,
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    }
   }
 ]

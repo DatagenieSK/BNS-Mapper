@@ -1,2506 +1,4666 @@
 [
   {
     "id": "bns-1",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 1",
+    "source": "BNS §1, Act 45 of 2023, p. 1",
+    "audit": {
+      "gazette_page": 1,
+      "comparison_pages": [
+        1
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-2",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 2",
+    "source": "BNS §2, Act 45 of 2023, p. 2",
+    "audit": {
+      "gazette_page": 2,
+      "comparison_pages": [
+        1,
+        2,
+        3
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-3",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 3",
+    "source": "BNS §3, Act 45 of 2023, p. 6",
+    "audit": {
+      "gazette_page": 6,
+      "comparison_pages": [
+        3,
+        4
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-4",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 4",
+    "source": "BNS §4, Act 45 of 2023, p. 8",
+    "audit": {
+      "gazette_page": 8,
+      "comparison_pages": [
+        4
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-5",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 5",
+    "source": "BNS §5, Act 45 of 2023, p. 8",
+    "audit": {
+      "gazette_page": 8,
+      "comparison_pages": [
+        4
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-6",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 6",
+    "source": "BNS §6, Act 45 of 2023, p. 8",
+    "audit": {
+      "gazette_page": 8,
+      "comparison_pages": [
+        4
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-7",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 7",
+    "source": "BNS §7, Act 45 of 2023, p. 8",
+    "audit": {
+      "gazette_page": 8,
+      "comparison_pages": [
+        4
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-8",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 8",
+    "source": "BNS §8, Act 45 of 2023, p. 8",
+    "audit": {
+      "gazette_page": 8,
+      "comparison_pages": [
+        4,
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-9",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 9",
+    "source": "BNS §9, Act 45 of 2023, p. 9",
+    "audit": {
+      "gazette_page": 9,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-10",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 10",
+    "source": "BNS §10, Act 45 of 2023, p. 10",
+    "audit": {
+      "gazette_page": 10,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-11",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 11",
+    "source": "BNS §11, Act 45 of 2023, p. 10",
+    "audit": {
+      "gazette_page": 10,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-12",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 12",
+    "source": "BNS §12, Act 45 of 2023, p. 10",
+    "audit": {
+      "gazette_page": 10,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-13",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 13",
+    "source": "BNS §13, Act 45 of 2023, p. 10",
+    "audit": {
+      "gazette_page": 10,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-14",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 14",
+    "source": "BNS §14, Act 45 of 2023, p. 10",
+    "audit": {
+      "gazette_page": 10,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-15",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 15",
+    "source": "BNS §15, Act 45 of 2023, p. 11",
+    "audit": {
+      "gazette_page": 11,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-16",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 16",
+    "source": "BNS §16, Act 45 of 2023, p. 11",
+    "audit": {
+      "gazette_page": 11,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-17",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 17",
+    "source": "BNS §17, Act 45 of 2023, p. 11",
+    "audit": {
+      "gazette_page": 11,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-18",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 18",
+    "source": "BNS §18, Act 45 of 2023, p. 11",
+    "audit": {
+      "gazette_page": 11,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-19",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 19",
+    "source": "BNS §19, Act 45 of 2023, p. 11",
+    "audit": {
+      "gazette_page": 11,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-20",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 20",
+    "source": "BNS §20, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-21",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 21",
+    "source": "BNS §21, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-22",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 22",
+    "source": "BNS §22, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        5
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-23",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 23",
+    "source": "BNS §23, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-24",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 24",
+    "source": "BNS §24, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-25",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 25",
+    "source": "BNS §25, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-26",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 26",
+    "source": "BNS §26, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-27",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 27",
+    "source": "BNS §27, Act 45 of 2023, p. 12",
+    "audit": {
+      "gazette_page": 12,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-28",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 28",
+    "source": "BNS §28, Act 45 of 2023, p. 13",
+    "audit": {
+      "gazette_page": 13,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-29",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 29",
+    "source": "BNS §29, Act 45 of 2023, p. 13",
+    "audit": {
+      "gazette_page": 13,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-30",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 30",
+    "source": "BNS §30, Act 45 of 2023, p. 13",
+    "audit": {
+      "gazette_page": 13,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-31",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 31",
+    "source": "BNS §31, Act 45 of 2023, p. 14",
+    "audit": {
+      "gazette_page": 14,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-32",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 32",
+    "source": "BNS §32, Act 45 of 2023, p. 14",
+    "audit": {
+      "gazette_page": 14,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-33",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 33",
+    "source": "BNS §33, Act 45 of 2023, p. 14",
+    "audit": {
+      "gazette_page": 14,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-34",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 34",
+    "source": "BNS §34, Act 45 of 2023, p. 14",
+    "audit": {
+      "gazette_page": 14,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-35",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 35",
+    "source": "BNS §35, Act 45 of 2023, p. 14",
+    "audit": {
+      "gazette_page": 14,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-36",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 36",
+    "source": "BNS §36, Act 45 of 2023, p. 15",
+    "audit": {
+      "gazette_page": 15,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-37",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 37",
+    "source": "BNS §37, Act 45 of 2023, p. 15",
+    "audit": {
+      "gazette_page": 15,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-38",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 38",
+    "source": "BNS §38, Act 45 of 2023, p. 15",
+    "audit": {
+      "gazette_page": 15,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-39",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 39",
+    "source": "BNS §39, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        6
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-40",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 40",
+    "source": "BNS §40, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-41",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 41",
+    "source": "BNS §41, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-42",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 42",
+    "source": "BNS §42, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-43",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 43",
+    "source": "BNS §43, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-44",
-    "source": "Bharatiya Nyaya Sanhita, 2023, Section 44",
+    "source": "BNS §44, Act 45 of 2023, p. 16",
+    "audit": {
+      "gazette_page": 16,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-45",
-    "source": "BNS Section 45; IPC Section 107",
+    "source": "BNS §45, Act 45 of 2023, p. 17",
+    "audit": {
+      "gazette_page": 17,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-46",
-    "source": "BNS Section 46; IPC Section 108",
+    "source": "BNS §46, Act 45 of 2023, p. 17",
+    "audit": {
+      "gazette_page": 17,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-47",
-    "source": "BNS Section 47; IPC Section 108A",
+    "source": "BNS §47, Act 45 of 2023, p. 18",
+    "audit": {
+      "gazette_page": 18,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-48",
-    "source": "BNS Section 48 (New Provision)",
+    "source": "BNS §48, Act 45 of 2023, p. 18",
+    "audit": {
+      "gazette_page": 18,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-49",
-    "source": "BNS Section 49; IPC Section 109",
+    "source": "BNS §49, Act 45 of 2023, p. 19",
+    "audit": {
+      "gazette_page": 19,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-50",
-    "source": "BNS Section 50; IPC Section 110",
+    "source": "BNS §50, Act 45 of 2023, p. 19",
+    "audit": {
+      "gazette_page": 19,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-51",
-    "source": "BNS Section 51; IPC Section 111",
+    "source": "BNS §51, Act 45 of 2023, p. 19",
+    "audit": {
+      "gazette_page": 19,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-52",
-    "source": "BNS Section 52; IPC Section 112",
+    "source": "BNS §52, Act 45 of 2023, p. 19",
+    "audit": {
+      "gazette_page": 19,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-53",
-    "source": "BNS Section 53; IPC Section 113",
+    "source": "BNS §53, Act 45 of 2023, p. 20",
+    "audit": {
+      "gazette_page": 20,
+      "comparison_pages": [
+        7
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-54",
-    "source": "BNS Section 54; IPC Section 114",
+    "source": "BNS §54, Act 45 of 2023, p. 20",
+    "audit": {
+      "gazette_page": 20,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-55",
-    "source": "BNS Section 55; IPC Section 115",
+    "source": "BNS §55, Act 45 of 2023, p. 20",
+    "audit": {
+      "gazette_page": 20,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-56",
-    "source": "BNS Section 56; IPC Section 116",
+    "source": "BNS §56, Act 45 of 2023, p. 20",
+    "audit": {
+      "gazette_page": 20,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-57",
-    "source": "BNS Section 57; IPC Section 117",
+    "source": "BNS §57, Act 45 of 2023, p. 21",
+    "audit": {
+      "gazette_page": 21,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-58",
-    "source": "BNS Section 58; IPC Section 118",
+    "source": "BNS §58, Act 45 of 2023, p. 21",
+    "audit": {
+      "gazette_page": 21,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-59",
-    "source": "BNS Section 59; IPC Section 119",
+    "source": "BNS §59, Act 45 of 2023, p. 21",
+    "audit": {
+      "gazette_page": 21,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-60",
-    "source": "BNS Section 60; IPC Section 120",
+    "source": "BNS §60, Act 45 of 2023, p. 22",
+    "audit": {
+      "gazette_page": 22,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-61",
-    "source": "BNS Section 61; IPC Sections 120A, 120B",
+    "source": "BNS §61, Act 45 of 2023, p. 22",
+    "audit": {
+      "gazette_page": 22,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-62",
-    "source": "BNS Section 62; IPC Section 511",
+    "source": "BNS §62, Act 45 of 2023, p. 22",
+    "audit": {
+      "gazette_page": 22,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-63",
-    "source": "BNS Section 63; IPC Section 375",
+    "source": "BNS §63, Act 45 of 2023, p. 23",
+    "audit": {
+      "gazette_page": 23,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-64",
-    "source": "BNS Section 64; IPC Section 376",
+    "source": "BNS §64, Act 45 of 2023, p. 23",
+    "audit": {
+      "gazette_page": 23,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-65",
-    "source": "BNS Section 65; IPC Sections 376(3), 376AB",
+    "source": "BNS §65, Act 45 of 2023, p. 25",
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-66",
-    "source": "BNS Section 66; IPC Section 376A",
+    "source": "BNS §66, Act 45 of 2023, p. 25",
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        8
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-67",
-    "source": "BNS Section 67; IPC Section 376B",
+    "source": "BNS §67, Act 45 of 2023, p. 25",
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-68",
-    "source": "BNS Section 68; IPC Section 376C",
+    "source": "BNS §68, Act 45 of 2023, p. 25",
+    "audit": {
+      "gazette_page": 25,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-69",
-    "source": "BNS Section 69 (New Provision)",
+    "source": "BNS §69, Act 45 of 2023, p. 26",
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-70",
-    "source": "BNS Section 70; IPC Sections 376D, 376DA, 376DB",
+    "source": "BNS §70, Act 45 of 2023, p. 26",
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-71",
-    "source": "BNS Section 71; IPC Section 376E",
+    "source": "BNS §71, Act 45 of 2023, p. 26",
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-72",
-    "source": "BNS Section 72; IPC Section 228A",
+    "source": "BNS §72, Act 45 of 2023, p. 26",
+    "audit": {
+      "gazette_page": 26,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-73",
-    "source": "BNS Section 73; IPC Section 228A(3)",
+    "source": "BNS §73, Act 45 of 2023, p. 27",
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-74",
-    "source": "BNS Section 74; IPC Section 354",
+    "source": "BNS §74, Act 45 of 2023, p. 27",
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-75",
-    "source": "BNS Section 75; IPC Section 354A",
+    "source": "BNS §75, Act 45 of 2023, p. 27",
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-76",
-    "source": "BNS Section 76; IPC Section 354B",
+    "source": "BNS §76, Act 45 of 2023, p. 27",
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-77",
-    "source": "BNS Section 77; IPC Section 354C",
+    "source": "BNS §77, Act 45 of 2023, p. 27",
+    "audit": {
+      "gazette_page": 27,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-78",
-    "source": "BNS Section 78; IPC Section 354D",
+    "source": "BNS §78, Act 45 of 2023, p. 28",
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-79",
-    "source": "BNS Section 79; IPC Section 509",
+    "source": "BNS §79, Act 45 of 2023, p. 28",
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-80",
-    "source": "BNS Section 80; IPC Section 304B",
+    "source": "BNS §80, Act 45 of 2023, p. 28",
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        9
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-81",
-    "source": "BNS Section 81; IPC Section 493",
+    "source": "BNS §81, Act 45 of 2023, p. 28",
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-82",
-    "source": "BNS Section 82; IPC Sections 494, 495",
+    "source": "BNS §82, Act 45 of 2023, p. 28",
+    "audit": {
+      "gazette_page": 28,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-83",
-    "source": "BNS Section 83; IPC Section 496",
+    "source": "BNS §83, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-84",
-    "source": "BNS Section 84; IPC Section 498",
+    "source": "BNS §84, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-85",
-    "source": "BNS Section 85; IPC Section 498A",
+    "source": "BNS §85, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-86",
-    "source": "BNS Section 86; IPC Section 498A Explanation",
+    "source": "BNS §86, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-87",
-    "source": "BNS Section 87; IPC Section 366",
+    "source": "BNS §87, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-88",
-    "source": "BNS Section 88; IPC Section 312",
+    "source": "BNS §88, Act 45 of 2023, p. 29",
+    "audit": {
+      "gazette_page": 29,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-89",
-    "source": "BNS Section 89; IPC Section 313",
+    "source": "BNS §89, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-90",
-    "source": "BNS Section 90; IPC Section 314",
+    "source": "BNS §90, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-91",
-    "source": "BNS Section 91; IPC Section 315",
+    "source": "BNS §91, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-92",
-    "source": "BNS Section 92; IPC Section 316",
+    "source": "BNS §92, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-93",
-    "source": "BNS Section 93; IPC Section 317",
+    "source": "BNS §93, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        10
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-94",
-    "source": "BNS Section 94; IPC Section 318",
+    "source": "BNS §94, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-95",
-    "source": "BNS Section 95 (New Provision)",
+    "source": "BNS §95, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-96",
-    "source": "BNS Section 96; IPC Section 366A",
+    "source": "BNS §96, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-97",
-    "source": "BNS Section 97; IPC Section 366B",
+    "source": "BNS §97, Act 45 of 2023, p. 30",
+    "audit": {
+      "gazette_page": 30,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-98",
-    "source": "BNS Section 98; IPC Section 372",
+    "source": "BNS §98, Act 45 of 2023, p. 31",
+    "audit": {
+      "gazette_page": 31,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-99",
-    "source": "BNS Section 99; IPC Section 373",
+    "source": "BNS §99, Act 45 of 2023, p. 31",
+    "audit": {
+      "gazette_page": 31,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-100",
-    "source": "BNS Section 100; IPC Section 299",
+    "source": "BNS §100, Act 45 of 2023, p. 31",
+    "audit": {
+      "gazette_page": 31,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-101",
-    "source": "BNS Section 101; IPC Section 300",
+    "source": "BNS §101, Act 45 of 2023, p. 32",
+    "audit": {
+      "gazette_page": 32,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-102",
-    "source": "BNS Section 102; IPC Section 301",
+    "source": "BNS §102, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-103",
-    "source": "BNS Section 103; IPC Section 302",
+    "source": "BNS §103, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        11
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-104",
-    "source": "BNS Section 104; IPC Section 303",
+    "source": "BNS §104, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-105",
-    "source": "BNS Section 105; IPC Section 304",
+    "source": "BNS §105, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-106",
-    "source": "BNS §106(1) and (2), IPC §304A, Gazette S.O. 850(E), 23 February 2024",
+    "source": "BNS §106, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-107",
-    "source": "BNS Section 107; IPC Section 305",
+    "source": "BNS §107, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-108",
-    "source": "BNS Section 108; IPC Section 306",
+    "source": "BNS §108, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-109",
-    "source": "BNS Section 109; IPC Section 307",
+    "source": "BNS §109, Act 45 of 2023, p. 34",
+    "audit": {
+      "gazette_page": 34,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-110",
-    "source": "BNS Section 110; IPC Section 308",
+    "source": "BNS §110, Act 45 of 2023, p. 35",
+    "audit": {
+      "gazette_page": 35,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-111",
-    "source": "BNS Section 111 (New Provision)",
+    "source": "BNS §111, Act 45 of 2023, p. 35",
+    "audit": {
+      "gazette_page": 35,
+      "comparison_pages": [
+        12
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-112",
-    "source": "BNS Section 112 (New Provision)",
+    "source": "BNS §112, Act 45 of 2023, p. 36",
+    "audit": {
+      "gazette_page": 36,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-113",
-    "source": "BNS Section 113 (New Provision)",
+    "source": "BNS §113, Act 45 of 2023, p. 37",
+    "audit": {
+      "gazette_page": 37,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-114",
-    "source": "BNS Section 114; IPC Section 319",
+    "source": "BNS §114, Act 45 of 2023, p. 38",
+    "audit": {
+      "gazette_page": 38,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-115",
-    "source": "BNS Section 115; IPC Sections 321, 323",
+    "source": "BNS §115, Act 45 of 2023, p. 38",
+    "audit": {
+      "gazette_page": 38,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-116",
-    "source": "BNS Section 116; IPC Section 320",
+    "source": "BNS §116, Act 45 of 2023, p. 38",
+    "audit": {
+      "gazette_page": 38,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-117",
-    "source": "BNS Section 117; IPC Sections 322, 325",
+    "source": "BNS §117, Act 45 of 2023, p. 38",
+    "audit": {
+      "gazette_page": 38,
+      "comparison_pages": [
+        13
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-118",
-    "source": "BNS Section 118; IPC Sections 324, 326",
+    "source": "BNS §118, Act 45 of 2023, p. 39",
+    "audit": {
+      "gazette_page": 39,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-119",
-    "source": "BNS Section 119; IPC Sections 327, 329",
+    "source": "BNS §119, Act 45 of 2023, p. 39",
+    "audit": {
+      "gazette_page": 39,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-120",
-    "source": "BNS Section 120; IPC Sections 330, 331",
+    "source": "BNS §120, Act 45 of 2023, p. 39",
+    "audit": {
+      "gazette_page": 39,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-121",
-    "source": "BNS Section 121; IPC Sections 332, 333",
+    "source": "BNS §121, Act 45 of 2023, p. 40",
+    "audit": {
+      "gazette_page": 40,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-122",
-    "source": "BNS Section 122; IPC Sections 334, 335",
+    "source": "BNS §122, Act 45 of 2023, p. 40",
+    "audit": {
+      "gazette_page": 40,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-123",
-    "source": "BNS Section 123; IPC Section 328",
+    "source": "BNS §123, Act 45 of 2023, p. 40",
+    "audit": {
+      "gazette_page": 40,
+      "comparison_pages": [
+        14
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-124",
-    "source": "BNS Section 124; IPC Sections 326A, 326B",
+    "source": "BNS §124, Act 45 of 2023, p. 40",
+    "audit": {
+      "gazette_page": 40,
+      "comparison_pages": [
+        14,
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-125",
-    "source": "BNS Section 125; IPC Sections 336, 337, 338",
+    "source": "BNS §125, Act 45 of 2023, p. 41",
+    "audit": {
+      "gazette_page": 41,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-126",
-    "source": "BNS Section 126; IPC Sections 339, 341",
+    "source": "BNS §126, Act 45 of 2023, p. 41",
+    "audit": {
+      "gazette_page": 41,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-127",
-    "source": "BNS Section 127; IPC Sections 340, 342-348",
+    "source": "BNS §127, Act 45 of 2023, p. 41",
+    "audit": {
+      "gazette_page": 41,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-128",
-    "source": "BNS Section 128; IPC Section 349",
+    "source": "BNS §128, Act 45 of 2023, p. 42",
+    "audit": {
+      "gazette_page": 42,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-129",
-    "source": "BNS Section 129; IPC Section 350",
+    "source": "BNS §129, Act 45 of 2023, p. 43",
+    "audit": {
+      "gazette_page": 43,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-130",
-    "source": "BNS Section 130; IPC Section 351",
+    "source": "BNS §130, Act 45 of 2023, p. 43",
+    "audit": {
+      "gazette_page": 43,
+      "comparison_pages": [
+        15
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-131",
-    "source": "BNS Section 131; IPC Section 352",
+    "source": "BNS §131, Act 45 of 2023, p. 44",
+    "audit": {
+      "gazette_page": 44,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-132",
-    "source": "BNS Section 132; IPC Section 353",
+    "source": "BNS §132, Act 45 of 2023, p. 44",
+    "audit": {
+      "gazette_page": 44,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-133",
-    "source": "BNS Section 133; IPC Section 355",
+    "source": "BNS §133, Act 45 of 2023, p. 44",
+    "audit": {
+      "gazette_page": 44,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-134",
-    "source": "BNS Section 134; IPC Section 356",
+    "source": "BNS §134, Act 45 of 2023, p. 44",
+    "audit": {
+      "gazette_page": 44,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-135",
-    "source": "BNS Section 135; IPC Section 357",
+    "source": "BNS §135, Act 45 of 2023, p. 44",
+    "audit": {
+      "gazette_page": 44,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-136",
-    "source": "BNS Section 136; IPC Section 358",
+    "source": "BNS §136, Act 45 of 2023, p. 45",
+    "audit": {
+      "gazette_page": 45,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-137",
-    "source": "BNS Section 137; IPC Sections 359-361, 363",
+    "source": "BNS §137, Act 45 of 2023, p. 45",
+    "audit": {
+      "gazette_page": 45,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-138",
-    "source": "BNS Section 138; IPC Section 362",
+    "source": "BNS §138, Act 45 of 2023, p. 45",
+    "audit": {
+      "gazette_page": 45,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-139",
-    "source": "BNS Section 139; IPC Section 363A",
+    "source": "BNS §139, Act 45 of 2023, p. 45",
+    "audit": {
+      "gazette_page": 45,
+      "comparison_pages": [
+        16
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-140",
-    "source": "BNS Section 140; IPC Sections 364, 364A, 365, 367",
+    "source": "BNS §140, Act 45 of 2023, p. 46",
+    "audit": {
+      "gazette_page": 46,
+      "comparison_pages": [
+        16,
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-141",
-    "source": "BNS Section 141; IPC Section 366B",
+    "source": "BNS §141, Act 45 of 2023, p. 46",
+    "audit": {
+      "gazette_page": 46,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-142",
-    "source": "BNS Section 142; IPC Section 368",
+    "source": "BNS §142, Act 45 of 2023, p. 46",
+    "audit": {
+      "gazette_page": 46,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-143",
-    "source": "BNS Section 143; IPC Section 370",
+    "source": "BNS §143, Act 45 of 2023, p. 46",
+    "audit": {
+      "gazette_page": 46,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-144",
-    "source": "BNS Section 144; IPC Section 370A",
+    "source": "BNS §144, Act 45 of 2023, p. 47",
+    "audit": {
+      "gazette_page": 47,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-145",
-    "source": "BNS Section 145; IPC Section 371",
+    "source": "BNS §145, Act 45 of 2023, p. 47",
+    "audit": {
+      "gazette_page": 47,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-146",
-    "source": "BNS Section 146; IPC Section 374",
+    "source": "BNS §146, Act 45 of 2023, p. 47",
+    "audit": {
+      "gazette_page": 47,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-147",
-    "source": "BNS Section 147; IPC Section 121",
+    "source": "BNS §147, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-148",
-    "source": "BNS Section 148; IPC Section 121A",
+    "source": "BNS §148, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-149",
-    "source": "BNS Section 149; IPC Section 122",
+    "source": "BNS §149, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-150",
-    "source": "BNS Section 150; IPC Section 123",
+    "source": "BNS §150, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-151",
-    "source": "BNS Section 151; IPC Section 124",
+    "source": "BNS §151, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-152",
-    "source": "BNS Section 152; IPC Section 124A",
+    "source": "BNS §152, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        17
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-153",
-    "source": "BNS Section 153; IPC Section 125",
+    "source": "BNS §153, Act 45 of 2023, p. 48",
+    "audit": {
+      "gazette_page": 48,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-154",
-    "source": "BNS Section 154; IPC Section 126",
+    "source": "BNS §154, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-155",
-    "source": "BNS Section 155; IPC Section 127",
+    "source": "BNS §155, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-156",
-    "source": "BNS Section 156; IPC Section 128",
+    "source": "BNS §156, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-157",
-    "source": "BNS Section 157; IPC Section 129",
+    "source": "BNS §157, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-158",
-    "source": "BNS Section 158; IPC Section 130",
+    "source": "BNS §158, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-159",
-    "source": "BNS Section 159; IPC Section 131",
+    "source": "BNS §159, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-160",
-    "source": "BNS Section 160; IPC Section 132",
+    "source": "BNS §160, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-161",
-    "source": "BNS Section 161; IPC Section 133",
+    "source": "BNS §161, Act 45 of 2023, p. 49",
+    "audit": {
+      "gazette_page": 49,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-162",
-    "source": "BNS Section 162; IPC Section 134",
+    "source": "BNS §162, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-163",
-    "source": "BNS Section 163; IPC Section 135",
+    "source": "BNS §163, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-164",
-    "source": "BNS Section 164; IPC Section 136",
+    "source": "BNS §164, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-165",
-    "source": "BNS Section 165; IPC Section 137",
+    "source": "BNS §165, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-166",
-    "source": "BNS Section 166; IPC Section 138",
+    "source": "BNS §166, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        18
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-167",
-    "source": "BNS Section 167; IPC Section 139",
+    "source": "BNS §167, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-168",
-    "source": "BNS Section 168; IPC Section 140",
+    "source": "BNS §168, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-169",
-    "source": "BNS Section 169; IPC Section 171A",
+    "source": "BNS §169, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-170",
-    "source": "BNS Section 170; IPC Section 171B",
+    "source": "BNS §170, Act 45 of 2023, p. 50",
+    "audit": {
+      "gazette_page": 50,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-171",
-    "source": "BNS Section 171; IPC Section 171C",
+    "source": "BNS §171, Act 45 of 2023, p. 51",
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-172",
-    "source": "BNS Section 172; IPC Section 171D",
+    "source": "BNS §172, Act 45 of 2023, p. 51",
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-173",
-    "source": "BNS Section 173; IPC Section 171E",
+    "source": "BNS §173, Act 45 of 2023, p. 51",
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-174",
-    "source": "BNS Section 174; IPC Section 171F",
+    "source": "BNS §174, Act 45 of 2023, p. 51",
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-175",
-    "source": "BNS Section 175; IPC Section 171G",
+    "source": "BNS §175, Act 45 of 2023, p. 51",
+    "audit": {
+      "gazette_page": 51,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-176",
-    "source": "BNS Section 176; IPC Section 171H",
+    "source": "BNS §176, Act 45 of 2023, p. 52",
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-177",
-    "source": "BNS Section 177; IPC Section 171I",
+    "source": "BNS §177, Act 45 of 2023, p. 52",
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-178",
-    "source": "BNS Section 178; IPC Sections 231, 232, 255, 489A",
+    "source": "BNS §178, Act 45 of 2023, p. 52",
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-179",
-    "source": "BNS Section 179; IPC Sections 239-241, 258, 260, 489B",
+    "source": "BNS §179, Act 45 of 2023, p. 52",
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-180",
-    "source": "BNS Section 180; IPC Sections 242, 243, 259, 489C",
+    "source": "BNS §180, Act 45 of 2023, p. 52",
+    "audit": {
+      "gazette_page": 52,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-181",
-    "source": "BNS Section 181; IPC Sections 233-235, 256, 257, 489D",
+    "source": "BNS §181, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        19
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-182",
-    "source": "BNS Section 182; IPC Section 489E",
+    "source": "BNS §182, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-183",
-    "source": "BNS Section 183; IPC Section 261",
+    "source": "BNS §183, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-184",
-    "source": "BNS Section 184; IPC Section 262",
+    "source": "BNS §184, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-185",
-    "source": "BNS Section 185; IPC Section 263",
+    "source": "BNS §185, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-186",
-    "source": "BNS Section 186; IPC Section 263A",
+    "source": "BNS §186, Act 45 of 2023, p. 53",
+    "audit": {
+      "gazette_page": 53,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-187",
-    "source": "BNS Section 187; IPC Sections 244, 245",
+    "source": "BNS §187, Act 45 of 2023, p. 54",
+    "audit": {
+      "gazette_page": 54,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-188",
-    "source": "BNS Section 188; IPC Section 245",
+    "source": "BNS §188, Act 45 of 2023, p. 54",
+    "audit": {
+      "gazette_page": 54,
+      "comparison_pages": [
+        20
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-189",
-    "source": "BNS Section 189; IPC Sections 141-145",
+    "source": "BNS §189, Act 45 of 2023, p. 54",
+    "audit": {
+      "gazette_page": 54,
+      "comparison_pages": [
+        20,
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-190",
-    "source": "BNS Section 190; IPC Section 149",
+    "source": "BNS §190, Act 45 of 2023, p. 55",
+    "audit": {
+      "gazette_page": 55,
+      "comparison_pages": [
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-191",
-    "source": "BNS Section 191; IPC Sections 146-148",
+    "source": "BNS §191, Act 45 of 2023, p. 55",
+    "audit": {
+      "gazette_page": 55,
+      "comparison_pages": [
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-192",
-    "source": "BNS Section 192; IPC Section 153",
+    "source": "BNS §192, Act 45 of 2023, p. 55",
+    "audit": {
+      "gazette_page": 55,
+      "comparison_pages": [
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-193",
-    "source": "BNS Section 193; IPC Sections 154-156",
+    "source": "BNS §193, Act 45 of 2023, p. 56",
+    "audit": {
+      "gazette_page": 56,
+      "comparison_pages": [
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-194",
-    "source": "BNS Section 194; IPC Sections 159, 160",
+    "source": "BNS §194, Act 45 of 2023, p. 56",
+    "audit": {
+      "gazette_page": 56,
+      "comparison_pages": [
+        21
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-195",
-    "source": "BNS Section 195; IPC Section 152",
+    "source": "BNS §195, Act 45 of 2023, p. 56",
+    "audit": {
+      "gazette_page": 56,
+      "comparison_pages": [
+        21,
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-196",
-    "source": "BNS Section 196; IPC Section 153A",
+    "source": "BNS §196, Act 45 of 2023, p. 56",
+    "audit": {
+      "gazette_page": 56,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-197",
-    "source": "BNS Section 197; IPC Section 153B",
+    "source": "BNS §197, Act 45 of 2023, p. 57",
+    "audit": {
+      "gazette_page": 57,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-198",
-    "source": "BNS Section 198; IPC Section 166",
+    "source": "BNS §198, Act 45 of 2023, p. 57",
+    "audit": {
+      "gazette_page": 57,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-199",
-    "source": "BNS Section 199; IPC Section 166A",
+    "source": "BNS §199, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-200",
-    "source": "BNS Section 200; IPC Section 166B",
+    "source": "BNS §200, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-201",
-    "source": "BNS Section 201; IPC Section 167",
+    "source": "BNS §201, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-202",
-    "source": "BNS Section 202; IPC Section 168",
+    "source": "BNS §202, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-203",
-    "source": "BNS Section 203; IPC Section 169",
+    "source": "BNS §203, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-204",
-    "source": "BNS Section 204; IPC Section 170",
+    "source": "BNS §204, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-205",
-    "source": "BNS Section 205; IPC Section 171",
+    "source": "BNS §205, Act 45 of 2023, p. 58",
+    "audit": {
+      "gazette_page": 58,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-206",
-    "source": "BNS Section 206; IPC Section 172",
+    "source": "BNS §206, Act 45 of 2023, p. 59",
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        22
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-207",
-    "source": "BNS Section 207; IPC Section 173",
+    "source": "BNS §207, Act 45 of 2023, p. 59",
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-208",
-    "source": "BNS Section 208; IPC Section 174",
+    "source": "BNS §208, Act 45 of 2023, p. 59",
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-209",
-    "source": "BNS Section 209; IPC Section 174A",
+    "source": "BNS §209, Act 45 of 2023, p. 59",
+    "audit": {
+      "gazette_page": 59,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-210",
-    "source": "BNS Section 210; IPC Section 175",
+    "source": "BNS §210, Act 45 of 2023, p. 60",
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-211",
-    "source": "BNS Section 211; IPC Section 176",
+    "source": "BNS §211, Act 45 of 2023, p. 60",
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-212",
-    "source": "BNS Section 212; IPC Section 177",
+    "source": "BNS §212, Act 45 of 2023, p. 60",
+    "audit": {
+      "gazette_page": 60,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-213",
-    "source": "BNS Section 213; IPC Section 178",
+    "source": "BNS §213, Act 45 of 2023, p. 61",
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-214",
-    "source": "BNS Section 214; IPC Section 179",
+    "source": "BNS §214, Act 45 of 2023, p. 61",
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-215",
-    "source": "BNS Section 215; IPC Section 180",
+    "source": "BNS §215, Act 45 of 2023, p. 61",
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-216",
-    "source": "BNS Section 216; IPC Section 181",
+    "source": "BNS §216, Act 45 of 2023, p. 61",
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-217",
-    "source": "BNS Section 217; IPC Section 182",
+    "source": "BNS §217, Act 45 of 2023, p. 61",
+    "audit": {
+      "gazette_page": 61,
+      "comparison_pages": [
+        23
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-218",
-    "source": "BNS Section 218; IPC Section 183",
+    "source": "BNS §218, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-219",
-    "source": "BNS Section 219; IPC Section 184",
+    "source": "BNS §219, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-220",
-    "source": "BNS Section 220; IPC Section 185",
+    "source": "BNS §220, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-221",
-    "source": "BNS Section 221; IPC Section 186",
+    "source": "BNS §221, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-222",
-    "source": "BNS Section 222; IPC Section 187",
+    "source": "BNS §222, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-223",
-    "source": "BNS Section 223; IPC Section 188",
+    "source": "BNS §223, Act 45 of 2023, p. 62",
+    "audit": {
+      "gazette_page": 62,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-224",
-    "source": "BNS Section 224; IPC Section 189",
+    "source": "BNS §224, Act 45 of 2023, p. 63",
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-225",
-    "source": "BNS Section 225; IPC Section 190",
+    "source": "BNS §225, Act 45 of 2023, p. 63",
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-226",
-    "source": "BNS Section 226 (New Provision)",
+    "source": "BNS §226, Act 45 of 2023, p. 63",
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-227",
-    "source": "BNS Section 227; IPC Section 191",
+    "source": "BNS §227, Act 45 of 2023, p. 63",
+    "audit": {
+      "gazette_page": 63,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-228",
-    "source": "BNS Section 228; IPC Section 192",
+    "source": "BNS §228, Act 45 of 2023, p. 64",
+    "audit": {
+      "gazette_page": 64,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-229",
-    "source": "BNS Section 229; IPC Section 193",
+    "source": "BNS §229, Act 45 of 2023, p. 64",
+    "audit": {
+      "gazette_page": 64,
+      "comparison_pages": [
+        24
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-230",
-    "source": "BNS Section 230; IPC Section 194",
+    "source": "BNS §230, Act 45 of 2023, p. 65",
+    "audit": {
+      "gazette_page": 65,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-231",
-    "source": "BNS Section 231; IPC Section 195",
+    "source": "BNS §231, Act 45 of 2023, p. 65",
+    "audit": {
+      "gazette_page": 65,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-232",
-    "source": "BNS Section 232; IPC Section 195A",
+    "source": "BNS §232, Act 45 of 2023, p. 65",
+    "audit": {
+      "gazette_page": 65,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-233",
-    "source": "BNS Section 233; IPC Section 196",
+    "source": "BNS §233, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-234",
-    "source": "BNS Section 234; IPC Section 197",
+    "source": "BNS §234, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-235",
-    "source": "BNS Section 235; IPC Section 198",
+    "source": "BNS §235, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-236",
-    "source": "BNS Section 236; IPC Section 199",
+    "source": "BNS §236, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-237",
-    "source": "BNS Section 237; IPC Section 200",
+    "source": "BNS §237, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-238",
-    "source": "BNS Section 238; IPC Section 201",
+    "source": "BNS §238, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-239",
-    "source": "BNS Section 239; IPC Section 202",
+    "source": "BNS §239, Act 45 of 2023, p. 66",
+    "audit": {
+      "gazette_page": 66,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-240",
-    "source": "BNS Section 240; IPC Section 203",
+    "source": "BNS §240, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-241",
-    "source": "BNS Section 241; IPC Section 204",
+    "source": "BNS §241, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-242",
-    "source": "BNS Section 242; IPC Section 205",
+    "source": "BNS §242, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-243",
-    "source": "BNS Section 243; IPC Section 206",
+    "source": "BNS §243, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        25
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-244",
-    "source": "BNS Section 244; IPC Section 207",
+    "source": "BNS §244, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-245",
-    "source": "BNS Section 245; IPC Section 208",
+    "source": "BNS §245, Act 45 of 2023, p. 67",
+    "audit": {
+      "gazette_page": 67,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-246",
-    "source": "BNS Section 246; IPC Section 209",
+    "source": "BNS §246, Act 45 of 2023, p. 68",
+    "audit": {
+      "gazette_page": 68,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-247",
-    "source": "BNS Section 247; IPC Section 210",
+    "source": "BNS §247, Act 45 of 2023, p. 68",
+    "audit": {
+      "gazette_page": 68,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-248",
-    "source": "BNS Section 248; IPC Section 211",
+    "source": "BNS §248, Act 45 of 2023, p. 68",
+    "audit": {
+      "gazette_page": 68,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-249",
-    "source": "BNS Section 249; IPC Section 212",
+    "source": "BNS §249, Act 45 of 2023, p. 68",
+    "audit": {
+      "gazette_page": 68,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-250",
-    "source": "BNS Section 250; IPC Section 213",
+    "source": "BNS §250, Act 45 of 2023, p. 69",
+    "audit": {
+      "gazette_page": 69,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-251",
-    "source": "BNS Section 251; IPC Section 214",
+    "source": "BNS §251, Act 45 of 2023, p. 69",
+    "audit": {
+      "gazette_page": 69,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-252",
-    "source": "BNS Section 252; IPC Section 215",
+    "source": "BNS §252, Act 45 of 2023, p. 69",
+    "audit": {
+      "gazette_page": 69,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-253",
-    "source": "BNS Section 253; IPC Section 216",
+    "source": "BNS §253, Act 45 of 2023, p. 70",
+    "audit": {
+      "gazette_page": 70,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-254",
-    "source": "BNS Section 254; IPC Section 216A",
+    "source": "BNS §254, Act 45 of 2023, p. 70",
+    "audit": {
+      "gazette_page": 70,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-255",
-    "source": "BNS Section 255; IPC Section 217",
+    "source": "BNS §255, Act 45 of 2023, p. 70",
+    "audit": {
+      "gazette_page": 70,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-256",
-    "source": "BNS Section 256; IPC Section 218",
+    "source": "BNS §256, Act 45 of 2023, p. 71",
+    "audit": {
+      "gazette_page": 71,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-257",
-    "source": "BNS Section 257; IPC Section 219",
+    "source": "BNS §257, Act 45 of 2023, p. 71",
+    "audit": {
+      "gazette_page": 71,
+      "comparison_pages": [
+        26
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-258",
-    "source": "BNS Section 258; IPC Section 220",
+    "source": "BNS §258, Act 45 of 2023, p. 71",
+    "audit": {
+      "gazette_page": 71,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-259",
-    "source": "BNS Section 259; IPC Section 221",
+    "source": "BNS §259, Act 45 of 2023, p. 71",
+    "audit": {
+      "gazette_page": 71,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-260",
-    "source": "BNS Section 260; IPC Section 222",
+    "source": "BNS §260, Act 45 of 2023, p. 71",
+    "audit": {
+      "gazette_page": 71,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-261",
-    "source": "BNS Section 261; IPC Section 223",
+    "source": "BNS §261, Act 45 of 2023, p. 72",
+    "audit": {
+      "gazette_page": 72,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-262",
-    "source": "BNS Section 262; IPC Section 224",
+    "source": "BNS §262, Act 45 of 2023, p. 72",
+    "audit": {
+      "gazette_page": 72,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-263",
-    "source": "BNS Section 263; IPC Section 225",
+    "source": "BNS §263, Act 45 of 2023, p. 72",
+    "audit": {
+      "gazette_page": 72,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-264",
-    "source": "BNS Section 264; IPC Section 225A",
+    "source": "BNS §264, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-265",
-    "source": "BNS Section 265; IPC Section 225B",
+    "source": "BNS §265, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-266",
-    "source": "BNS Section 266; IPC Section 227",
+    "source": "BNS §266, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-267",
-    "source": "BNS Section 267; IPC Section 228",
+    "source": "BNS §267, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-268",
-    "source": "BNS Section 268; IPC Section 229",
+    "source": "BNS §268, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-269",
-    "source": "BNS Section 269; IPC Section 229A",
+    "source": "BNS §269, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-270",
-    "source": "",
+    "source": "BNS §270, Act 45 of 2023, p. 73",
+    "audit": {
+      "gazette_page": 73,
+      "comparison_pages": [
+        27
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-271",
-    "source": "",
+    "source": "BNS §271, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-272",
-    "source": "",
+    "source": "BNS §272, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-273",
-    "source": "",
+    "source": "BNS §273, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-274",
-    "source": "",
+    "source": "BNS §274, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-275",
-    "source": "",
+    "source": "BNS §275, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-276",
-    "source": "",
+    "source": "BNS §276, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-277",
-    "source": "",
+    "source": "BNS §277, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-278",
-    "source": "",
+    "source": "BNS §278, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-279",
-    "source": "",
+    "source": "BNS §279, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-280",
-    "source": "",
+    "source": "BNS §280, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-281",
-    "source": "",
+    "source": "BNS §281, Act 45 of 2023, p. 74",
+    "audit": {
+      "gazette_page": 74,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-282",
-    "source": "",
+    "source": "BNS §282, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-283",
-    "source": "",
+    "source": "BNS §283, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-284",
-    "source": "",
+    "source": "BNS §284, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-285",
-    "source": "",
+    "source": "BNS §285, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-286",
-    "source": "",
+    "source": "BNS §286, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        28
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-287",
-    "source": "",
+    "source": "BNS §287, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-288",
-    "source": "",
+    "source": "BNS §288, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-289",
-    "source": "",
+    "source": "BNS §289, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-290",
-    "source": "",
+    "source": "BNS §290, Act 45 of 2023, p. 75",
+    "audit": {
+      "gazette_page": 75,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-291",
-    "source": "",
+    "source": "BNS §291, Act 45 of 2023, p. 76",
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-292",
-    "source": "",
+    "source": "BNS §292, Act 45 of 2023, p. 76",
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-293",
-    "source": "",
+    "source": "BNS §293, Act 45 of 2023, p. 76",
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-294",
-    "source": "",
+    "source": "BNS §294, Act 45 of 2023, p. 76",
+    "audit": {
+      "gazette_page": 76,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-295",
-    "source": "",
+    "source": "BNS §295, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-296",
-    "source": "",
+    "source": "BNS §296, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-297",
-    "source": "",
+    "source": "BNS §297, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-298",
-    "source": "",
+    "source": "BNS §298, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-299",
-    "source": "",
+    "source": "BNS §299, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-300",
-    "source": "",
+    "source": "BNS §300, Act 45 of 2023, p. 77",
+    "audit": {
+      "gazette_page": 77,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-301",
-    "source": "",
+    "source": "BNS §301, Act 45 of 2023, p. 78",
+    "audit": {
+      "gazette_page": 78,
+      "comparison_pages": [
+        29
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-302",
-    "source": "",
+    "source": "BNS §302, Act 45 of 2023, p. 78",
+    "audit": {
+      "gazette_page": 78,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-303",
-    "source": "",
+    "source": "BNS §303, Act 45 of 2023, p. 78",
+    "audit": {
+      "gazette_page": 78,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-304",
-    "source": "",
+    "source": "BNS §304, Act 45 of 2023, p. 80",
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-305",
-    "source": "",
+    "source": "BNS §305, Act 45 of 2023, p. 80",
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-306",
-    "source": "",
+    "source": "BNS §306, Act 45 of 2023, p. 80",
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-307",
-    "source": "",
+    "source": "BNS §307, Act 45 of 2023, p. 80",
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-308",
-    "source": "",
+    "source": "BNS §308, Act 45 of 2023, p. 80",
+    "audit": {
+      "gazette_page": 80,
+      "comparison_pages": [
+        30
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-309",
-    "source": "",
+    "source": "BNS §309, Act 45 of 2023, p. 81",
+    "audit": {
+      "gazette_page": 81,
+      "comparison_pages": [
+        30,
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-310",
-    "source": "",
+    "source": "BNS §310, Act 45 of 2023, p. 82",
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-311",
-    "source": "",
+    "source": "BNS §311, Act 45 of 2023, p. 82",
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-312",
-    "source": "",
+    "source": "BNS §312, Act 45 of 2023, p. 82",
+    "audit": {
+      "gazette_page": 82,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-313",
-    "source": "",
+    "source": "BNS §313, Act 45 of 2023, p. 83",
+    "audit": {
+      "gazette_page": 83,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-314",
-    "source": "",
+    "source": "BNS §314, Act 45 of 2023, p. 83",
+    "audit": {
+      "gazette_page": 83,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-315",
-    "source": "",
+    "source": "BNS §315, Act 45 of 2023, p. 84",
+    "audit": {
+      "gazette_page": 84,
+      "comparison_pages": [
+        31
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-316",
-    "source": "",
+    "source": "BNS §316, Act 45 of 2023, p. 84",
+    "audit": {
+      "gazette_page": 84,
+      "comparison_pages": [
+        31,
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-317",
-    "source": "",
+    "source": "BNS §317, Act 45 of 2023, p. 85",
+    "audit": {
+      "gazette_page": 85,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-318",
-    "source": "",
+    "source": "BNS §318, Act 45 of 2023, p. 86",
+    "audit": {
+      "gazette_page": 86,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-319",
-    "source": "",
+    "source": "BNS §319, Act 45 of 2023, p. 87",
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-320",
-    "source": "",
+    "source": "BNS §320, Act 45 of 2023, p. 87",
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-321",
-    "source": "",
+    "source": "BNS §321, Act 45 of 2023, p. 87",
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-322",
-    "source": "",
+    "source": "BNS §322, Act 45 of 2023, p. 87",
+    "audit": {
+      "gazette_page": 87,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-323",
-    "source": "",
+    "source": "BNS §323, Act 45 of 2023, p. 88",
+    "audit": {
+      "gazette_page": 88,
+      "comparison_pages": [
+        32
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-324",
-    "source": "",
+    "source": "BNS §324, Act 45 of 2023, p. 88",
+    "audit": {
+      "gazette_page": 88,
+      "comparison_pages": [
+        32,
+        33
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-325",
-    "source": "",
+    "source": "BNS §325, Act 45 of 2023, p. 89",
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-326",
-    "source": "",
+    "source": "BNS §326, Act 45 of 2023, p. 89",
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-327",
-    "source": "",
+    "source": "BNS §327, Act 45 of 2023, p. 89",
+    "audit": {
+      "gazette_page": 89,
+      "comparison_pages": [
+        33
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-328",
-    "source": "",
+    "source": "BNS §328, Act 45 of 2023, p. 90",
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-329",
-    "source": "",
+    "source": "BNS §329, Act 45 of 2023, p. 90",
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-330",
-    "source": "",
+    "source": "BNS §330, Act 45 of 2023, p. 90",
+    "audit": {
+      "gazette_page": 90,
+      "comparison_pages": [
+        34
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-331",
-    "source": "",
+    "source": "BNS §331, Act 45 of 2023, p. 91",
+    "audit": {
+      "gazette_page": 91,
+      "comparison_pages": [
+        34,
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-332",
-    "source": "",
+    "source": "BNS §332, Act 45 of 2023, p. 92",
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-333",
-    "source": "",
+    "source": "BNS §333, Act 45 of 2023, p. 92",
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-334",
-    "source": "",
+    "source": "BNS §334, Act 45 of 2023, p. 92",
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-335",
-    "source": "",
+    "source": "BNS §335, Act 45 of 2023, p. 92",
+    "audit": {
+      "gazette_page": 92,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-336",
-    "source": "",
+    "source": "BNS §336, Act 45 of 2023, p. 94",
+    "audit": {
+      "gazette_page": 94,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-337",
-    "source": "",
+    "source": "BNS §337, Act 45 of 2023, p. 95",
+    "audit": {
+      "gazette_page": 95,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-338",
-    "source": "",
+    "source": "BNS §338, Act 45 of 2023, p. 95",
+    "audit": {
+      "gazette_page": 95,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-339",
-    "source": "",
+    "source": "BNS §339, Act 45 of 2023, p. 95",
+    "audit": {
+      "gazette_page": 95,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-340",
-    "source": "",
+    "source": "BNS §340, Act 45 of 2023, p. 95",
+    "audit": {
+      "gazette_page": 95,
+      "comparison_pages": [
+        35
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-341",
-    "source": "",
+    "source": "BNS §341, Act 45 of 2023, p. 95",
+    "audit": {
+      "gazette_page": 95,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-342",
-    "source": "",
+    "source": "BNS §342, Act 45 of 2023, p. 96",
+    "audit": {
+      "gazette_page": 96,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-343",
-    "source": "",
+    "source": "BNS §343, Act 45 of 2023, p. 96",
+    "audit": {
+      "gazette_page": 96,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-344",
-    "source": "",
+    "source": "BNS §344, Act 45 of 2023, p. 96",
+    "audit": {
+      "gazette_page": 96,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-345",
-    "source": "",
+    "source": "BNS §345, Act 45 of 2023, p. 96",
+    "audit": {
+      "gazette_page": 96,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-346",
-    "source": "",
+    "source": "BNS §346, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-347",
-    "source": "",
+    "source": "BNS §347, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        36
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-348",
-    "source": "",
+    "source": "BNS §348, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-349",
-    "source": "",
+    "source": "BNS §349, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-350",
-    "source": "",
+    "source": "BNS §350, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-351",
-    "source": "",
+    "source": "BNS §351, Act 45 of 2023, p. 97",
+    "audit": {
+      "gazette_page": 97,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-352",
-    "source": "",
+    "source": "BNS §352, Act 45 of 2023, p. 98",
+    "audit": {
+      "gazette_page": 98,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-353",
-    "source": "",
+    "source": "BNS §353, Act 45 of 2023, p. 98",
+    "audit": {
+      "gazette_page": 98,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-354",
-    "source": "",
+    "source": "BNS §354, Act 45 of 2023, p. 99",
+    "audit": {
+      "gazette_page": 99,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-355",
-    "source": "",
+    "source": "BNS §355, Act 45 of 2023, p. 99",
+    "audit": {
+      "gazette_page": 99,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-356",
-    "source": "",
+    "source": "BNS §356, Act 45 of 2023, p. 99",
+    "audit": {
+      "gazette_page": 99,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-357",
-    "source": "",
+    "source": "BNS §357, Act 45 of 2023, p. 102",
+    "audit": {
+      "gazette_page": 102,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
   },
   {
     "id": "bns-358",
-    "source": "",
+    "source": "BNS §358, Act 45 of 2023, p. 102",
+    "audit": {
+      "gazette_page": 102,
+      "comparison_pages": [
+        37
+      ]
+    },
     "verified": false,
     "verified_at": null,
     "verification_url": null
