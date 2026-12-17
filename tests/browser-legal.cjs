@@ -23,6 +23,7 @@ async function test() {
   const url = process.argv[2] || 'http://127.0.0.1:' + server.address().port + '/';
   const browser = await chromium.launch({ channel: 'chrome' });
   try {
+    if (process.env.BNS_PRINT_DIR) return await checkPrint(browser, url, process.env.BNS_PRINT_DIR);
     const page = await browser.newPage({ reducedMotion:'reduce', viewport:{ width:360, height:800 } });
     const errors = [];
     page.on('pageerror', e => { errors.push(e.message); console.error(e.message); });
@@ -183,3 +184,51 @@ async function test() {
   } finally { await browser.close(); }
 }
 test().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());
+
+async function checkPrint(browser, url, dir) {
+  const path = require('node:path');
+  fs.mkdirSync(dir,{recursive:true});
+  const expected = require('../data/chapters.json').flatMap(ch =>
+    require('../data/chapters/' + ch.file).map(s=>[s.id,s.title]));
+  assert.equal(expected.length,358);
+  const page = await browser.newPage({viewport:{width:1280,height:900}});
+  page.on('pageerror',e=>console.error(e.message));
+  await page.goto(url+'#/?q=BNS%201-358&size=358');
+  await page.click('#notice-continue');
+  for (const lang of (process.env.BNS_PRINT_LANGS || 'en hi bn ta te mr gu').split(' ')) {
+    await page.emulateMedia({media:'screen'});
+    await page.selectOption('#ui-lang-select',lang);
+    await page.waitForFunction(warning=>document.querySelector('#law-print [data-i18n=legal_brief]')?.textContent===warning,
+      require('../data/i18n/'+lang+'.json').legal_brief);
+    await page.waitForSelector('[data-section-id="bns-358"]');
+    await page.evaluate(()=>document.fonts.ready);
+    await page.waitForTimeout(1000);
+    for (const media of ['screen','print']) {
+      await page.emulateMedia({media});
+      const rows = await page.locator('.results-section .section-card').evaluateAll(async (cards,media) => {
+        const output = [];
+        for (const card of cards) {
+          if (media==='screen' && (card.getBoundingClientRect().top>innerHeight-100 || card.getBoundingClientRect().bottom<0)) {
+            card.scrollIntoView({block:'center',behavior:'instant'});
+            await new Promise(requestAnimationFrame);
+          }
+          const title = card.querySelector('.card-title');
+          for (const node of [card,title,card.querySelector('.card-explanation'),card.querySelector('.mapping-numbers')]) {
+            const rect = node.getBoundingClientRect();
+            if (!node.checkVisibility({opacityProperty:true,visibilityProperty:true}) ||
+                rect.width<1 || rect.height<1 || !node.textContent.trim()) throw Error(card.dataset.sectionId+' hidden '+node.className);
+          }
+          output.push([card.dataset.sectionId,title.textContent.trim()]);
+        }
+        window.scrollTo({top:0,behavior:'instant'});
+        return output;
+      },media);
+      assert.equal(rows.length,expected.length);
+      rows.forEach((r,i)=>assert.deepEqual(r,expected[i]));
+      console.log(lang,media,rows.length);
+    }
+    await page.pdf({path:path.join(dir,'BNS-358-'+lang+'.pdf'),format:'A4',margin:{
+      top:'15mm',bottom:'15mm',left:'14mm',right:'14mm'
+    }});
+  }
+}

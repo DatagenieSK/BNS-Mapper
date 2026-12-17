@@ -160,3 +160,24 @@
   .compare-col, .compare-col * { background: white !important; color: black !important; overflow-wrap: anywhere; box-shadow: none !important; }
   .detail-view, .main-content, .compare-grid, .compare-col { overflow: visible !important; max-width: none !important; }
 }
+
+@media print {
+  .bottom-nav-bar, .explainer-section, .quick-chips-wrapper, .search-kbd-hint,
+  .card-compare-related-btn, .card-read-more, .pagination-container, .splash-screen { display:none !important; }
+  .sections-grid { display:block !important; }
+  .section-card, .case-card, .glossary-card, .chapter-group, .page-crossfade {
+    content-visibility:visible !important;
+    contain:none !important;
+    opacity:1 !important;
+    animation:none !important;
+    transform:none !important;
+  }
+  .section-card {
+    display:block !important; break-inside:avoid; margin-bottom:10pt;
+    padding:10pt; border:1px solid #999; box-shadow:none;
+  }
+  .section-card .mapping-numbers { display:block; line-height:1.6; }
+  .section-card .number-secondary { display:inline-block; white-space:nowrap; }
+  .section-card * { color:black !important; overflow-wrap:anywhere; }
+  .card-explanation { display:block !important; overflow:visible !important; max-height:none !important; }
+}

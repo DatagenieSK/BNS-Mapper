@@ -736,8 +736,8 @@ mark.search-highlight {
   flex-direction: column;
   transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
   position: relative;
-  opacity: 0;
-  animation: cardFadeUp 0.4s ease-out forwards;
+  opacity: 1;
+  animation: cardFadeUp 0.4s ease-out backwards;
 }
 
 @keyframes cardFadeUp {
