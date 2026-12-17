@@ -71,6 +71,7 @@
   <link rel="stylesheet" href="./css/tokens.css" />
   <link rel="stylesheet" href="./css/main.css" />
   <link rel="stylesheet" href="./css/legal.css" />
+  <link rel="stylesheet" href="./css/layout.css" media="screen" />
   <link rel="stylesheet" href="./css/print.css" media="print" />
 
   <!-- Fuse.js 7.0.0, bundled for offline use -->
@@ -181,7 +182,7 @@
       <line x1="12" y1="9" x2="12" y2="13"/>
       <line x1="12" y1="17" x2="12.01" y2="17"/>
     </svg>
-    <span data-i18n="disclaimer_banner">Study only. Check the Gazette before relying on a summary.</span>
+    <span data-i18n="study_warning">Study only. Verify the Gazette.</span>
     <a href="#/disclaimer" data-i18n="legal_title">Legal disclaimer</a>
   </aside>
 
@@ -246,11 +247,7 @@
       <nav class="header-nav" aria-label="Main Navigation">
         <a href="#/" class="nav-link active" data-route-link data-i18n="nav_search">Search</a>
         <a href="#/chapters" class="nav-link" data-route-link data-i18n="nav_chapters">Chapters</a>
-        <a href="#/punishments" class="nav-link" data-route-link data-i18n="nav_punishments">Punishments</a>
-        <a href="#/cases" class="nav-link" data-route-link data-i18n="nav_cases">Cases</a>
-        <a href="#/glossary" class="nav-link" data-route-link data-i18n="nav_glossary">Glossary</a>
-        <a href="#/whats-new" class="nav-link" data-route-link data-i18n="nav_whats_new">What's New</a>
-        <a href="#/coverage" class="nav-link" data-route-link data-i18n="nav_coverage">Coverage</a>
+
         <a href="#/quiz" class="nav-link" data-route-link data-i18n="nav_quiz">Quiz Mode</a>
         <a href="#/compare" class="nav-link" data-route-link data-i18n="nav_compare">Compare</a>
         <a href="#/bookmarks" class="nav-link" data-route-link data-i18n="nav_bookmarks">My Sections</a>
@@ -258,6 +255,20 @@
 
       <!-- Header Action Controls -->
       <div class="header-actions">
+        <details class="tools-menu">
+          <summary data-i18n-aria="tools" aria-label="More tools">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+            <span data-i18n="tools">More tools</span>
+          </summary>
+          <nav class="tools-panel" data-i18n-aria="tools">
+        <a href="#/punishments" class="nav-link" data-route-link data-i18n="nav_punishments">Punishments</a>
+        <a href="#/cases" class="nav-link" data-route-link data-i18n="nav_cases">Cases</a>
+        <a href="#/glossary" class="nav-link" data-route-link data-i18n="nav_glossary">Glossary</a>
+        <a href="#/whats-new" class="nav-link" data-route-link data-i18n="nav_whats_new">What's New</a>
+        <a href="#/coverage" class="nav-link" data-route-link data-i18n="nav_coverage">Coverage</a>
+            <a href="#/disclaimer" class="nav-link" data-i18n="legal_title">Legal disclaimer</a>
+          </nav>
+        </details>
         <select id="ui-lang-select" data-i18n-title="legal_draft" data-i18n-aria="lang_label" class="ui-lang-select" aria-label="Interface language">
           <option value="en">EN</option>
           <option value="hi">हिन्दी</option>
@@ -360,12 +371,7 @@
       </svg>
       <span data-i18n="nav_chapters">Chapters</span>
     </a>
-    <a href="#/punishments" class="bottom-nav-item" data-route-link aria-label="Punishment Explorer" data-i18n-aria="mobile_penalties">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path d="M12 3v18M3 7l9-4 9 4M5 12h14"/>
-      </svg>
-      <span data-i18n="mobile_penalties">Penalties</span>
-    </a>
+
     <a href="#/quiz" class="bottom-nav-item" data-route-link aria-label="Practice Quiz" data-i18n-aria="mobile_quiz">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
         <circle cx="12" cy="12" r="10"></circle>
@@ -386,22 +392,13 @@
       </svg>
       <span data-i18n="mobile_saved">Saved</span>
     </a>
-    <button type="button" id="bottom-theme-toggle-btn" class="bottom-nav-item" aria-label="Toggle Theme" data-i18n-aria="mobile_theme">
-      <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-      </svg>
-      <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;" aria-hidden="true">
-        <circle cx="12" cy="12" r="5"></circle>
-        <line x1="12" y1="1" x2="12" y2="3"></line>
-        <line x1="12" y1="21" x2="12" y2="23"></line>
-      </svg>
-      <span data-i18n="mobile_theme">Theme</span>
-    </button>
+
   </nav>
 
   <!-- Site Footer -->
   <footer class="site-footer" role="contentinfo">
     <div class="footer-content">
+      <p hidden id="cache-status" role="status" data-i18n="cached">Offline copy ready</p>
       <div class="footer-brand-row">
         <svg width="24" height="24" aria-hidden="true" style="flex-shrink: 0;">
           <use href="#bns-logo-symbol" />

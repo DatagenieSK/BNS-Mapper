@@ -13,7 +13,7 @@
   "authoritative_notice": "The official text and study material are in English. Translated labels are for navigation only.",
   "hero_title": "Navigate Indian Criminal Law",
   "hero_subtitle": "Enter a section number or search in English, Hindi or Bengali.",
-  "search_placeholder": "Search by section number, title, or keyword...",
+  "search_placeholder": "Section or keyword",
   "btn_clear": "Clear",
   "btn_compare": "Compare",
   "btn_bookmark": "Bookmark",
@@ -1119,5 +1119,13 @@
   "legal_licence": "The MIT licence covers original project software. Official texts, judgments and third-party material retain their own rights. Check the source register before reuse.",
   "legal_updates": "Data sources and review records",
   "legal_extract": "Gazette extract · check the full provision",
-  "@Fine may apply": "Fine may apply"
+  "@Fine may apply": "Fine may apply",
+  "tools": "More tools",
+  "study_warning": "Study only. Verify the Gazette.",
+  "cached": "Offline copy ready",
+  "study_space": "Your study progress",
+  "quiz_score": "Correct answers",
+  "study_streak": "Session streak",
+  "study_recent": "Recently viewed",
+  "check_clause": "Check the applicable clause"
 }

@@ -44,6 +44,40 @@ async function test() {
     await page.waitForSelector('#search-input');
     assert.equal(await page.locator('#law-dialog[open]').count(),0);
     console.log('First visit, seven popup languages and acknowledgement passed');
+    for (const width of [390,1280,768,320,360]) {
+      await page.setViewportSize({width,height:810});
+      for (const l of locales) {
+        await page.selectOption('#ui-lang-select',l);
+        await page.waitForFunction(expected => document.querySelector('.study-panel h2')?.textContent === expected, messages(l).study_space);
+        assert.equal(await page.locator('.bottom-nav-item:visible').count(),width < 900 ? 5 : 0);
+        assert.equal(await page.locator('.header-nav .nav-link:visible').count(),width < 900 ? 0 : 5);
+        assert(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth),l + width);
+        if (process.env.BNS_LAYOUT_IMAGES && ['en','ta'].includes(l))
+          await page.screenshot({path:process.env.BNS_LAYOUT_IMAGES + width + l + '.png'});
+        await page.click('.tools-menu summary');
+        assert(await page.isVisible('.tools-panel a[href="#/punishments"]'));
+        await page.keyboard.press('Escape');
+        assert(!await page.isVisible('.tools-panel'));
+      }
+      console.log('Dashboard, tools and navigation passed at',width);
+    }
+    for (const arrow of ['←','→']) {
+      await page.click('.tools-menu summary');
+      await page.click('.tools-panel .direction-btn:not(.active)');
+      assert((await page.textContent('.statute-tab-btn.active')).includes(arrow));
+    }
+    await page.selectOption('#compact-change','modified');
+    await page.waitForSelector('.study-grid',{state:'hidden'});
+    await page.selectOption('#compact-change','all');
+    await page.fill('#search-input','103');
+    await page.waitForSelector('[data-section-id="bns-103"] .law-chip.severe');
+    await page.waitForSelector('.study-grid',{state:'hidden'});
+    await go('section/bns-103');
+    await page.waitForSelector('#study-note');
+    await go('');
+    await page.waitForSelector('.resume-link[href="#/section/bns-103"]');
+    await page.click('#theme-toggle-btn');
+    await page.click('#theme-toggle-btn');
     const paths = {disclaimer:'title',privacy:'privacy',terms:'terms',corrections:'report',sources:'sources'};
     for (const l of locales) {
       await page.selectOption('#ui-lang-select',l);

@@ -27,6 +27,13 @@ export function codes(item) {
   return ['IPC', 'BNS'];
 }
 
+export function recentSections(sections) {
+  const ids = read(recentKey, []);
+  if (!Array.isArray(ids)) return [];
+  const byId = new Map(sections.map(s => [s.id, s]));
+  return ids.map(id => byId.get(id)).filter(Boolean).slice(0, 3);
+}
+
 export function sectionTools(item) {
   const key = 'bns_mapper_note_' + item.id;
   const recent = read(recentKey, []);

@@ -1,5 +1,5 @@
 import { sectionNotice, notice, legalText } from './legal.js';
-import { sectionTools, libraryTools, dailyQuiz, codes } from './study.js';
+import { recentSections, sectionTools, libraryTools, dailyQuiz, codes } from './study.js';
 /**
  * UI Renderer for BNS Mapper (Round 1 Upgrade & Pagination Elevation)
  * Supports multi-section array mappings (e.g., "IPC 300 + 302 -> BNS 103"),
@@ -96,6 +96,40 @@ export const ui = {
   },
 
   // -------------------------------------------------------------
+  studyPanel() {
+    const stats = storage.getQuizStats();
+    const recent = recentSections(searchEngine.getAllSectionsCombined());
+    const label = key => this.escapeHtml(i18n.t(key));
+    const metric = (route, key, value) =>
+      `<a href="#/${route}"><strong>${this.escapeHtml(String(value))}</strong>${label(key)}</a>`;
+    return `<section class="study-panel" translate="no">
+      <h2>${label('study_space')}</h2>
+      <div class="study-metrics">
+        ${metric('bookmarks','mobile_saved',storage.getBookmarks().length)}
+        ${metric('quiz','quiz_score',stats.totalCorrect + ' / ' + stats.totalAttempted)}
+        ${metric('quiz','study_streak',stats.currentStreak)}
+      </div>
+      ${recent.length ? `<h3>${label('study_recent')}</h3>${recent.map(item =>
+        `<a class="resume-link" href="#/section/${this.escapeHtml(item.id)}"><span lang="en">${this.escapeHtml(item.title)}</span> →</a>`).join('')}` : ''}
+    </section>`;
+  },
+
+  legalBadges(item) {
+    const p = item.punishment;
+    const c = item.classification;
+    const badge = (type, key) => `<span class="law-chip ${type}" translate="no">${this.escapeHtml(i18n.t('@' + key, key))}</span>`;
+    const labels = [];
+    if (p?.death) labels.push(badge('severe','Death Penalty'));
+    else if (p?.life_imprisonment) labels.push(badge('severe','Life Imprisonment'));
+    else if (p?.imprisonment_max_months || p?.imprisonment_min_months) labels.push(badge('term','Imprisonment'));
+    if (p?.fine === 'with_fine') labels.push(badge('term','Fine may apply'));
+    if (c && !c.variants?.length) {
+      if (typeof c.bailable === 'boolean') labels.push(badge('procedure',c.bailable ? 'Bailable' : 'Non-Bailable'));
+      if (typeof c.cognizable === 'boolean') labels.push(badge('procedure',c.cognizable ? 'Cognizable' : 'Non-Cognizable'));
+    }
+    return labels.length ? `<div class="law-chips"><small>${this.escapeHtml(i18n.t('check_clause'))}</small>${labels.join('')}</div>` : '';
+  },
+
   // Real Splash Loader Controller
   // -------------------------------------------------------------
   updateSplashProgress(pct, statusText) {
@@ -303,6 +337,11 @@ export const ui = {
             `).join('')}
           </div>
 
+          <label class="compact-filter">${label('filter_changes')}
+            <select id="compact-change">
+              ${Object.keys(counts).map(type => `<option value="${type}" ${type === filterChange ? 'selected' : ''}>${label('filter_' + type)} (${counts[type]})</option>`).join('')}
+            </select>
+          </label>
           <div class="filter-pills-row" role="radiogroup" aria-label="${label('filter_changes')}">
             ${['all', 'renumbered', 'modified', 'merged', 'split', 'new', 'omitted'].map(type => `
               <button
@@ -319,6 +358,8 @@ export const ui = {
         </div>
 
         ${(!query && filterChange === 'all' && isMain && sotd) ? `
+          <div class="study-grid">
+          ${this.studyPanel()}
           <div class="sotd-card" role="region" aria-label="${label('daily')}">
             <div>
               <div class="sotd-badge-label">${label('daily')}</div>
@@ -328,6 +369,7 @@ export const ui = {
             <a href="#/section/${sotd.id}" class="btn btn-primary" style="white-space: nowrap; font-size: 0.8rem; padding: 6px 14px;">
               ${label('explore')} &rarr;
             </a>
+          </div>
           </div>
         ` : ''}
       </section>
@@ -497,6 +539,7 @@ export const ui = {
           <a href="#/section/${item.id}">${highlightedTitle}</a>
         </h2>
 
+        ${this.legalBadges(item)}
         ${item.id === 'bns-106' || item.id === 'ipc-304a' ? notice('exception', 'p') : ''}
         <p class="card-explanation" lang="en" translate="no">${highlightedExplanation}</p>
 
@@ -568,9 +611,14 @@ export const ui = {
       });
     }
 
+    const compactFilter = document.getElementById('compact-change');
+    compactFilter?.addEventListener('change', () => {
+      document.querySelector(`.filter-pill[data-filter="${compactFilter.value}"]`)?.click();
+    });
     document.querySelectorAll('.filter-pill').forEach(btn => {
       btn.addEventListener('click', () => {
         const filter = btn.getAttribute('data-filter');
+        if (compactFilter) compactFilter.value = filter;
         this.activeFilterChange = filter;
         this.currentPage = 1;
         document.querySelectorAll('.filter-pill').forEach(b => {
@@ -607,6 +655,9 @@ export const ui = {
   },
 
   updateSearchResultsGrid(results, direction, query = '') {
+    document.querySelectorAll('.study-grid, .explainer-section').forEach(el => {
+      el.hidden = Boolean(query || this.activeFilterChange !== 'all');
+    });
     const metaBar = document.querySelector('.results-meta-bar');
     const resultsContainer = document.querySelector('.results-section');
     if (!resultsContainer) return;
@@ -3397,7 +3448,9 @@ export const ui = {
   updateBottomNavGlider() {
     const activeItem = document.querySelector('.bottom-nav-item.active');
     const indicator = document.getElementById('bottom-nav-indicator');
-    if (!activeItem || !indicator) return;
+    if (!indicator) return;
+    indicator.hidden = !activeItem;
+    if (!activeItem) return;
     const rect = activeItem.getBoundingClientRect();
     const parentRect = activeItem.parentElement.getBoundingClientRect();
     indicator.style.left = `${rect.left - parentRect.left}px`;

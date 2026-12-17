@@ -18,6 +18,29 @@ import { i18n } from './i18n.js';
 
 let appRouter = null;
 
+const menu = document.querySelector('.tools-menu');
+const direction = document.querySelector('.direction-toggle');
+const compact = matchMedia('(max-width: 899px)');
+function layoutTools() {
+  menu.open = false;
+  if (compact.matches) menu.querySelector('nav').prepend(direction);
+  else document.querySelector('.statute-tabs').after(direction);
+}
+layoutTools();
+compact.addEventListener('change', layoutTools);
+document.addEventListener('click', e => {
+  if (!menu.contains(e.target) || e.target.closest('a, .direction-btn')) menu.open = false;
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+menu.addEventListener('focusout', e => {
+  if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false;
+});
+
 async function bootstrap() {
   storage.initTheme();
   await i18n.init();
@@ -46,7 +69,7 @@ async function bootstrap() {
 
     navigator.serviceWorker.addEventListener('message', (event) => {
       if (event.data && event.data.type === 'OFFLINE_READY') {
-        ui.showToast('Offline ready: All chapters and sections cached locally', 'success');
+        document.getElementById('cache-status').hidden = false;
       }
     });
   }
@@ -284,7 +307,6 @@ async function bootstrap() {
 
 function bindGlobalControls() {
   const themeToggle = document.getElementById('theme-toggle-btn');
-  const bottomThemeToggle = document.getElementById('bottom-theme-toggle-btn');
 
   const toggleThemeAction = () => {
     const current = storage.getTheme();
@@ -301,7 +323,6 @@ function bindGlobalControls() {
   };
 
   if (themeToggle) themeToggle.addEventListener('click', toggleThemeAction);
-  if (bottomThemeToggle) bottomThemeToggle.addEventListener('click', toggleThemeAction);
 
   function updateThemeIcon() {
     const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
@@ -338,9 +359,11 @@ function bindGlobalControls() {
       const s = b.getAttribute('data-statute');
       if (s === activeStatute) {
         b.classList.add('active');
+        b.setAttribute('aria-selected', 'true');
         b.setAttribute('aria-pressed', 'true');
       } else {
         b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
         b.setAttribute('aria-pressed', 'false');
       }
     });
@@ -372,6 +395,10 @@ function bindGlobalControls() {
   // Direction Switcher
   const dirBtns = document.querySelectorAll('.direction-btn');
   const updateDirectionUI = (activeDir) => {
+    statuteBtns.forEach(tab => {
+      const arrow = activeDir === DIRECTIONS.IPC_TO_BNS ? '→' : '←';
+      tab.textContent = tab.textContent.trim().replace(/[↔←→]/, arrow);
+    });
     dirBtns.forEach(b => {
       const dir = b.getAttribute('data-direction');
       if (dir === activeDir) {
