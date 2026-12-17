@@ -46,7 +46,7 @@ export class Router {
    * Updates current route's query parameters without losing base route.
    * If replace is true, uses history.replaceState and re-runs routing.
    */
-  updateQueryParams(newParams = {}, { replace = false } = {}) {
+  updateQueryParams(newParams = {}, { replace = false, silent = false } = {}) {
     let hash = window.location.hash || '#/';
     const [basePath, queryString] = hash.split('?');
     const params = new URLSearchParams(queryString || '');
@@ -65,7 +65,10 @@ export class Router {
     if (replace) {
       if (window.location.hash !== newHash) {
         history.replaceState(null, '', newHash);
-        this.handleRouting();
+        if (silent && this.currentRoute) {
+          this.currentRoute.fullHash = newHash;
+          this.currentRoute.queryParams = Object.fromEntries(params);
+        } else this.handleRouting();
       }
     } else {
       if (window.location.hash !== newHash) {

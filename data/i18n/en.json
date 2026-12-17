@@ -1127,5 +1127,16 @@
   "quiz_score": "Correct answers",
   "study_streak": "Session streak",
   "study_recent": "Recently viewed",
-  "check_clause": "Check the applicable clause"
+  "check_clause": "Check the applicable clause",
+  "find_all": "All six laws · keywords",
+  "find_help": "Enter a citation or keyword. Enter saves it in this tab. Avoid private details.",
+  "find_recent": "Recent searches",
+  "find_clear": "Clear history",
+  "find_suggestions": "Suggestions",
+  "find_invalid": "No matching section. Check the law, number, filters and available coverage.",
+  "find_parent": "Parent section only. Verify the clause in the official text.",
+  "find_exact": "Exact section matches",
+  "find_partial": "Some references are unavailable.",
+  "find_fuzzy": "Possible spelling match",
+  "find_related": "Related provisions"
 }

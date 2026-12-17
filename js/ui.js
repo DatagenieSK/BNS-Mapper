@@ -14,7 +14,7 @@ import { punishmentsExplorer } from './punishments.js';
 import { casesManager } from './cases.js';
 import { glossaryManager } from './glossary.js';
 import { i18n } from './i18n.js';
-import { escapeHtml } from './utils.js';
+import { escapeHtml, safeStorageGet, safeStorageSet } from './utils.js';
 import {
   getPageCount,
   clampPage,
@@ -76,7 +76,7 @@ export const ui = {
   highlightSearchTerm(text, term) {
     if (!text || !term) return this.escapeHtml(text);
     const escapedText = this.escapeHtml(text);
-    const cleanTerm = term.trim().replace(/[^a-zA-Z0-9]/g, '');
+    const cleanTerm = term.trim().replace(/[^a-zA-Z0-9 ]/g, '').trim().slice(0,100);
     if (!cleanTerm) return escapedText;
 
     const regex = new RegExp(`(${cleanTerm})`, 'gi');
@@ -249,8 +249,10 @@ export const ui = {
   // -------------------------------------------------------------
   // View 1: Search & Explorer View
   // -------------------------------------------------------------
-  renderSearchView({ query = '', filterChange = 'all', page = 1, size = null, style = null } = {}) {
+  renderSearchView({ scope = new URLSearchParams(location.hash.split('?')[1]).get('scope'), query = '', filterChange = 'all', page = 1, size = null, style = null } = {}) {
     document.title = 'BNS Mapper — IPC to BNS 2023 Converter & Section Lookup';
+    clearTimeout(this.searchDebounce);
+    this.searchScope = scope==='all'?'all':'active';
     this.activeFilterChange = filterChange;
     this.lastSearchQuery = query;
 
@@ -261,7 +263,7 @@ export const ui = {
     const isIpcToBns = direction === DIRECTIONS.IPC_TO_BNS;
     const currentStatute = searchEngine.getStatute();
     const allSections = searchEngine.getAllSections();
-    const results = searchEngine.search(query, { filterChange });
+    const results = searchEngine.search(query, this.searchFilters());
 
     const totalPages = getPageCount(results.length, this.pageSize);
     this.currentPage = clampPage(page || 1, totalPages);
@@ -308,7 +310,8 @@ export const ui = {
             </svg>
             <input
               type="search"
-              id="search-input"
+              id="search-input" role="combobox" aria-autocomplete="list" aria-haspopup="listbox"
+              aria-controls="lookup-list" aria-expanded="false" maxlength="300"
               class="search-input"
               placeholder="${label('search_placeholder')}"
               value="${this.escapeHtml(query)}"
@@ -330,6 +333,14 @@ export const ui = {
             <span class="search-kbd-hint" title="Press / to focus">/</span>
           </div>
 
+          <div id="lookup-panel" hidden translate="no">
+            <div><strong></strong><button type="button" id="forget-searches">${label('find_clear')}</button></div>
+            <div role="listbox" id="lookup-list" aria-label="${label('find_suggestions')}"></div>
+          </div>
+          <div class="lookup-options" translate="no">
+            <label><input type="checkbox" id="lookup-all" ${this.searchScope==='all'?'checked':''}> ${label('find_all')}</label>
+            <small>${label('find_help')}</small>
+          </div>
           <div class="quick-chips-wrapper" aria-label="${label('examples')}">
             <span class="quick-chip-label">${label('examples')}</span>
             ${from.slice(1).map(number => `
@@ -393,6 +404,7 @@ export const ui = {
       ` : ''}
 
       <section class="results-section" aria-live="polite">
+        <div id="lookup-summary" role="status" translate="no"></div>
         <div class="results-meta-bar" id="results-heading">
           <span class="results-count">
             ${getResultSummary(this.currentPage, this.pageSize, results.length, 'provisions', this.paginationStyle === 'loadMore')}
@@ -447,10 +459,13 @@ export const ui = {
     const formattedIpc = this.formatSections(item.ipc, oldPrefix);
     const formattedBns = this.formatSections(item.bns, newPrefix);
 
-    const primaryNumber = isIpcToBns ? formattedIpc : formattedBns;
-    const secondaryNumber = isIpcToBns ? formattedBns : formattedIpc;
+    const markNumber = value => query && /[0-9०-९০-৯૦-૯௦-௯౦-౯]/.test(query)
+      ? value.replace(/§ [0-9]+[A-Z]*(?:\(\d+\))?/g, ref => searchEngine.matchesReference(query,ref,value.split(' ')[0]) ? '<mark class="search-highlight">'+ref+'</mark>' : ref)
+      : value;
+    const primaryNumber = markNumber(isIpcToBns ? formattedIpc : formattedBns);
+    const secondaryNumber = markNumber(isIpcToBns ? formattedBns : formattedIpc);
 
-    const highlightedTitle = this.highlightSearchTerm(item.title, query);
+    const highlightedTitle = this.highlightSearchTerm(item.title, searchEngine.keyword(query));
     const highlightedExplanation = this.highlightSearchTerm(item.explanation, query);
 
     // Format chapter display
@@ -576,41 +591,186 @@ export const ui = {
     `;
   },
 
+  searchFilters() {
+    return {filterChange:this.activeFilterChange,scope:this.searchScope};
+  },
+
+  searchSummary(info) {
+    const root = document.getElementById('lookup-summary');
+    if (!root) return;
+    root.replaceChildren();
+    const line = (key, extra='') => {
+      const el = document.createElement('p');
+      el.textContent = i18n.t(key) + extra;
+      root.append(el);
+    };
+    if (info.citation && !info.items.length) line('find_invalid');
+    else if (info.citation) {
+      line(info.parent?'find_parent':'find_exact',info.reference?' · '+info.reference:'');
+      if (info.clause) {
+        const extract = document.createElement('details');
+        const title = document.createElement('summary');
+        title.textContent = i18n.t('legal_extract') + ' · BNS ' + info.clause.number + info.clause.suffix;
+        const text = document.createElement('p');
+        text.lang = 'en';
+        text.textContent = info.clause.text;
+        extract.append(title,text);
+        root.append(extract);
+      }
+      if (info.missing) line('find_partial');
+    } else if (info.correction) line('find_fuzzy',' · ' + info.correction);
+    if (!info.citation || info.items.length!==1) return;
+    const links = relationsManager.getCardRelated(info.items[0].id,3);
+    if (links.length) {
+      const aside = document.createElement('aside');
+      aside.textContent = i18n.t('find_related') + ' ';
+      for (const {target} of links) {
+        const a = document.createElement('a');
+        a.href = '#/section/' + target.id;
+        a.textContent = codes(target)[1] + ' §' + target.bns;
+        a.title = target.title;
+        aside.append(a);
+      }
+      root.append(aside);
+    }
+  },
+
   bindSearchEvents() {
     const input = document.getElementById('search-input');
     const clearBtn = document.getElementById('search-clear-btn');
 
-    if (input) {
-      input.addEventListener('input', (e) => {
-        const val = e.target.value;
-        this.lastSearchQuery = val;
-        this.currentPage = 1;
-        clearBtn.classList.toggle('visible', !!val);
-
-        if (this.searchDebounce) clearTimeout(this.searchDebounce);
-        this.searchDebounce = setTimeout(() => {
-          const direction = storage.getDirection();
-          const results = searchEngine.search(val, { filterChange: this.activeFilterChange });
-          this.updateSearchResultsGrid(results, direction, val);
-          this.router?.updateQueryParams({ q: val || null, page: 1 }, { replace: true });
-        }, 140);
+    const panel = document.getElementById('lookup-panel');
+    const list = document.getElementById('lookup-list');
+    const clearHistory = document.getElementById('forget-searches');
+    const scope = document.getElementById('lookup-all');
+    const key = 'bns_mapper_search_history';
+    const history = () => {
+      try {
+        const data = JSON.parse(safeStorageGet(key,'[]','session'));
+        return Array.isArray(data) ? data.filter(q => typeof q === 'string').slice(0,5) : [];
+      } catch { return []; }
+    };
+    const remember = () => {
+      const q = input.value.trim();
+      if (q && q.length<=100) safeStorageSet(key,JSON.stringify([q,...history().filter(v=>v!==q)].slice(0,5)),'session');
+    };
+    let selected = -1;
+    const close = () => {
+      selected = -1;
+      panel.hidden = true;
+      input.setAttribute('aria-expanded','false');
+      input.removeAttribute('aria-activedescendant');
+    };
+    const run = () => {
+      clearTimeout(this.searchDebounce);
+      if (!input.isConnected || !['#/','#/search','#/sections',''].includes(location.hash.split('?')[0])) return;
+      const q = input.value.trim();
+      this.lastSearchQuery = q;
+      this.currentPage = 1;
+      clearBtn.classList.toggle('visible',!!input.value);
+      const info = searchEngine.lookup(q,this.searchFilters());
+      this.updateSearchResultsGrid(info.items,storage.getDirection(),q);
+      this.searchSummary(info);
+      this.router?.updateQueryParams({q:q||null,page:1,scope:scope.checked?'all':null},
+        {replace:true,silent:true});
+      return info;
+    };
+    const open = (info) => {
+      close();
+      const recent = !input.value.trim();
+      const entries = recent ? history() : info.items.slice(0,5);
+      if (!entries.length) return;
+      clearHistory.hidden = !recent;
+      panel.querySelector('strong').textContent = i18n.t(recent?'find_recent':'find_suggestions');
+      list.replaceChildren();
+      entries.forEach((item,i) => {
+        const opt = document.createElement('div');
+        opt.id = 'lookup-opt-' + i;
+        opt.setAttribute('role','option');
+        opt.setAttribute('aria-selected','false');
+        if (recent) opt.textContent = item;
+        else {
+          const [oldName,newName] = codes(item);
+          const label = item.isOmittedIpc ? oldName + ' ' + item.ipc : newName + ' ' + item.bns;
+          const ref = document.createElement('b');
+          ref.textContent = label + (info.clause?.suffix || '');
+          opt.append(ref);
+          const title = document.createElement('span');
+          title.lang = 'en';
+          title.innerHTML = this.highlightSearchTerm(item.title,info.term);
+          opt.append(title);
+        }
+        opt.onmousedown = e => e.preventDefault();
+        opt.onclick = () => {
+          close();
+          if (recent) {
+            input.value = item;
+            run();
+          } else {
+            remember();
+            location.hash = '#/section/' + item.id;
+          }
+        };
+        list.append(opt);
       });
-    }
-
-    if (clearBtn) {
-      clearBtn.addEventListener('click', () => {
-        input.value = '';
-        this.lastSearchQuery = '';
-        this.currentPage = 1;
-        clearBtn.classList.remove('visible');
-        input.focus();
-        this.router?.updateQueryParams({ q: null, page: 1 });
-        const direction = storage.getDirection();
-        const results = searchEngine.search('', { filterChange: this.activeFilterChange });
-        this.updateSearchResultsGrid(results, direction, '');
-      });
-    }
-
+      panel.hidden = false;
+      input.setAttribute('aria-expanded','true');
+    };
+    input.onfocus = () => { if (!input.value) open(); };
+    input.oninput = e => {
+      close();
+      clearTimeout(this.searchDebounce);
+      if (e.isComposing) return;
+      clearBtn.classList.toggle('visible',!!input.value);
+      this.searchDebounce = setTimeout(() => {
+        if (!input.isConnected) return;
+        const info = run();
+        if (info && document.activeElement===input && input.value.trim()) open(info);
+      },120);
+    };
+    input.onkeydown = e => {
+      if (e.isComposing) return;
+      if (e.key==='Escape' && !panel.hidden) {
+        e.stopPropagation(); e.preventDefault(); close();
+      } else if (e.key==='Enter') {
+        e.preventDefault();
+        if (selected>=0) list.children[selected].click();
+        else { run(); remember(); close(); input.blur(); }
+      } else if (['ArrowDown','ArrowUp'].includes(e.key)) {
+        e.preventDefault();
+        if (panel.hidden) open(run());
+        if (panel.hidden) return;
+        const n = list.children.length;
+        selected = selected<0 ? (e.key==='ArrowDown'?0:n-1) : (selected+(e.key==='ArrowDown'?1:-1)+n)%n;
+        Array.from(list.children).forEach((el,i)=>el.setAttribute('aria-selected',String(i===selected)));
+        const el = list.children[selected];
+        input.setAttribute('aria-activedescendant',el.id);
+        el.scrollIntoView({block:'nearest'});
+      }
+    };
+    const box = input.closest('.search-box-wrapper');
+    box.addEventListener('focusout', e => {
+      if (!panel.contains(e.relatedTarget)) setTimeout(()=> {
+        if (!panel.contains(document.activeElement) && document.activeElement!==input) close();
+      },150);
+    });
+    clearHistory.onclick = () => {
+      safeStorageSet(key,'[]','session');
+      close();
+      input.focus();
+    };
+    clearBtn.onclick = () => {
+      input.value='';
+      run();
+      input.focus();
+      close();
+    };
+    scope.onchange = () => {
+      this.searchScope = scope.checked?'all':'active';
+      close();
+      run();
+    };
+    this.searchSummary(searchEngine.lookup(input.value,this.searchFilters()));
     const compactFilter = document.getElementById('compact-change');
     compactFilter?.addEventListener('change', () => {
       document.querySelector(`.filter-pill[data-filter="${compactFilter.value}"]`)?.click();
@@ -628,9 +788,10 @@ export const ui = {
         btn.classList.add('active');
         btn.setAttribute('aria-checked', 'true');
 
+        run();
         this.router?.updateQueryParams({ filter: filter === 'all' ? null : filter, page: 1 });
         const direction = storage.getDirection();
-        const results = searchEngine.search(this.lastSearchQuery, { filterChange: filter });
+        const results = searchEngine.search(this.lastSearchQuery, this.searchFilters());
         this.updateSearchResultsGrid(results, direction, this.lastSearchQuery);
       });
     });
@@ -648,7 +809,7 @@ export const ui = {
       });
     });
 
-    this.bindPagination('search', () => searchEngine.search(this.lastSearchQuery, { filterChange: this.activeFilterChange }));
+    this.bindPagination('search', () => searchEngine.search(this.lastSearchQuery, this.searchFilters()));
     this.bindCardActions();
     this.initCardTilt();
     this.initCountUp();
@@ -705,7 +866,7 @@ export const ui = {
       if (!targetGrid) {
         targetGrid = document.createElement('div');
         targetGrid.className = 'sections-grid page-crossfade';
-        resultsContainer.appendChild(targetGrid);
+        resultsContainer.insertBefore(targetGrid,pagContainer);
       } else {
         targetGrid.classList.remove('page-crossfade');
         requestAnimationFrame(() => targetGrid.classList.add('page-crossfade'));
